@@ -1,0 +1,680 @@
+{
+ "date": "2026-11-29",
+ "generatedAt": "2026-11-29T06:46:29.800Z",
+ "model": "claude-opus-5",
+ "editorial": "done",
+ "itemCount": 27,
+ "feeds": [
+  {
+   "name": "Al Jazeera",
+   "ok": true,
+   "items": 12
+  },
+  {
+   "name": "AP News (via Google News)",
+   "ok": true,
+   "items": 12
+  },
+  {
+   "name": "BBC World",
+   "ok": true,
+   "items": 12
+  },
+  {
+   "name": "BleepingComputer",
+   "ok": true,
+   "items": 2
+  },
+  {
+   "name": "BSI Germany",
+   "ok": false,
+   "error": "HTTP 403"
+  },
+  {
+   "name": "CERT-EU",
+   "ok": true,
+   "items": 3
+  },
+  {
+   "name": "CERT-FR",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "CERT.at",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "CISA Advisories",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "CyberScoop",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Dark Reading",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Defense One",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "DW World",
+   "ok": true,
+   "items": 5
+  },
+  {
+   "name": "EDPB",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "ENISA",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "ESET WeLiveSecurity",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "EU Commission – Digital",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Euractiv (via Google News)",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Euronews – Europe",
+   "ok": false,
+   "error": "HTTP 404"
+  },
+  {
+   "name": "Europol",
+   "ok": true,
+   "items": 3
+  },
+  {
+   "name": "Google Threat Intelligence",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Help Net Security",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "IAPP",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Krebs on Security",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Microsoft Security Blog",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "NCSC UK",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "NKI Hungary",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "NPR World",
+   "ok": true,
+   "items": 3
+  },
+  {
+   "name": "OpenAI News",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Politico Europe",
+   "ok": true,
+   "items": 7
+  },
+  {
+   "name": "Rapid7 Blog",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Reuters (via Google News)",
+   "ok": true,
+   "items": 12
+  },
+  {
+   "name": "Reuters World (via Google News)",
+   "ok": true,
+   "items": 12
+  },
+  {
+   "name": "SANS ISC",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Schneier on Security",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "SecurityWeek",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Simon Willison",
+   "ok": true,
+   "items": 2
+  },
+  {
+   "name": "Talos Intelligence",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "The Hacker News",
+   "ok": true,
+   "items": 1
+  },
+  {
+   "name": "The Record",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "The Register – Security",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Unit 42",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Wired – AI",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Zero Day Initiative",
+   "ok": true,
+   "items": 0
+  }
+ ],
+ "items": [
+  {
+   "id": "2026-11-29-001",
+   "title": "2026-022: Critical vulnerabilities in Nginx",
+   "url": "https://cert.europa.eu/publications/security-advisories/2026-022/",
+   "source": "CERT-EU",
+   "published": "2026-11-29T06:45:16.419Z",
+   "category": "vulns-malware-ttps",
+   "summary": "F5 disclosed five NGINX flaws allowing unauthenticated remote code execution as the worker process; a PoC exists for CVE-2026-123007 but no in-the-wild exploitation reported. CERT-EU urges prioritising internet-facing instances.",
+   "relevance": 5,
+   "tags": [
+    "cve",
+    "nginx",
+    "rce"
+   ]
+  },
+  {
+   "id": "2026-11-29-003",
+   "title": "2026-020: Critical Vulnerabilities in Citrix NetScaler ADC and NetScaler Gateway",
+   "url": "https://cert.europa.eu/publications/security-advisories/2026-020/",
+   "source": "CERT-EU",
+   "published": "2026-11-29T06:45:16.419Z",
+   "category": "vulns-malware-ttps",
+   "summary": "Citrix fixed 28 memory flaws in NetScaler ADC and Gateway; CVE-2026-120868 affects all deployments including default configurations, with unpredictable behaviour and DoS impact. No exploitation or public PoC confirmed.",
+   "relevance": 5,
+   "tags": [
+    "cve",
+    "citrix",
+    "patching"
+   ]
+  },
+  {
+   "id": "2026-11-29-002",
+   "title": "2026-021: High Severity Vulnerability in Java SE and OpenJDK",
+   "url": "https://cert.europa.eu/publications/security-advisories/2026-021/",
+   "source": "CERT-EU",
+   "published": "2026-11-29T06:45:16.419Z",
+   "category": "vulns-malware-ttps",
+   "summary": "Oracle and OpenJDK patched CVE-2026-114938, a high-severity flaw that can lead to unauthenticated RCE under certain conditions. CERT-EU advises prioritising internet-facing Java applications.",
+   "relevance": 4,
+   "tags": [
+    "cve",
+    "java",
+    "rce"
+   ]
+  },
+  {
+   "id": "2026-11-29-041",
+   "title": "UK’s biggest-spending government department confirms it was hit by a cyberattack",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOYWZPWlNDT2h1SE1wbWZNMFZmbEgzUGQySTBFYkE2T3M0QkUwWjkyX1pESDd6c0RQVkhLWHI5VWZhZXRHbGU3ZEgtWXU2WVJ5Q0dQYjhuVW5ZTjBsMzZPc0xUTjJLTlZsRmlaZHlHRzh6MEJrck0xckN2N1hLNkRfa2dYeDF6TF9vSDNOd2lLbkJzdDl5MzBzQ2dGWG5WVGpKcHNpN1luY3QzZlJjaDE4cg?oc=5",
+   "source": "AP News (via Google News)",
+   "published": "2026-11-28T18:47:00.000Z",
+   "category": "incidents-threats",
+   "summary": "The UK's largest-spending government department (DWP) confirmed it was hit by a cyberattack, with services affected.",
+   "relevance": 4,
+   "tags": [
+    "government",
+    "incident",
+    "uk"
+   ]
+  },
+  {
+   "id": "2026-11-29-044",
+   "title": "Hackers got into the Air Force cloud computing system but critical parts not impacted",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPOXFOcWQyc1dkZHZHeDd3WHh3TlFkRlc4RjFCdnhfUU8xM2FGR21wcGcwbTRza0F4ZF9PVHhsc3hFa0lMc3FoWlIzY0EzcHlacUEtWVFHcGFnUUJNOFMxb0xSV09ZSnJIdFdYMEdLN2ZQT1lMNXV2d2M0X1VfanFGNF8tSnJtVmRqOFdxUVhBNVg3MFFndlNmWkhmZkM?oc=5",
+   "source": "AP News (via Google News)",
+   "published": "2026-11-28T17:34:00.000Z",
+   "category": "incidents-threats",
+   "summary": "Attackers breached a US Air Force cloud computing environment, though officials say critical components were not impacted.",
+   "relevance": 4,
+   "tags": [
+    "cloud",
+    "government",
+    "breach"
+   ]
+  },
+  {
+   "id": "2026-11-29-047",
+   "title": "UK pensions department says cyberattack hit services, payments unaffected",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOYWlNYkdOM3dDWG9jLXJ2ZmI2LUZKSXBnQkUwWklmQzVhQzVNZVVicnBnbFNhMHQ0UHB6M2VodzFoOXpzWklDbGQxT2lJWXhhSzRHMEdDN0xkcHZhNG92OVI0NU9ncUtEMjhRUW9aa2xKSTczYlpKZnBoa3d1YXZQNTZmMm1fQUc5Y3BLOXNqLWtSRXVhWm5JcUhRTmQ4bjItWnc1MVNzTG5LcDJw?oc=5",
+   "source": "Reuters (via Google News)",
+   "published": "2026-11-28T17:22:34.000Z",
+   "category": "incidents-threats",
+   "summary": "The UK Department for Work and Pensions said a cyberattack disrupted some services, but pension and benefit payments were not affected.",
+   "relevance": 4,
+   "tags": [
+    "government",
+    "incident",
+    "uk"
+   ]
+  },
+  {
+   "id": "2026-11-29-053",
+   "title": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
+   "url": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
+   "source": "BleepingComputer",
+   "published": "2026-11-28T15:32:49.000Z",
+   "category": "vulns-malware-ttps",
+   "summary": "Official distribution channels for the Q-Dir and DesktopOK Windows utilities were compromised to serve trojanized installers carrying a Python-based RAT — a supply chain risk for admin toolsets.",
+   "relevance": 4,
+   "tags": [
+    "supply-chain",
+    "rat",
+    "malware"
+   ]
+  },
+  {
+   "id": "2026-11-29-060",
+   "title": "pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts",
+   "url": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html",
+   "source": "The Hacker News",
+   "published": "2026-11-28T08:08:11.000Z",
+   "category": "incidents-threats",
+   "summary": "Swiss provider pCloud confirmed a contained cyberattack on its Pass password manager, with a small number of user email addresses exposed and users reporting unknown devices and login attempts.",
+   "relevance": 4,
+   "tags": [
+    "password-manager",
+    "breach",
+    "credentials"
+   ]
+  },
+  {
+   "id": "2026-11-29-005",
+   "title": "Law enforcement follow crypto money trail behind billion-euro illegal streaming industry",
+   "url": "https://www.europol.europa.eu/media-press/newsroom/news/law-enforcement-follow-crypto-money-trail-behind-billion-euro-illegal-streaming-industry",
+   "source": "Europol",
+   "published": "2026-11-29T06:45:14.967Z",
+   "category": "eu-threat-landscape",
+   "summary": "Europol coordinated an 11-country operation in Seville tracing cryptocurrency payments financing illegal IPTV networks, working with the crypto industry to map the money flows behind digital piracy.",
+   "relevance": 3,
+   "tags": [
+    "europol",
+    "crypto",
+    "iptv"
+   ]
+  },
+  {
+   "id": "2026-11-29-010",
+   "title": "Spain votes as far right eyes first government role in half a century",
+   "url": "https://www.aljazeera.com/news/2026/11/29/spain-votes-as-far-right-eyes-first-government-role-in-half-a-century?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-11-29T04:50:30.000Z",
+   "category": "global-security",
+   "summary": "Spain holds a general election in which the conservative party is polling ahead but may need far-right support to govern, potentially giving the far right its first government role in 50 years.",
+   "relevance": 3,
+   "tags": [
+    "spain",
+    "elections"
+   ]
+  },
+  {
+   "id": "2026-11-29-012",
+   "title": "China insists on ‘reunification’ after Taiwan governing party’s poll gains",
+   "url": "https://www.aljazeera.com/news/2026/11/29/china-insists-on-reunification-after-taiwan-governing-partys-poll-gains?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-11-29T04:14:06.000Z",
+   "category": "global-security",
+   "summary": "Beijing reiterated its 'reunification' stance after gains by Taiwan's governing party; Taipei called for pragmatism and dialogue.",
+   "relevance": 3,
+   "tags": [
+    "taiwan",
+    "china",
+    "geopolitics"
+   ]
+  },
+  {
+   "id": "2026-11-29-020",
+   "title": "Zelenskyy rejects Trump’s deal that ‘makes Ukraine pay for war’",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/zelenskyy-rejects-trumps-deal-that-makes-ukraine-pay-for?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-11-29T03:03:48.000Z",
+   "category": "global-security",
+   "summary": "President Zelenskyy rejected a US-mediated deal he says would make Ukraine pay for Russia's war, keeping negotiations deadlocked.",
+   "relevance": 3,
+   "tags": [
+    "ukraine",
+    "geopolitics"
+   ]
+  },
+  {
+   "id": "2026-11-29-021",
+   "title": "Google halts 'illegal construction' of Belgian AI data centre",
+   "url": "https://www.bbc.co.uk/news/articles/c9m2jz4vnmreo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2026-11-29T02:28:05.000Z",
+   "category": "global-security",
+   "summary": "Google halted work on a Belgian AI data centre after a legal dispute over allegedly illegal construction, amid growing environmental backlash against data centres.",
+   "relevance": 3,
+   "tags": [
+    "datacenter",
+    "ai",
+    "eu"
+   ]
+  },
+  {
+   "id": "2026-11-29-030",
+   "title": "Spain heads to polls with far right in sight of power",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMVpsWG5idjFMRmpndnFtbENyZFZHOFAwUGxtVU9RTG9nbjZJNXhnY2t5X1hVZV8wRDJ0cnlqMXJCZmxhM2NvMlVCRDQwc2JwWUxkZTl4TjJvYmNsd204NEQ5RmtpUDhZemZsSzVUcjdKRVd2Y3kxQ1g2LXF1V0N1emU3aGxNQnZWcHE4MXkxeEUxc1FqNXJJbg?oc=5",
+   "source": "Reuters World (via Google News)",
+   "published": "2026-11-29T00:05:00.000Z",
+   "category": "global-security",
+   "summary": "Spain votes in a general election with the far right positioned close to power for the first time in decades.",
+   "relevance": 3,
+   "tags": [
+    "spain",
+    "elections"
+   ]
+  },
+  {
+   "id": "2026-11-29-033",
+   "title": "Saudi Arabia intercepts missiles as Houthis claim attacks on Riyadh airport, energy sites",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNdFJJZFV6OVpvVUVSUTJKRkYySFFhV3VQU3FsNGtBQVF3NG5LMUlfS0VPMXl1d2U1eU9uN1lMclhvVlozWjl1bkNiY3UxQ1ZOT2l0ZzJMS1pEOWFUay1jbEdOUFdVaWZFSFZCTkFYd20yMVRSdDZMZVpXcXRDYkpLaFhqZGoyMHhyUHB3Q0FQOS1qeTYxSzU0M1ZqNlBNREhJSzNUQVA2UUZPWU1OWmRyeG5VNFdCLVJkN0dhbG9JTEZXR0lYV29Zd253?oc=5",
+   "source": "Reuters World (via Google News)",
+   "published": "2026-11-28T22:43:55.000Z",
+   "category": "global-security",
+   "summary": "Saudi Arabia intercepted missiles as Houthis claimed attacks on Riyadh airport and energy infrastructure, raising regional escalation and energy supply risk.",
+   "relevance": 3,
+   "tags": [
+    "middle-east",
+    "critical-infrastructure"
+   ]
+  },
+  {
+   "id": "2026-11-29-035",
+   "title": "Cyberattack on SAT administrator College Board exposed user data, organization says",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQd01wS0VHbmZVUGZNcE5YTHN5WTVYUVB0eWpvN0JxZGhwbmN6Yng2eENUMWlnTDdQOUQwZ05nNGd1RXlhUExUeHVIdmxhY1J5c2dDMVZpZE9zVUczXzZGUHVRaTJ4YlpZV1E1eDlCeks2eV9jNTdTaDBlcVlGcmhSSXI2TlUyVDlXVklaU1lsZU1ydVdvU2t3TnhtUGVFRF9CM3lZajhWOVdNbHkwNjBpZTJVMjh0aFFsUkxWY0xzMFNBUQ?oc=5",
+   "source": "Reuters World (via Google News)",
+   "published": "2026-11-28T22:33:43.000Z",
+   "category": "incidents-threats",
+   "summary": "The College Board, administrator of the SAT, said a cyberattack exposed user data, affecting a large base of students and applicants.",
+   "relevance": 3,
+   "tags": [
+    "data-breach",
+    "education"
+   ]
+  },
+  {
+   "id": "2026-11-29-042",
+   "title": "College Board confirms data breach after unauthorized password changes",
+   "url": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
+   "source": "BleepingComputer",
+   "published": "2026-11-28T17:45:59.000Z",
+   "category": "incidents-threats",
+   "summary": "College Board confirmed a breach after students reported unexpected password changes; attackers accessed account registration and financial aid application systems.",
+   "relevance": 3,
+   "tags": [
+    "data-breach",
+    "account-takeover"
+   ]
+  },
+  {
+   "id": "2026-11-29-004",
+   "title": "Operation OPSON XV dismantles food fraud networks, seizing EUR 79 million in counterfeit products",
+   "url": "https://www.europol.europa.eu/media-press/newsroom/news/operation-opson-xv-dismantles-food-fraud-networks-seizing-eur-79-million-in-counterfeit-products",
+   "source": "Europol",
+   "published": "2026-11-29T06:45:14.967Z",
+   "category": "eu-threat-landscape",
+   "summary": "Europol-coordinated Operation OPSON XV across 57 countries seized EUR 79 million in counterfeit food and drink, with 79 arrests and 18 organised crime groups disrupted.",
+   "relevance": 2,
+   "tags": [
+    "europol",
+    "fraud"
+   ]
+  },
+  {
+   "id": "2026-11-29-006",
+   "title": "Over 70 women identified as victims of trafficking network operating across nine European countries",
+   "url": "https://www.europol.europa.eu/media-press/newsroom/news/over-70-women-identified-victims-of-trafficking-network-operating-across-nine-european-countries",
+   "source": "Europol",
+   "published": "2026-11-29T06:45:14.967Z",
+   "category": "eu-threat-landscape",
+   "summary": "Coordinated actions in November targeted a network trafficking Romanian women for sexual exploitation across nine European countries; over 70 victims were identified.",
+   "relevance": 2,
+   "tags": [
+    "europol",
+    "organised-crime"
+   ]
+  },
+  {
+   "id": "2026-11-29-007",
+   "title": "Swiss vote on easing arms export rules amid debate over neutrality",
+   "url": "https://www.aljazeera.com/news/2026/11/29/swiss-vote-on-easing-arms-export-rules-amid-debate-over-neutrality?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-11-29T05:44:12.000Z",
+   "category": "global-security",
+   "summary": "Swiss voters decide on amendments easing arms export rules, with opponents warning of higher risk that Swiss weapons end up in active conflicts.",
+   "relevance": 2,
+   "tags": [
+    "switzerland",
+    "defence"
+   ]
+  },
+  {
+   "id": "2026-11-29-011",
+   "title": "Eight European countries call on Palestinian Authority to hold elections",
+   "url": "https://www.aljazeera.com/news/2026/11/29/eight-european-countries-call-on-palestinian-authority-to-hold-elections?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-11-29T04:40:10.000Z",
+   "category": "global-security",
+   "summary": "Eight European states jointly urge the Palestinian Authority to hold elections in Q1 2027, earlier than the September date announced by Mahmoud Abbas.",
+   "relevance": 2,
+   "tags": [
+    "diplomacy",
+    "middle-east"
+   ]
+  },
+  {
+   "id": "2026-11-29-013",
+   "title": "Taiwan votes to end ‘nuclear-free homeland’ policy and reopen door to nuclear power use",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQa05lVFlxeDBHS1RVU2pNVjdyXzFxdl9sR0pyM0tKUU40eHRsMDJGTW40dTN4NFNBOXNCWXhvMFFUS292cHBCaDYzdXh3eWw1OHU5VEZTdzFlLXlERkRybk1EaW5VWEFxTDVQbWdrZzFES0gzX2hJaTdLNGxNY194cldQUVlFNERkRTEySzEzTTVWYzZUanhUcWFGNkRzVkVZSHRnd1RKV3FlYkE?oc=5",
+   "source": "AP News (via Google News)",
+   "published": "2026-11-29T04:13:00.000Z",
+   "category": "global-security",
+   "summary": "Taiwanese voters approved ending the 'nuclear-free homeland' policy, reopening the possibility of nuclear power use.",
+   "relevance": 2,
+   "tags": [
+    "taiwan",
+    "energy"
+   ]
+  },
+  {
+   "id": "2026-11-29-014",
+   "title": "Israeli leadership rivals to hold critical talks to break election deadlock",
+   "url": "https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2026-11-29T04:12:53.000Z",
+   "category": "global-security",
+   "summary": "Caretaker PM Netanyahu is to meet rival Gadi Eisenkot, who has one week to form a government, in talks aimed at breaking Israel's election deadlock.",
+   "relevance": 2,
+   "tags": [
+    "israel",
+    "politics"
+   ]
+  },
+  {
+   "id": "2026-11-29-015",
+   "title": "Security Sunday: Europe's billion-euro defence problem – with Moritz Schularick",
+   "originalTitle": "Security Sunday: Europas Milliardenproblem bei der Verteidigung – mit Moritz Schularick",
+   "url": "https://www.politico.eu/podcast/berlin-playbook-podcast/security-sunday-europas-milliardenproblem-bei-der-verteidigung-mit-moritz-schularick/",
+   "source": "Politico Europe",
+   "published": "2026-11-29T04:01:00.000Z",
+   "category": "policy-regulation",
+   "summary": "Politico podcast episode discussing Europe's defence funding gap with economist Moritz Schularick.",
+   "relevance": 2,
+   "tags": [
+    "eu",
+    "defence",
+    "podcast"
+   ]
+  },
+  {
+   "id": "2026-11-29-025",
+   "title": "Police officer set on fire during Albania protests",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/police-officer-set-on-fire-during-albania-protests?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-11-29T01:47:57.000Z",
+   "category": "eu-threat-landscape",
+   "summary": "Student-led anti-government protests in Albania turned violent, with a police officer set on fire during clashes.",
+   "relevance": 2,
+   "tags": [
+    "albania",
+    "civil-unrest"
+   ]
+  },
+  {
+   "id": "2026-11-29-043",
+   "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+   "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+   "source": "Simon Willison",
+   "published": "2026-11-28T17:45:40.000Z",
+   "category": "ai-security",
+   "summary": "Commentary noting that late-2026 frontier LLMs produce code-defined illustrations that are easier to iterate on than outputs from dedicated image models.",
+   "relevance": 2,
+   "tags": [
+    "ai",
+    "llm"
+   ]
+  },
+  {
+   "id": "2026-11-29-046",
+   "title": "Albania’s Independence Day rocked by violent protests over corruption",
+   "url": "https://www.politico.eu/article/albania-independence-day-rocked-by-violent-protests-over-corruption/",
+   "source": "Politico Europe",
+   "published": "2026-11-28T17:23:47.000Z",
+   "category": "eu-threat-landscape",
+   "summary": "Albania's Independence Day was marked by violent anti-corruption protests, injuring protesters, journalists and police officers.",
+   "relevance": 2,
+   "tags": [
+    "albania",
+    "civil-unrest"
+   ]
+  }
+ ],
+ "radar": {
+  "since": "2026-11-28",
+  "generatedAt": "2026-11-29T06:46:29.800Z",
+  "total": 1,
+  "sources": [
+   {
+    "name": "CISA KEV",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+    "license": "CC0 1.0",
+    "key": "kev",
+    "ok": true,
+    "items": 0
+   },
+   {
+    "name": "Ethiack Zero",
+    "url": "https://zero.ethiack.com",
+    "license": "CC BY 4.0",
+    "key": "zero",
+    "ok": true,
+    "items": 1
+   },
+   {
+    "name": "ENISA EUVD",
+    "url": "https://euvd.enisa.europa.eu/",
+    "license": "ENISA terms",
+    "key": "euvd",
+    "ok": true,
+    "items": 0
+   },
+   {
+    "name": "FIRST EPSS",
+    "url": "https://www.first.org/epss/",
+    "license": "FIRST EPSS usage",
+    "key": "epss",
+    "ok": true,
+    "items": 0
+   }
+  ],
+  "items": [
+   {
+    "cve": "CVE-2026-138294",
+    "title": "Path traversal in GPAC httpout filter",
+    "vendor": "gpac",
+    "product": "gpac",
+    "summary": "GPAC releases before 26.07.0 are affected by a path traversal issue in the httpout filter. An unauthenticated remote attacker may retrieve files outside the configured rdirs directory if the HTTP output service is exposed and the files are readable by the GPAC process.",
+    "zeroExploit": "2026-11-28",
+    "cvss": 8.7,
+    "mitigation": "Upgrade GPAC to version 26.07.0 or later. Until upgraded, restrict access to the httpout service to trusted clients and prevent it from being Internet-accessible.",
+    "signals": [
+     "zero"
+    ],
+    "links": {
+     "cve": "https://www.cve.org/CVERecord?id=CVE-2026-138294",
+     "zero": "https://zero.ethiack.com/e/CVE-2026-138294"
+    }
+   }
+  ]
+ }
+}
