@@ -1,0 +1,728 @@
+{
+ "date": "2026-11-30",
+ "generatedAt": "2026-11-30T06:46:37.215Z",
+ "model": "claude-opus-5",
+ "editorial": "done",
+ "itemCount": 32,
+ "feeds": [
+  {
+   "name": "Al Jazeera",
+   "ok": true,
+   "items": 12
+  },
+  {
+   "name": "AP News (via Google News)",
+   "ok": true,
+   "items": 12
+  },
+  {
+   "name": "BBC World",
+   "ok": true,
+   "items": 12
+  },
+  {
+   "name": "BleepingComputer",
+   "ok": true,
+   "items": 2
+  },
+  {
+   "name": "BSI Germany",
+   "ok": false,
+   "error": "HTTP 403"
+  },
+  {
+   "name": "CERT-EU",
+   "ok": true,
+   "items": 3
+  },
+  {
+   "name": "CERT-FR",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "CERT.at",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "CISA Advisories",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "CyberScoop",
+   "ok": true,
+   "items": 1
+  },
+  {
+   "name": "Dark Reading",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Defense One",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "DW World",
+   "ok": true,
+   "items": 3
+  },
+  {
+   "name": "EDPB",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "ENISA",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "ESET WeLiveSecurity",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "EU Commission – Digital",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Euractiv (via Google News)",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Euronews – Europe",
+   "ok": false,
+   "error": "HTTP 404"
+  },
+  {
+   "name": "Europol",
+   "ok": true,
+   "items": 3
+  },
+  {
+   "name": "Google Threat Intelligence",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Help Net Security",
+   "ok": true,
+   "items": 4
+  },
+  {
+   "name": "IAPP",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Krebs on Security",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Microsoft Security Blog",
+   "ok": true,
+   "items": 1
+  },
+  {
+   "name": "NCSC UK",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "NKI Hungary",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "NPR World",
+   "ok": true,
+   "items": 6
+  },
+  {
+   "name": "OpenAI News",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Politico Europe",
+   "ok": true,
+   "items": 10
+  },
+  {
+   "name": "Rapid7 Blog",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Reuters (via Google News)",
+   "ok": true,
+   "items": 8
+  },
+  {
+   "name": "Reuters World (via Google News)",
+   "ok": true,
+   "items": 12
+  },
+  {
+   "name": "SANS ISC",
+   "ok": true,
+   "items": 5
+  },
+  {
+   "name": "Schneier on Security",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "SecurityWeek",
+   "ok": true,
+   "items": 1
+  },
+  {
+   "name": "Simon Willison",
+   "ok": true,
+   "items": 2
+  },
+  {
+   "name": "Talos Intelligence",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "The Hacker News",
+   "ok": true,
+   "items": 1
+  },
+  {
+   "name": "The Record",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "The Register – Security",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Unit 42",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Wired – AI",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Zero Day Initiative",
+   "ok": true,
+   "items": 0
+  }
+ ],
+ "items": [
+  {
+   "id": "2026-11-30-004",
+   "title": "2026-021: High Severity Vulnerability in Java SE and OpenJDK",
+   "url": "https://cert.europa.eu/publications/security-advisories/2026-021/",
+   "source": "CERT-EU",
+   "published": "2026-11-30T06:45:15.425Z",
+   "category": "vulns-malware-ttps",
+   "summary": "CERT-EU advisory on CVE-2026-114938, a high severity OpenJDK/Java SE flaw that can lead to unauthenticated remote code execution. Patch internet-facing Java applications first.",
+   "relevance": 5,
+   "tags": [
+    "cve",
+    "java",
+    "patching"
+   ]
+  },
+  {
+   "id": "2026-11-30-005",
+   "title": "2026-020: Critical Vulnerabilities in Citrix NetScaler ADC and NetScaler Gateway",
+   "url": "https://cert.europa.eu/publications/security-advisories/2026-020/",
+   "source": "CERT-EU",
+   "published": "2026-11-30T06:45:15.425Z",
+   "category": "vulns-malware-ttps",
+   "summary": "Cloud Software Group fixed 28 memory flaws in Citrix NetScaler ADC/Gateway; CVE-2026-120868 affects all deployments including default configurations. No exploitation reported, but CERT-EU urges upgrades.",
+   "relevance": 5,
+   "tags": [
+    "cve",
+    "citrix",
+    "dos"
+   ]
+  },
+  {
+   "id": "2026-11-30-006",
+   "title": "2026-022: Critical vulnerabilities in Nginx",
+   "url": "https://cert.europa.eu/publications/security-advisories/2026-022/",
+   "source": "CERT-EU",
+   "published": "2026-11-30T06:45:15.424Z",
+   "category": "vulns-malware-ttps",
+   "summary": "F5 patched five NGINX vulnerabilities allowing unauthenticated remote code execution as the worker process; a PoC exists for CVE-2026-123007 but no in-the-wild exploitation yet.",
+   "relevance": 5,
+   "tags": [
+    "cve",
+    "nginx",
+    "rce"
+   ]
+  },
+  {
+   "id": "2026-11-30-013",
+   "title": "Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic",
+   "url": "https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html",
+   "source": "The Hacker News",
+   "published": "2026-11-30T05:46:07.000Z",
+   "category": "vulns-malware-ttps",
+   "summary": "CVE-2026-124286 (CVSS 9.1) in Erlang/OTP's TLS/SSH implementation lets attackers impersonate legitimate HTTPS/TLS servers and intercept encrypted traffic, affecting clients with full server authentication.",
+   "relevance": 5,
+   "tags": [
+    "cve",
+    "tls",
+    "erlang"
+   ]
+  },
+  {
+   "id": "2026-11-30-010",
+   "title": "European, Asian banks to boost spending on 'data repatriation' to loosen dependence on US providers",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPd1BUNmZPU0E1N01NeloydURXTjVDRFlXNEVTNzZtUGZiNm1uRlZPd24wWmVzWW8tclRTYklRczRiMHVUMVU2WG1jVkkzeldySXRBb2ZTcjg4VFdLek1zUTJRUGZIc1RBLXB1NUZYekt1Smw3WTRDX0FmVTlFUHZSalVMMFpsRWcxMkN5TVF4QjgySDBrOEZrWWt2Y1NUaHhST2o5cy0yelNLeDVvRjZKZFZ4ZkZkcW5CcXNVbm01Vm9uVkxFWVE?oc=5",
+   "source": "Reuters (via Google News)",
+   "published": "2026-11-30T06:02:00.000Z",
+   "category": "policy-regulation",
+   "summary": "Reuters reports European and Asian banks plan to increase spending on 'data repatriation' to reduce dependence on US cloud and technology providers.",
+   "relevance": 4,
+   "tags": [
+    "sovereignty",
+    "cloud",
+    "banking"
+   ]
+  },
+  {
+   "id": "2026-11-30-027",
+   "title": "Who controls Europe’s satellite future",
+   "url": "https://www.politico.eu/sponsored-content/who-controls-europes-satellite-future/",
+   "source": "Politico Europe",
+   "published": "2026-11-30T04:00:00.000Z",
+   "category": "policy-regulation",
+   "summary": "Analysis of the EU's IRIS² satellite constellation and how governance of the underlying infrastructure will determine its strategic value for European connectivity.",
+   "relevance": 4,
+   "tags": [
+    "satellite",
+    "sovereignty",
+    "telecom"
+   ]
+  },
+  {
+   "id": "2026-11-30-053",
+   "title": "Backdoored PHP Obfuscator, (Sun, Nov 29th)",
+   "url": "https://isc.sans.edu/diary/rss/33556",
+   "source": "SANS ISC",
+   "published": "2026-11-29T21:02:10.000Z",
+   "category": "vulns-malware-ttps",
+   "summary": "SANS ISC reports a web-based PHP obfuscation service that silently injects its own backdoor into the code it processes, a supply chain risk for developers using such tools.",
+   "relevance": 4,
+   "tags": [
+    "backdoor",
+    "php",
+    "supplychain"
+   ]
+  },
+  {
+   "id": "2026-11-30-055",
+   "title": "Cryptographers form review group in the midst of rumors over encryption discoveries",
+   "url": "https://cyberscoop.com/cryptography-incident-review-group-ai-encryption-rumors/",
+   "source": "CyberScoop",
+   "published": "2026-11-29T18:49:02.000Z",
+   "category": "ai-security",
+   "summary": "A Cryptography Incident Review Group has been formed following online speculation about possible AI-driven advances against encryption; no public evidence confirms a practical break.",
+   "relevance": 4,
+   "tags": [
+    "crypto",
+    "ai",
+    "governance"
+   ]
+  },
+  {
+   "id": "2026-11-30-059",
+   "title": "New Balance Japan suffers breach exposing 3.7 million customer records",
+   "url": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
+   "source": "BleepingComputer",
+   "published": "2026-11-29T15:16:42.000Z",
+   "category": "incidents-threats",
+   "summary": "New Balance Japan disclosed a third-party data breach exposing 3.74 million online store customer records, another reminder of supplier-driven data exposure.",
+   "relevance": 4,
+   "tags": [
+    "databreach",
+    "thirdparty"
+   ]
+  },
+  {
+   "id": "2026-11-30-073",
+   "title": "Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not Impacted",
+   "url": "https://www.securityweek.com/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted/",
+   "source": "SecurityWeek",
+   "published": "2026-11-29T08:30:58.000Z",
+   "category": "incidents-threats",
+   "summary": "Attackers breached a US Air Force cloud computing system, though officials say critical components were unaffected; the White House NSC and Homeland Security Council are involved in the investigation.",
+   "relevance": 4,
+   "tags": [
+    "breach",
+    "cloud",
+    "government"
+   ]
+  },
+  {
+   "id": "2026-11-30-002",
+   "title": "Law enforcement follow crypto money trail behind billion-euro illegal streaming industry",
+   "url": "https://www.europol.europa.eu/media-press/newsroom/news/law-enforcement-follow-crypto-money-trail-behind-billion-euro-illegal-streaming-industry",
+   "source": "Europol",
+   "published": "2026-11-30T06:45:16.289Z",
+   "category": "eu-threat-landscape",
+   "summary": "Europol coordinated an 11-country operation in Seville tracing cryptocurrency payments financing illegal IPTV networks, working with the crypto industry to map criminal finances.",
+   "relevance": 3,
+   "tags": [
+    "europol",
+    "crypto",
+    "piracy"
+   ]
+  },
+  {
+   "id": "2026-11-30-028",
+   "title": "Europe’s digital oxygen",
+   "url": "https://www.politico.eu/sponsored-content/europes-digital-oxygen/",
+   "source": "Politico Europe",
+   "published": "2026-11-30T04:00:00.000Z",
+   "category": "policy-regulation",
+   "summary": "Politico commentary arguing mobile connectivity is foundational to Europe's digital ambitions.",
+   "relevance": 3,
+   "tags": [
+    "telecom",
+    "eu"
+   ]
+  },
+  {
+   "id": "2026-11-30-029",
+   "title": "Q&A: Inside the fight against AI-powered travel fraud",
+   "url": "https://www.politico.eu/sponsored-content/qa-inside-the-fight-against-ai-powered-travel-fraud/",
+   "source": "Politico Europe",
+   "published": "2026-11-30T04:00:00.000Z",
+   "category": "ai-security",
+   "summary": "Booking.com CSO Marnie Wilking discusses AI-powered travel fraud and the need for timely information-sharing and cross-border coordination.",
+   "relevance": 3,
+   "tags": [
+    "ai",
+    "fraud"
+   ]
+  },
+  {
+   "id": "2026-11-30-030",
+   "title": "Iran’s ‘two-day proposal’ to open Strait of Hormuz on table, Araghchi says",
+   "url": "https://www.aljazeera.com/news/2026/11/30/irans-two-day-proposal-to-open-strait-of-hormuz-on-table-araghchi-says?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-11-30T03:57:40.000Z",
+   "category": "global-security",
+   "summary": "Iran says a two-day proposal to reopen the Strait of Hormuz is on the table; its navy reports three oil tankers struck mines there.",
+   "relevance": 3,
+   "tags": [
+    "geopolitics",
+    "maritime"
+   ]
+  },
+  {
+   "id": "2026-11-30-038",
+   "title": "Australia's financial system faces rising risks from AI, central banker says",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPWGZ0WnJDTVhCb2hmcXJneXRsd21mbzNNWE5uUDJHWGRDVzBKLWl1WjY1ZURXb2VaVl9CVUZSb3NwNlc0YnZ4djk4MUtxdDVKdDlqUWVhWWlUTEpxc0sxT251VDZYd1Y1dnN5dEc5T1FteWlsMFlFMDdIRkVWeEkwYjdBUXpERy1GN3R3VVN5UjBCV0w3c2JOUm5fY1NFMzhaQjYwTzJNVjQxR3RpQ3BYdFNudlNVNmxmTWNwR1JfMA?oc=5",
+   "source": "Reuters (via Google News)",
+   "published": "2026-11-30T02:22:00.000Z",
+   "category": "ai-security",
+   "summary": "An Australian central banker warns that AI adoption is raising systemic risks for the country's financial system.",
+   "relevance": 3,
+   "tags": [
+    "ai",
+    "finance",
+    "risk"
+   ]
+  },
+  {
+   "id": "2026-11-30-056",
+   "title": "Defending against ARTEX with Microsoft Perception",
+   "url": "https://www.microsoft.com/en-us/security/blog/2026/11/29/defending-against-artex-with-microsoft-perception/",
+   "source": "Microsoft Security Blog",
+   "published": "2026-11-29T18:15:41.000Z",
+   "category": "vulns-malware-ttps",
+   "summary": "Microsoft describes defending against the fast-moving ARTEX threat using Microsoft Perception to convert threat intelligence into exposure checks, detections and prioritised fixes. Vendor-authored.",
+   "relevance": 3,
+   "tags": [
+    "threatintel",
+    "microsoft"
+   ]
+  },
+  {
+   "id": "2026-11-30-071",
+   "title": "Wireshark 4.6.10 Released, (Sun, Nov 29th)",
+   "url": "https://isc.sans.edu/diary/rss/33540",
+   "source": "SANS ISC",
+   "published": "2026-11-29T09:21:14.000Z",
+   "category": "vulns-malware-ttps",
+   "summary": "Wireshark 4.6.10 fixes 39 vulnerabilities and 14 bugs; analyst workstations running Wireshark should be updated.",
+   "relevance": 3,
+   "tags": [
+    "wireshark",
+    "patching"
+   ]
+  },
+  {
+   "id": "2026-11-30-072",
+   "title": "Week in review: Exploited Microsoft Entra Connect Health flaw, GL.iNet cloud compromised",
+   "url": "https://www.helpnetsecurity.com/2026/11/29/week-in-review-exploited-microsoft-entra-connect-health-flaw-gl-inet-cloud-compromised/",
+   "source": "Help Net Security",
+   "published": "2026-11-29T09:00:10.000Z",
+   "category": "incidents-threats",
+   "summary": "Weekly round-up covering an exploited Microsoft Entra Connect Health flaw, the GL.iNet cloud compromise and an open-source AI penetration testing tool.",
+   "relevance": 3,
+   "tags": [
+    "roundup",
+    "entra",
+    "ai"
+   ]
+  },
+  {
+   "id": "2026-11-30-007",
+   "title": "Kim Jong Un to visit China, says state media",
+   "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2026-11-30T06:37:43.000Z",
+   "category": "global-security",
+   "summary": "North Korean state media announced Kim Jong Un will travel to China, his second meeting with Xi this year.",
+   "relevance": 2,
+   "tags": [
+    "geopolitics"
+   ]
+  },
+  {
+   "id": "2026-11-30-009",
+   "title": "Spain's far right eyeing role in power for first time in 51 years",
+   "url": "https://www.bbc.co.uk/news/videos/c65y190jx9gqo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2026-11-30T06:03:19.000Z",
+   "category": "global-security",
+   "summary": "Spain's People's Party and far-right Vox could form a parliamentary majority, potentially bringing the far right into national government for the first time in 51 years.",
+   "relevance": 2,
+   "tags": [
+    "elections",
+    "eu"
+   ]
+  },
+  {
+   "id": "2026-11-30-011",
+   "title": "Why the current security turmoil is CISOs’ best opportunity in years",
+   "url": "https://www.helpnetsecurity.com/2026/11/30/ciso-cybersecurity-strategy-opportunity/",
+   "source": "Help Net Security",
+   "published": "2026-11-30T06:00:43.000Z",
+   "category": "incidents-threats",
+   "summary": "Opinion article arguing that the current wave of breaches, supply chain issues and AI-enabled attacks gives CISOs leverage to drive change.",
+   "relevance": 2,
+   "tags": [
+    "ciso",
+    "strategy"
+   ]
+  },
+  {
+   "id": "2026-11-30-015",
+   "title": "Yemen president to continue military operations ‘until Houthis defeated’",
+   "url": "https://www.aljazeera.com/news/2026/11/30/yemen-president-to-continue-military-operations-until-houthis-defeated?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-11-30T05:41:56.000Z",
+   "category": "global-security",
+   "summary": "Yemen's president says military operations across Marib, Taiz, Saada and Hodeidah will continue until the Houthis are defeated.",
+   "relevance": 2,
+   "tags": [
+    "conflict"
+   ]
+  },
+  {
+   "id": "2026-11-30-016",
+   "title": "Building a SOC team that stays means giving analysts a career path",
+   "url": "https://www.helpnetsecurity.com/2026/11/30/soc-team-retention-video/",
+   "source": "Help Net Security",
+   "published": "2026-11-30T05:30:22.000Z",
+   "category": "incidents-threats",
+   "summary": "CyberProof's GM argues SOC analyst retention depends on career paths into threat hunting, detection engineering and DFIR, citing 8-16% attrition.",
+   "relevance": 2,
+   "tags": [
+    "soc",
+    "talent"
+   ]
+  },
+  {
+   "id": "2026-11-30-017",
+   "title": "Spain's conservatives celebrate win, but can they reach deal to govern with Vox?",
+   "url": "https://www.bbc.co.uk/news/articles/cwp9d7yn5rygo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2026-11-30T05:19:34.000Z",
+   "category": "global-security",
+   "summary": "Analysis of whether Spain's PP can strike a national governing deal with Vox after its election win.",
+   "relevance": 2,
+   "tags": [
+    "elections",
+    "eu"
+   ]
+  },
+  {
+   "id": "2026-11-30-018",
+   "title": "Spain shifts to the right — what does that mean for Europe?",
+   "url": "https://www.politico.eu/podcast/brussels-playbook-podcast/spain-shifts-to-the-right-what-does-that-mean-for-europe/",
+   "source": "Politico Europe",
+   "published": "2026-11-30T05:05:00.000Z",
+   "category": "policy-regulation",
+   "summary": "Politico newsletter examining what Spain's rightward electoral shift could mean for EU politics.",
+   "relevance": 2,
+   "tags": [
+    "eu",
+    "politics"
+   ]
+  },
+  {
+   "id": "2026-11-30-020",
+   "title": "Hottest cybersecurity open-source tools of the month: November 2026",
+   "url": "https://www.helpnetsecurity.com/2026/11/30/hottest-cybersecurity-open-source-tools-of-the-month-november-2026/",
+   "source": "Help Net Security",
+   "published": "2026-11-30T05:00:04.000Z",
+   "category": "vulns-malware-ttps",
+   "summary": "Round-up of notable open-source security tools released in November 2026, including IPFire's fireperf network testing tool for firewalls and routers.",
+   "relevance": 2,
+   "tags": [
+    "opensource",
+    "tools"
+   ]
+  },
+  {
+   "id": "2026-11-30-023",
+   "title": "Spain swings to the right, handing Vox kingmaker role",
+   "url": "https://www.aljazeera.com/news/2026/11/30/spain-swings-right-as-vox-comes-within-reach-of-power?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-11-30T04:34:32.000Z",
+   "category": "global-security",
+   "summary": "Spain's election gives Vox a kingmaker role, potentially entering national government for the first time since 1975.",
+   "relevance": 2,
+   "tags": [
+    "elections",
+    "eu"
+   ]
+  },
+  {
+   "id": "2026-11-30-045",
+   "title": "North Korea's Kim to visit China as ties deepen, Trump speculation grows",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOWUwtTmhSZXFLMFo2U2hURlFQX0lJcUUxUDFHRGJOeHdZelNkeDcyX0Z5VnVwOGpQdzczT0ZZXy1IcF9GcWpDTlYwLTdaVkRpUmJiSFF4MEtvMURFZ1N1Z0wxVmpFSjlWQzZBRUxHbE54ODBIZm5YY19QTk9xR2E2TEZhaHYxYWNVbUxxdko1VlhpdzdzaUl6NVBGWk5acE5K?oc=5",
+   "source": "Reuters World (via Google News)",
+   "published": "2026-11-30T01:22:00.000Z",
+   "category": "global-security",
+   "summary": "Reuters reports Kim Jong Un will visit China amid deepening ties and speculation about US engagement.",
+   "relevance": 2,
+   "tags": [
+    "geopolitics"
+   ]
+  },
+  {
+   "id": "2026-11-30-048",
+   "title": "Taiwan's Gigabyte traces banned Nvidia chips reportedly in China to Malaysian customer",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTERyVW5SQ2FCNVJFTE1qd09TUWNCd3hzMFVCVVlCeDJ4MWdLR2l1bjFiLW8wLXZkaXlSMUZXX1ZMYmsyUFNMRlkwU1VGckEwdEpta1pyYVUzOXlrZGRua1FUbUhYRndVeGUzVXRkcWdUVW1qNEF4dDhVOHRzOVppX1hMdHBMbnhLTEw5RHR0X0s3Q2wwS3docU8wSTZ4QjJZTXVxQjBTOHNSdWZSa0JGeDNNWkxwVHIzUXpMTQ?oc=5",
+   "source": "Reuters World (via Google News)",
+   "published": "2026-11-30T00:32:00.000Z",
+   "category": "global-security",
+   "summary": "Gigabyte says banned Nvidia chips reportedly found in China were traced to a Malaysian customer, highlighting export-control circumvention risks.",
+   "relevance": 2,
+   "tags": [
+    "supplychain",
+    "exportcontrol"
+   ]
+  },
+  {
+   "id": "2026-11-30-049",
+   "title": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison",
+   "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
+   "source": "Simon Willison",
+   "published": "2026-11-29T23:58:09.000Z",
+   "category": "ai-security",
+   "summary": "Simon Willison discusses on Lenny's Podcast how coding agents have changed software engineering over the past year and why experienced engineers remain needed.",
+   "relevance": 2,
+   "tags": [
+    "ai",
+    "devsecops"
+   ]
+  },
+  {
+   "id": "2026-11-30-069",
+   "title": "Holiday Hack Challenge 2026 is Now Open, (Sun, Nov 29th)",
+   "url": "https://isc.sans.edu/diary/rss/33544",
+   "source": "SANS ISC",
+   "published": "2026-11-29T09:24:12.000Z",
+   "category": "vulns-malware-ttps",
+   "summary": "The SANS 2026 Holiday Hack Challenge has opened, offering free hands-on security exercises useful for team training.",
+   "relevance": 2,
+   "tags": [
+    "training",
+    "ctf"
+   ]
+  },
+  {
+   "id": "2026-11-30-070",
+   "title": "&#xa;YARA-X 1.24.0 & YARA-X 1.25.0 Release, (Sun, Nov 29th)",
+   "url": "https://isc.sans.edu/diary/rss/33542",
+   "source": "SANS ISC",
+   "published": "2026-11-29T09:23:32.000Z",
+   "category": "vulns-malware-ttps",
+   "summary": "YARA-X releases 1.24.0 and 1.25.0 deliver 8 improvements and 15 bugfixes for detection engineering teams.",
+   "relevance": 2,
+   "tags": [
+    "yara",
+    "tools"
+   ]
+  }
+ ],
+ "radar": {
+  "since": "2026-11-29",
+  "generatedAt": "2026-11-30T06:46:37.214Z",
+  "total": 0,
+  "sources": [
+   {
+    "name": "CISA KEV",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+    "license": "CC0 1.0",
+    "key": "kev",
+    "ok": true,
+    "items": 0
+   },
+   {
+    "name": "Ethiack Zero",
+    "url": "https://zero.ethiack.com",
+    "license": "CC BY 4.0",
+    "key": "zero",
+    "ok": true,
+    "items": 0
+   },
+   {
+    "name": "ENISA EUVD",
+    "url": "https://euvd.enisa.europa.eu/",
+    "license": "ENISA terms",
+    "key": "euvd",
+    "ok": true,
+    "items": 0
+   },
+   {
+    "name": "FIRST EPSS",
+    "url": "https://www.first.org/epss/",
+    "license": "FIRST EPSS usage",
+    "key": "epss",
+    "ok": true,
+    "items": 0
+   }
+  ],
+  "items": []
+ }
+}
