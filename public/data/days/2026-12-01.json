@@ -1,0 +1,1020 @@
+{
+ "date": "2026-12-01",
+ "generatedAt": "2026-12-01T06:47:01.822Z",
+ "model": "claude-opus-5",
+ "editorial": "done",
+ "itemCount": 43,
+ "feeds": [
+  {
+   "name": "Al Jazeera",
+   "ok": true,
+   "items": 12
+  },
+  {
+   "name": "AP News (via Google News)",
+   "ok": true,
+   "items": 4
+  },
+  {
+   "name": "BBC World",
+   "ok": true,
+   "items": 12
+  },
+  {
+   "name": "BleepingComputer",
+   "ok": true,
+   "items": 10
+  },
+  {
+   "name": "BSI Germany",
+   "ok": false,
+   "error": "HTTP 403"
+  },
+  {
+   "name": "CERT-EU",
+   "ok": true,
+   "items": 3
+  },
+  {
+   "name": "CERT-FR",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "CERT.at",
+   "ok": true,
+   "items": 1
+  },
+  {
+   "name": "CISA Advisories",
+   "ok": true,
+   "items": 2
+  },
+  {
+   "name": "CyberScoop",
+   "ok": true,
+   "items": 5
+  },
+  {
+   "name": "Dark Reading",
+   "ok": true,
+   "items": 5
+  },
+  {
+   "name": "Defense One",
+   "ok": true,
+   "items": 1
+  },
+  {
+   "name": "DW World",
+   "ok": true,
+   "items": 7
+  },
+  {
+   "name": "EDPB",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "ENISA",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "ESET WeLiveSecurity",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "EU Commission – Digital",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Euractiv (via Google News)",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Euronews – Europe",
+   "ok": false,
+   "error": "HTTP 404"
+  },
+  {
+   "name": "Europol",
+   "ok": true,
+   "items": 3
+  },
+  {
+   "name": "Google Threat Intelligence",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Help Net Security",
+   "ok": true,
+   "items": 10
+  },
+  {
+   "name": "IAPP",
+   "ok": true,
+   "items": 1
+  },
+  {
+   "name": "Krebs on Security",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Microsoft Security Blog",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "NCSC UK",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "NKI Hungary",
+   "ok": true,
+   "items": 5
+  },
+  {
+   "name": "NPR World",
+   "ok": true,
+   "items": 7
+  },
+  {
+   "name": "OpenAI News",
+   "ok": true,
+   "items": 1
+  },
+  {
+   "name": "Politico Europe",
+   "ok": true,
+   "items": 10
+  },
+  {
+   "name": "Rapid7 Blog",
+   "ok": true,
+   "items": 1
+  },
+  {
+   "name": "Reuters (via Google News)",
+   "ok": true,
+   "items": 12
+  },
+  {
+   "name": "Reuters World (via Google News)",
+   "ok": true,
+   "items": 12
+  },
+  {
+   "name": "SANS ISC",
+   "ok": true,
+   "items": 3
+  },
+  {
+   "name": "Schneier on Security",
+   "ok": true,
+   "items": 2
+  },
+  {
+   "name": "SecurityWeek",
+   "ok": true,
+   "items": 6
+  },
+  {
+   "name": "Simon Willison",
+   "ok": true,
+   "items": 1
+  },
+  {
+   "name": "Talos Intelligence",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "The Hacker News",
+   "ok": true,
+   "items": 12
+  },
+  {
+   "name": "The Record",
+   "ok": true,
+   "items": 5
+  },
+  {
+   "name": "The Register – Security",
+   "ok": true,
+   "items": 6
+  },
+  {
+   "name": "Unit 42",
+   "ok": true,
+   "items": 1
+  },
+  {
+   "name": "Wired – AI",
+   "ok": true,
+   "items": 3
+  },
+  {
+   "name": "Zero Day Initiative",
+   "ok": true,
+   "items": 0
+  }
+ ],
+ "items": [
+  {
+   "id": "2026-12-01-002",
+   "title": "SAP confirms cyberattack, source code may be at risk",
+   "originalTitle": "2026. 11. 30. Az SAP megerősítette a kibertámadást, a forráskód is veszélyben lehet A német szoftveróriás, az SAP megerősítette, hogy biztonsági incidens érte. A sajtóértesülések szerint a támadók be…",
+   "url": "https://nki.gov.hu/it-biztonsag/hirek/sap-incidens/",
+   "source": "NKI Hungary",
+   "published": "2026-12-01T06:45:18.652Z",
+   "category": "eu-threat-landscape",
+   "summary": "German software vendor SAP confirmed a security incident; press reports suggest attackers may have accessed internal systems and potentially source code. Supply-chain risk for enterprise SAP users.",
+   "relevance": 5,
+   "tags": [
+    "supply-chain",
+    "incident",
+    "sap"
+   ]
+  },
+  {
+   "id": "2026-12-01-010",
+   "title": "2026-022: Critical vulnerabilities in Nginx",
+   "url": "https://cert.europa.eu/publications/security-advisories/2026-022/",
+   "source": "CERT-EU",
+   "published": "2026-12-01T06:45:17.516Z",
+   "category": "vulns-malware-ttps",
+   "summary": "F5 disclosed five NGINX vulnerabilities allowing unauthenticated remote code execution as the worker process. A PoC exists for CVE-2026-123007; no in-the-wild exploitation yet. CERT-EU urges prioritising internet-facing systems.",
+   "relevance": 5,
+   "tags": [
+    "cve",
+    "nginx",
+    "rce"
+   ]
+  },
+  {
+   "id": "2026-12-01-012",
+   "title": "2026-020: Critical Vulnerabilities in Citrix NetScaler ADC and NetScaler Gateway",
+   "url": "https://cert.europa.eu/publications/security-advisories/2026-020/",
+   "source": "CERT-EU",
+   "published": "2026-12-01T06:45:17.516Z",
+   "category": "vulns-malware-ttps",
+   "summary": "Citrix patched 28 memory flaws in NetScaler ADC and Gateway; CVE-2026-120868 affects every deployment including default configurations, causing unpredictable behaviour and DoS. No known exploitation yet.",
+   "relevance": 5,
+   "tags": [
+    "cve",
+    "citrix",
+    "patch"
+   ]
+  },
+  {
+   "id": "2026-12-01-015",
+   "title": "AI agents now hunt leaked GitHub secrets faster than teams can revoke them",
+   "url": "https://www.helpnetsecurity.com/2026/12/01/gitguardian-automated-credential-rotation/",
+   "source": "Help Net Security",
+   "published": "2026-12-01T06:30:17.000Z",
+   "category": "incidents-threats",
+   "summary": "Microsoft Threat Intelligence described an AI agent using the open-source ARTEX pentesting framework that found a leaked client secret on GitHub, signed into Entra ID as a service principal and pulled Azure Key Vault data within five minutes.",
+   "relevance": 5,
+   "tags": [
+    "ai",
+    "secrets",
+    "entra-id"
+   ]
+  },
+  {
+   "id": "2026-12-01-083",
+   "title": "Defending Against Malicious Use of Agentic Offensive Frameworks",
+   "url": "https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks",
+   "source": "CISA Advisories",
+   "published": "2026-11-30T12:00:00.000Z",
+   "category": "vulns-malware-ttps",
+   "summary": "CISA guidance on defending against agentic offensive frameworks such as ARTEX, Cairn, PentAGI, HexStrike and Cyber Strike AI, which it has seen used in numerous US incidents to scale intrusions.",
+   "relevance": 5,
+   "tags": [
+    "ai",
+    "cisa",
+    "ttps"
+   ]
+  },
+  {
+   "id": "2026-12-01-003",
+   "title": "pCloud Pass password manager breached, 2FA did not fully protect users",
+   "originalTitle": "2026. 11. 30. Kibertámadás érte a pCloud Pass jelszókezelőt, a 2FA sem nyújtott teljes védelmet Kibertámadás érte a pCloud Pass jelszókezelő szolgáltatást. Világszerte több felhasználó is arról számo…",
+   "url": "https://nki.gov.hu/it-biztonsag/hirek/kibertamadas-erte-a-pcloud-pass-jelszokezelot-a-2fa-sem-nyujtott-teljes-vedelmet/",
+   "source": "NKI Hungary",
+   "published": "2026-12-01T06:45:18.652Z",
+   "category": "eu-threat-landscape",
+   "summary": "The pCloud Pass password manager service was hit by a cyberattack, with users worldwide reporting problems; two-factor authentication reportedly did not provide complete protection.",
+   "relevance": 4,
+   "tags": [
+    "password-manager",
+    "mfa",
+    "breach"
+   ]
+  },
+  {
+   "id": "2026-12-01-011",
+   "title": "2026-021: High Severity Vulnerability in Java SE and OpenJDK",
+   "url": "https://cert.europa.eu/publications/security-advisories/2026-021/",
+   "source": "CERT-EU",
+   "published": "2026-12-01T06:45:17.516Z",
+   "category": "vulns-malware-ttps",
+   "summary": "Oracle and OpenJDK fixed CVE-2026-114938, a high-severity flaw that can lead to unauthenticated RCE under certain conditions. CERT-EU advises patching internet-facing Java applications first.",
+   "relevance": 4,
+   "tags": [
+    "cve",
+    "java",
+    "rce"
+   ]
+  },
+  {
+   "id": "2026-12-01-014",
+   "title": "Anthropic sends ‘warning shot’ of cracks in advanced encryption",
+   "url": "https://www.politico.com/news/2026/11/30/anthropic-post-quantum-encryption-01185734",
+   "source": "Politico Europe",
+   "published": "2026-12-01T06:32:27.000Z",
+   "category": "ai-security",
+   "summary": "Anthropic's AI-derived cryptanalytic findings may foreshadow weaknesses in post-quantum encryption standards, but carry no real-world consequences today, according to Politico.",
+   "relevance": 4,
+   "tags": [
+    "ai",
+    "pqc",
+    "cryptography"
+   ]
+  },
+  {
+   "id": "2026-12-01-018",
+   "title": "Canadian government detects suspected AI-assisted cyberattack",
+   "url": "https://www.npr.org/2026/12/01/g-s1-156298/canada-suspected-ai-assisted-cyberattack",
+   "source": "NPR World",
+   "published": "2026-12-01T06:21:51.000Z",
+   "category": "incidents-threats",
+   "summary": "Canada reported unauthorized activity in government networks apparently involving AI tools, warning that some public websites and services may be taken offline.",
+   "relevance": 4,
+   "tags": [
+    "ai",
+    "government",
+    "incident"
+   ]
+  },
+  {
+   "id": "2026-12-01-027",
+   "title": "Hackers Exploit Rejetto HFS to Target Check Point Servers as CISA Flags Two Flaws",
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html",
+   "source": "The Hacker News",
+   "published": "2026-12-01T05:10:24.000Z",
+   "category": "vulns-malware-ttps",
+   "summary": "CISA added actively exploited flaws in Rejetto HTTP File Server and TYPO3 to the KEV catalog; attackers are reportedly abusing Rejetto HFS to target Check Point servers.",
+   "relevance": 4,
+   "tags": [
+    "kev",
+    "cve",
+    "exploitation"
+   ]
+  },
+  {
+   "id": "2026-12-01-049",
+   "title": "Claude AI Finds Quantum Attack on ML-KEM and ML-DSA Math, but It Is Far From Practical",
+   "url": "https://thehackernews.com/2026/12/anthropics-ai-discovers-new-attack-on.html",
+   "source": "The Hacker News",
+   "published": "2026-12-01T02:29:47.000Z",
+   "category": "ai-security",
+   "summary": "Anthropic says an unreleased Claude model found a quantum algorithm that theoretically solves some math behind ML-KEM and ML-DSA faster as key sizes grow; 21 independent cryptographers found no practical break.",
+   "relevance": 4,
+   "tags": [
+    "pqc",
+    "ai",
+    "cryptography"
+   ]
+  },
+  {
+   "id": "2026-12-01-065",
+   "title": "Android Fraud Toolkit Puts 182 Banks in Crosshairs",
+   "url": "https://www.darkreading.com/mobile-security/android-fraud-toolkit-182-banks-crosshairs",
+   "source": "Dark Reading",
+   "published": "2026-11-30T22:09:52.000Z",
+   "category": "vulns-malware-ttps",
+   "summary": "Godfather Tech's Android fraud toolkit targets 182 banks and uses AI to assess victims' financial standing, part of a wider trend in mobile crimeware.",
+   "relevance": 4,
+   "tags": [
+    "android",
+    "banking-trojan",
+    "ai"
+   ]
+  },
+  {
+   "id": "2026-12-01-066",
+   "title": "The Evolution of CyberAv3ngers Water and Wastewater Systems Targeting",
+   "url": "https://unit42.paloaltonetworks.com/cyberav3ngers-ics-attacks/",
+   "source": "Unit 42",
+   "published": "2026-11-30T22:00:04.000Z",
+   "category": "vulns-malware-ttps",
+   "summary": "Unit 42 analysed an evolving CyberAv3ngers campaign targeting internet-exposed industrial control systems in water and wastewater utilities.",
+   "relevance": 4,
+   "tags": [
+    "ics",
+    "critical-infrastructure",
+    "apt"
+   ]
+  },
+  {
+   "id": "2026-12-01-077",
+   "title": "Will AI Break Cryptography This Week?",
+   "url": "https://www.schneier.com/blog/archives/2026/11/will-ai-break-cryptography-this-week.html",
+   "source": "Schneier on Security",
+   "published": "2026-11-30T17:45:16.000Z",
+   "category": "ai-security",
+   "summary": "Schneier comments on rumours of an AI-driven cryptanalytic breakthrough and the new Cryptography Incident Review Group, stressing the gap between publishable results and breaking operational traffic.",
+   "relevance": 4,
+   "tags": [
+    "cryptography",
+    "ai",
+    "analysis"
+   ]
+  },
+  {
+   "id": "2026-12-01-078",
+   "title": "Daily summary - 30.11.2026",
+   "originalTitle": "Tageszusammenfassung - 30.11.2026",
+   "url": "https://www.cert.at/de/tagesberichte/2026/11/tagesberichte-30112026",
+   "source": "CERT.at",
+   "published": "2026-11-30T17:27:23.000Z",
+   "category": "eu-threat-landscape",
+   "summary": "CERT.at end-of-day report includes commentary on the proposed NIS2 incident reporting templates and their alignment with ENISA's CIRAS data model.",
+   "relevance": 4,
+   "tags": [
+    "nis2",
+    "cert",
+    "reporting"
+   ]
+  },
+  {
+   "id": "2026-12-01-080",
+   "title": "CVE-2026-125958: N-able N-central Privilege Escalation via Unsigned Upgrade Packages",
+   "url": "https://www.rapid7.com/blog/post/ve-cve-2026-125958-n-able-n-central-privilege-escalation-via-unsigned-upgrade-packages",
+   "source": "Rapid7 Blog",
+   "published": "2026-11-30T14:00:00.000Z",
+   "category": "vulns-malware-ttps",
+   "summary": "Rapid7 disclosed CVE-2026-125958, a privilege escalation in N-able N-central via unsigned upgrade packages, the third link in an unauthenticated root RCE chain affecting this RMM platform.",
+   "relevance": 4,
+   "tags": [
+    "cve",
+    "rmm",
+    "privesc"
+   ]
+  },
+  {
+   "id": "2026-12-01-082",
+   "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+   "url": "https://www.cisa.gov/news-events/alerts/2026/11/30/cisa-adds-two-known-exploited-vulnerabilities-catalog",
+   "source": "CISA Advisories",
+   "published": "2026-11-30T12:00:00.000Z",
+   "category": "vulns-malware-ttps",
+   "summary": "CISA added CVE-2026-61500 (Rejetto HFS weak PRNG) and CVE-2026-125160 (TYPO3 information disclosure) to the KEV catalog based on active exploitation; BOD 26-04 deadlines apply to US federal agencies.",
+   "relevance": 4,
+   "tags": [
+    "kev",
+    "cve",
+    "typo3"
+   ]
+  },
+  {
+   "id": "2026-12-01-001",
+   "title": "Cyberattack hits AFP news distribution platform",
+   "originalTitle": "2026. 11. 30. Kibertámadás érte az AFP hírelosztó platformját Az Agence France-Presse (AFP) nemzetközi hírügynökséget kibertámadás érte. Emiatt le kellett kapcsolnia az AFP Forumot, vagyis az egyik f…",
+   "url": "https://nki.gov.hu/it-biztonsag/hirek/afp-nemzetkozi-hirugynokseg-kibertamadas/",
+   "source": "NKI Hungary",
+   "published": "2026-12-01T06:45:18.652Z",
+   "category": "eu-threat-landscape",
+   "summary": "News agency Agence France-Presse suffered a cyberattack and had to take its AFP Forum distribution platform offline, disrupting one of its main content channels.",
+   "relevance": 3,
+   "tags": [
+    "incident",
+    "media",
+    "europe"
+   ]
+  },
+  {
+   "id": "2026-12-01-004",
+   "title": "UK government suspended services after cybersecurity incident",
+   "originalTitle": "2026. 11. 30. Kiberbiztonsági incidens miatt függesztette fel szolgáltatásait a brit kormány A brit Munkaügyi és Nyugdíjügyi Minisztérium (DWP) előző hét pénteken számolt be arról, hogy kiberbiztonsá…",
+   "url": "https://nki.gov.hu/it-biztonsag/hirek/kiberbiztonsagi-incidens-miatt-fuggesztette-fel-szolgaltatasait-a-brit-kormany/",
+   "source": "NKI Hungary",
+   "published": "2026-12-01T06:45:18.652Z",
+   "category": "eu-threat-landscape",
+   "summary": "The UK Department for Work and Pensions reported a cybersecurity incident that led to the suspension of some services.",
+   "relevance": 3,
+   "tags": [
+    "government",
+    "incident",
+    "uk"
+   ]
+  },
+  {
+   "id": "2026-12-01-006",
+   "title": "The ADM moment: Why privacy law, not AI law, will govern AI agents",
+   "url": "https://iapp.org/news/a/the-adm-moment-why-privacy-law-not-ai-law-will-govern-ai-agents",
+   "source": "IAPP",
+   "published": "2026-12-01T06:45:18.353Z",
+   "category": "policy-regulation",
+   "summary": "IAPP analysis argues that automated decision-making provisions in privacy law, rather than dedicated AI legislation, will be the main legal lever governing AI agents.",
+   "relevance": 3,
+   "tags": [
+    "privacy",
+    "ai",
+    "gdpr"
+   ]
+  },
+  {
+   "id": "2026-12-01-008",
+   "title": "Law enforcement follow crypto money trail behind billion-euro illegal streaming industry",
+   "url": "https://www.europol.europa.eu/media-press/newsroom/news/law-enforcement-follow-crypto-money-trail-behind-billion-euro-illegal-streaming-industry",
+   "source": "Europol",
+   "published": "2026-12-01T06:45:17.968Z",
+   "category": "eu-threat-landscape",
+   "summary": "Police from 11 countries, coordinated by Europol, traced cryptocurrency payments financing Europe's illegal IPTV streaming industry, working with the crypto sector to map criminal financial networks.",
+   "relevance": 3,
+   "tags": [
+    "europol",
+    "crypto",
+    "iptv"
+   ]
+  },
+  {
+   "id": "2026-12-01-021",
+   "title": "The attacks that worked in 2026 didn’t break anything",
+   "url": "https://www.helpnetsecurity.com/2026/12/01/sweet-security-application-security-threats/",
+   "source": "Help Net Security",
+   "published": "2026-12-01T06:00:20.000Z",
+   "category": "incidents-threats",
+   "summary": "Opinion piece arguing that the successful attacks of 2026 were quiet abuses of legitimate functionality rather than noisy exploits, challenging traditional observability-based detection.",
+   "relevance": 3,
+   "tags": [
+    "detection",
+    "appsec"
+   ]
+  },
+  {
+   "id": "2026-12-01-023",
+   "title": "Phishing operator targeting US banks exposed by malware on his own computers",
+   "url": "https://www.helpnetsecurity.com/2026/12/01/kela-u-s-banks-phishing-report/",
+   "source": "Help Net Security",
+   "published": "2026-12-01T05:30:01.000Z",
+   "category": "incidents-threats",
+   "summary": "KELA reported a phishing campaign using 818 domains against customers of 170+ US banks and credit unions; infostealer logs from the operator's own infected machines helped identify him, and evidence was shared with law enforcement.",
+   "relevance": 3,
+   "tags": [
+    "phishing",
+    "banking",
+    "infostealer"
+   ]
+  },
+  {
+   "id": "2026-12-01-033",
+   "title": "Canadian government detects suspected AI-assisted cyberattack, warns some services may go offline",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOOS1GRWl2NkZZbDJoUzNodTNoSnFXLUtSTkJueUJqbE4xdmFPdkFZa0FVYjJOd3NQSlJoZ3pYQzVVTm16c2V1RWxTMFd3VTlLTHB6cTRYdFJDTi14U19melAwQkp2ZFlqaUFaQ3psRnRPMEwwMmtvMVY4d1gzV2hyNnI2T25reUph?oc=5",
+   "source": "AP News (via Google News)",
+   "published": "2026-12-01T04:39:00.000Z",
+   "category": "incidents-threats",
+   "summary": "AP reports the Canadian government detected a suspected AI-assisted cyberattack and warned that some public services may go offline.",
+   "relevance": 3,
+   "tags": [
+    "ai",
+    "government",
+    "incident"
+   ]
+  },
+  {
+   "id": "2026-12-01-034",
+   "title": "Phew! AI hasn’t broken encryption and thrown the world into chaos",
+   "url": "https://www.theregister.com/security/2026/12/01/phew-ai-hasnt-broken-encryption-and-thrown-the-world-into-chaos/5313561",
+   "source": "The Register – Security",
+   "published": "2026-12-01T04:19:46.000Z",
+   "category": "ai-security",
+   "summary": "The Register reports Anthropic's disclosure amounts to a slower and more expensive theoretical attack on NIST post-quantum standards, not a break of current encryption.",
+   "relevance": 3,
+   "tags": [
+    "pqc",
+    "ai",
+    "cryptography"
+   ]
+  },
+  {
+   "id": "2026-12-01-035",
+   "title": "Anthropic unveils method to theoretically break post-quantum encryption",
+   "url": "https://www.aljazeera.com/economy/2026/12/1/anthropic-unveils-algorithm-that-could-theoretically-break-post-quantum-enc?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-01T04:02:53.000Z",
+   "category": "ai-security",
+   "summary": "Anthropic published a theoretical method against post-quantum encryption schemes, stating it poses no practical threat to encrypted data today.",
+   "relevance": 3,
+   "tags": [
+    "pqc",
+    "ai"
+   ]
+  },
+  {
+   "id": "2026-12-01-036",
+   "title": "Canada says some websites may go offline after ‘AI-enabled’ cyberattacks",
+   "url": "https://www.aljazeera.com/economy/2026/12/1/canada-says-some-websites-may-go-offline-amid-ai-enabled-cyberattacks?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-01T04:01:01.000Z",
+   "category": "incidents-threats",
+   "summary": "Canada's foreign minister said the national trade portal was temporarily suspended after an 'AI-enabled' breach, with further websites possibly going offline.",
+   "relevance": 3,
+   "tags": [
+    "ai",
+    "government"
+   ]
+  },
+  {
+   "id": "2026-12-01-050",
+   "title": "Estonia shuts its border with Russia",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/30-11-sv-estonia-russia-border-closures?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-01T02:23:35.000Z",
+   "category": "global-security",
+   "summary": "Estonia closed all five of its border crossings with Russia, cutting one of the last remaining land routes.",
+   "relevance": 3,
+   "tags": [
+    "geopolitics",
+    "baltics"
+   ]
+  },
+  {
+   "id": "2026-12-01-058",
+   "title": "Canada detects AI-enabled cyber intrusion, may take public websites offline",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNNG1WQTNUWVNFajFtRVV4XzY5R05IeDh3STJHSzVUV2ZDUWN1VUQyeC1xV0k3S0Y1MThsN2wxNVp4Y1JWa0xoa1l6dTJ2U2xidUpVV2RYS1ZYUHQweHNjQU9FU2tTTGZabDBtQUdFc1B1MnZBZUx2OW9YUmpCUUxHbUZ2dWQtcWE3R1MyWGNSNE1GSFRMU0dvMVJoR3lGVk5XVk80M2JpYkhmSlh4cTJqZg?oc=5",
+   "source": "Reuters World (via Google News)",
+   "published": "2026-12-01T01:36:00.000Z",
+   "category": "incidents-threats",
+   "summary": "Reuters reports Canada detected an AI-enabled intrusion and may take public websites offline as a precaution.",
+   "relevance": 3,
+   "tags": [
+    "ai",
+    "government"
+   ]
+  },
+  {
+   "id": "2026-12-01-059",
+   "title": "Anthropic’s quantum research is a reason to pay attention, not a reason to worry",
+   "url": "https://cyberscoop.com/anthropic-claude-post-quantum-encryption-research/",
+   "source": "CyberScoop",
+   "published": "2026-12-01T01:29:32.000Z",
+   "category": "ai-security",
+   "summary": "CyberScoop notes Anthropic's quantum research only slightly weakens the math behind two post-quantum standards, with no real-world risk to current security.",
+   "relevance": 3,
+   "tags": [
+    "pqc",
+    "ai"
+   ]
+  },
+  {
+   "id": "2026-12-01-063",
+   "title": "New Google Authenticator update locks iOS 27 users out of accounts",
+   "url": "https://www.bleepingcomputer.com/news/security/google-authenticator-app-crashes-on-ios-blocks-access-to-2fa-codes/",
+   "source": "BleepingComputer",
+   "published": "2026-11-30T23:16:29.000Z",
+   "category": "incidents-threats",
+   "summary": "A new Google Authenticator update crashes on launch on iPhones running iOS 27, locking some users out of their 2FA codes and accounts.",
+   "relevance": 3,
+   "tags": [
+    "mfa",
+    "availability",
+    "mobile"
+   ]
+  },
+  {
+   "id": "2026-12-01-068",
+   "title": "ARTEX may be dangerous, but it's also dumb enough to hack itself",
+   "url": "https://www.theregister.com/security/2026/11/30/artex-may-be-dangerous-but-its-also-dumb-enough-to-hack-itself/5313498",
+   "source": "The Register – Security",
+   "published": "2026-11-30T21:28:18.000Z",
+   "category": "ai-security",
+   "summary": "The Register reports that the ARTEX AI-powered pentesting framework, while dangerous in attacker hands, is error-prone and can misdirect its own attacks.",
+   "relevance": 3,
+   "tags": [
+    "ai",
+    "pentesting",
+    "artex"
+   ]
+  },
+  {
+   "id": "2026-12-01-076",
+   "title": "Relax, Anthropic Probably Didn’t Break Encryption. But It Could Pose a Post-Quantum Threat",
+   "url": "https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research/",
+   "source": "Wired – AI",
+   "published": "2026-11-30T18:02:03.000Z",
+   "category": "ai-security",
+   "summary": "WIRED reports Anthropic's forthcoming research affects post-quantum cryptography candidates rather than encryption in widespread use today.",
+   "relevance": 3,
+   "tags": [
+    "pqc",
+    "ai"
+   ]
+  },
+  {
+   "id": "2026-12-01-079",
+   "title": "Backdoored PHP Obfuscator, (Sun, Nov 29th)",
+   "url": "https://isc.sans.edu/diary/rss/33556",
+   "source": "SANS ISC",
+   "published": "2026-11-30T16:34:34.000Z",
+   "category": "vulns-malware-ttps",
+   "summary": "SANS ISC reports a web-based PHP obfuscation service that inserts its own backdoor into the code it processes.",
+   "relevance": 3,
+   "tags": [
+    "php",
+    "backdoor",
+    "webshell"
+   ]
+  },
+  {
+   "id": "2026-12-01-005",
+   "title": "FIFA falls victim to a cyberattack",
+   "originalTitle": "2026. 11. 30. Kibertámadás áldozata lett a FIFA A FIFA előző hét csütörtökön számolt be arról, hogy kibertámadás érte a szervezetet, viszont nem közölt további részleteket arra vonatkozóan, hogy pont…",
+   "url": "https://nki.gov.hu/it-biztonsag/hirek/kibertamadas-aldozata-lett-a-fifa/",
+   "source": "NKI Hungary",
+   "published": "2026-12-01T06:45:18.652Z",
+   "category": "incidents-threats",
+   "summary": "FIFA disclosed it was targeted by a cyberattack but provided no further details on scope or impact.",
+   "relevance": 2,
+   "tags": [
+    "incident",
+    "sport"
+   ]
+  },
+  {
+   "id": "2026-12-01-016",
+   "title": "Anthropic delays release of its next models by at least 6 weeks",
+   "url": "https://www.politico.eu/article/anthropic-delays-release-of-its-next-models-by-at-least-6-weeks/",
+   "source": "Politico Europe",
+   "published": "2026-12-01T06:28:12.000Z",
+   "category": "ai-security",
+   "summary": "Anthropic CEO Dario Amodei said the company is delaying its next model releases by at least six weeks amid concerns about AI systems autonomously creating future models.",
+   "relevance": 2,
+   "tags": [
+    "ai",
+    "governance"
+   ]
+  },
+  {
+   "id": "2026-12-01-024",
+   "title": "Google to Let Users Stop AI Training on Their Data Without Losing Search History",
+   "url": "https://thehackernews.com/2026/12/google-to-let-users-stop-ai-training-on.html",
+   "source": "The Hacker News",
+   "published": "2026-12-01T05:27:31.000Z",
+   "category": "policy-regulation",
+   "summary": "Google is adding a granular setting allowing users to opt out of their Search activity being used for AI model training while keeping search history enabled.",
+   "relevance": 2,
+   "tags": [
+    "privacy",
+    "ai",
+    "google"
+   ]
+  },
+  {
+   "id": "2026-12-01-025",
+   "title": "North Korea’s Kim Jong Un travels to China for first state visit",
+   "url": "https://www.aljazeera.com/news/2026/12/1/north-korean-leader-kim-travels-to-china-for-first-state-visit?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-01T05:15:15.000Z",
+   "category": "global-security",
+   "summary": "Kim Jong Un travelled to Beijing for his first state visit, with talks on bilateral relations and regional issues expected.",
+   "relevance": 2,
+   "tags": [
+    "geopolitics"
+   ]
+  },
+  {
+   "id": "2026-12-01-026",
+   "title": "Trump administration warns US companies that China has gotten riskier",
+   "url": "https://www.politico.com/news/2026/11/30/trump-administration-china-warning-01185505",
+   "source": "Politico Europe",
+   "published": "2026-12-01T05:11:56.000Z",
+   "category": "policy-regulation",
+   "summary": "The US administration warned American companies that operating in China has become riskier, adding pressure on Beijing amid a fragile trade truce.",
+   "relevance": 2,
+   "tags": [
+    "geopolitics",
+    "supply-chain"
+   ]
+  },
+  {
+   "id": "2026-12-01-038",
+   "title": "Europe is wargaming ‘unimaginable’ climate disaster",
+   "url": "https://www.politico.eu/article/europe-is-wargaming-unimaginable-climate-disaster-amoc/",
+   "source": "Politico Europe",
+   "published": "2026-12-01T04:00:00.000Z",
+   "category": "global-security",
+   "summary": "European authorities are wargaming extreme climate scenarios, with severe cold emerging as a major looming risk alongside heat.",
+   "relevance": 2,
+   "tags": [
+    "resilience",
+    "climate"
+   ]
+  },
+  {
+   "id": "2026-12-01-043",
+   "title": "Amazon's AWS unveils new software bugfinder at annual conference",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUkRwczlKcmJFZXY2Q3ZZWHdoRmNtdnJmamNnaHQtX1h5aHdBNVNQbUY5MVZQc25aUzF5aVRIRTl6LUFuT3Z0VUVqTDhxSGRrTFdKNjJoVUhFQndzcmRIN0swbEVsandXQU1jZHNrWTZIQ0R0Z0ladktYWlBDQVlqV3NyUE1IZ1hBd0FkSDVGVHFYeW1fcDdQRDBpZlEtN0g1Q1dTOXBxSnZBMFE?oc=5",
+   "source": "Reuters (via Google News)",
+   "published": "2026-12-01T03:32:00.000Z",
+   "category": "ai-security",
+   "summary": "AWS introduced a new automated software bug-finding tool at its annual conference.",
+   "relevance": 2,
+   "tags": [
+    "ai",
+    "appsec",
+    "aws"
+   ]
+  },
+  {
+   "id": "2026-12-01-062",
+   "title": "Nonprofit that runs the SAT says some of its student accounts were hacked",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQaGhKYzRUUUxhQU9sZU5FQVdvZ1pVYlpfTXFJX2RYbFZ2Skg3Ml9rbW4yMWg2bnlCOER6LTUxNENyR3o5SWlHdlBLeWk4UmZqaUxDdlN3UEJjR3RxQldrOUZtOGF0ZHNwYTFkanNzaVI4SGpCV2p6N3BGTkY0NFlnRjJQRGZiMDl1czNjOXV1ZXVQbmxXWnVZSngyckZKSlk?oc=5",
+   "source": "AP News (via Google News)",
+   "published": "2026-12-01T00:11:00.000Z",
+   "category": "incidents-threats",
+   "summary": "The nonprofit administering the SAT said some student accounts were compromised.",
+   "relevance": 2,
+   "tags": [
+    "breach",
+    "education"
+   ]
+  },
+  {
+   "id": "2026-12-01-067",
+   "title": "Google to stop blocking search history for users who opt not to share it for AI training",
+   "url": "https://therecord.media/google-allows-search-history-users-opt-out-ai-training",
+   "source": "The Record",
+   "published": "2026-11-30T21:30:00.000Z",
+   "category": "policy-regulation",
+   "summary": "After user protests, Google will stop withholding search history from users who opt out of having their data used for AI training.",
+   "relevance": 2,
+   "tags": [
+    "privacy",
+    "ai"
+   ]
+  }
+ ],
+ "radar": {
+  "since": "2026-11-30",
+  "generatedAt": "2026-12-01T06:47:01.822Z",
+  "total": 6,
+  "sources": [
+   {
+    "name": "CISA KEV",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+    "license": "CC0 1.0",
+    "key": "kev",
+    "ok": true,
+    "items": 2
+   },
+   {
+    "name": "Ethiack Zero",
+    "url": "https://zero.ethiack.com",
+    "license": "CC BY 4.0",
+    "key": "zero",
+    "ok": true,
+    "items": 4
+   },
+   {
+    "name": "ENISA EUVD",
+    "url": "https://euvd.enisa.europa.eu/",
+    "license": "ENISA terms",
+    "key": "euvd",
+    "ok": true,
+    "items": 2
+   },
+   {
+    "name": "FIRST EPSS",
+    "url": "https://www.first.org/epss/",
+    "license": "FIRST EPSS usage",
+    "key": "epss",
+    "ok": true,
+    "items": 2
+   }
+  ],
+  "items": [
+   {
+    "cve": "CVE-2026-61500",
+    "title": "Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability",
+    "vendor": "Rejetto",
+    "product": "HTTP File Server (HFS)",
+    "summary": "Rejetto HTTP File Server (HFS) contains a use of cryptographically weak pseudo-random number generator vulnerability that allows an unauthenticated remote attacker to recover the session-cookie signing key from predictable values in login responses, forge an administrator session cookie, and execute arbitrary code via…",
+    "kevAdded": "2026-11-30",
+    "ransomware": false,
+    "euvdId": "EUVD-2026-43505",
+    "euvdExploited": "2026-11-30",
+    "cvss": 9.3,
+    "epss": 0.02274,
+    "epssPct": 0.8382,
+    "signals": [
+     "kev",
+     "euvd"
+    ],
+    "links": {
+     "cve": "https://www.cve.org/CVERecord?id=CVE-2026-61500",
+     "euvd": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-43505"
+    }
+   },
+   {
+    "cve": "CVE-2026-125160",
+    "title": "TYPO3 CMS Information Disclosure Vulnerability",
+    "vendor": "TYPO3",
+    "product": "TYPO3 CMS",
+    "summary": "TYPO3 CMS contains a generation of error message containing sensitive information vulnerability that could allow an unauthenticated remote attacker to disclose upload storage paths and determine the public URL of attacker-uploaded files, potentially enabling cross-site scripting under affected configurations.",
+    "kevAdded": "2026-11-30",
+    "ransomware": false,
+    "euvdId": "EUVD-2026-126977",
+    "euvdExploited": "2026-11-30",
+    "cvss": 6.3,
+    "epss": 0.00524,
+    "epssPct": 0.37827,
+    "signals": [
+     "kev",
+     "euvd"
+    ],
+    "links": {
+     "cve": "https://www.cve.org/CVERecord?id=CVE-2026-125160",
+     "euvd": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-126977"
+    }
+   },
+   {
+    "cve": "CVE-2026-140330",
+    "title": "Authentication bypass in OpenShift oauth-proxy path handling",
+    "vendor": "Red Hat",
+    "product": "Red Hat OpenShift Container Platform 4",
+    "summary": "Affected OpenShift oauth-proxy images can allow an unauthenticated remote client to reach resources that should require authentication. Exposure requires a request path whose encoded form is handled differently by the proxy and the upstream application, allowing the backend to interpret it as a restricted route.",
+    "zeroExploit": "2026-12-01",
+    "cvss": 7.4,
+    "mitigation": "Configure ingress, the proxy, or upstream applications to reject percent-encoded traversal-like paths, and restrict access to protected backends to trusted networks where practical. Apply the vendor update when availabl…",
+    "signals": [
+     "zero"
+    ],
+    "links": {
+     "cve": "https://www.cve.org/CVERecord?id=CVE-2026-140330",
+     "zero": "https://zero.ethiack.com/e/CVE-2026-140330"
+    }
+   },
+   {
+    "cve": "CVE-2026-137189",
+    "title": "Host-header authentication bypass in jupyter-mcp-server",
+    "vendor": "datalayer",
+    "product": "jupyter-mcp-server",
+    "summary": "jupyter-mcp-server versions before 2.1.3 incorrectly rely on a request Host value when restricting management endpoints. A remote client may bypass the local-origin check; in no-auth mode this can allow changes to the active Jupyter backend configuration, while token-protected state-changing routes still require a val…",
+    "zeroExploit": "2026-11-30",
+    "cvss": 9.3,
+    "mitigation": "Upgrade jupyter-mcp-server to version 2.1.3 or later. Until upgraded, avoid running with no-auth mode and restrict network access to the service.",
+    "signals": [
+     "zero"
+    ],
+    "links": {
+     "cve": "https://www.cve.org/CVERecord?id=CVE-2026-137189",
+     "zero": "https://zero.ethiack.com/e/CVE-2026-137189"
+    }
+   },
+   {
+    "cve": "CVE-2026-126634",
+    "title": "Incomplete input denylist vulnerability in Apache Unomi",
+    "vendor": "Apache Software Foundation",
+    "product": "Apache Unomi",
+    "summary": "Apache Unomi versions from 1.5.2 before 3.1.0 and from 4.0.0-rc1 before 4.0.0 are affected by incomplete input denylist handling. An attacker may be able to supply inputs not fully covered by the product's disallowed-input checks when the affected software processes them. The available evidence does not further specif…",
+    "zeroExploit": "2026-11-30",
+    "cvss": 8.8,
+    "mitigation": "Upgrade Apache Unomi to version 3.1.0 or 4.0.0. Until upgraded, reduce exposure by limiting access to Unomi interfaces that accept untrusted input.",
+    "signals": [
+     "zero"
+    ],
+    "links": {
+     "cve": "https://www.cve.org/CVERecord?id=CVE-2026-126634",
+     "zero": "https://zero.ethiack.com/e/CVE-2026-126634"
+    }
+   },
+   {
+    "cve": "CVE-2026-126628",
+    "title": "Missing authentication in Apache Unomi GraphQL",
+    "vendor": "Apache Software Foundation",
+    "product": "Apache Unomi",
+    "summary": "Apache Unomi deployments with GraphQL enabled are affected in the listed pre-fix release ranges. An unauthenticated attacker may be able to invoke a critical GraphQL function; GraphQL must be enabled for exposure.",
+    "zeroExploit": "2026-11-30",
+    "cvss": 9.3,
+    "mitigation": "Upgrade Apache Unomi to version 3.1.0 or 4.0.0. Disable GraphQL where it is not required until the upgrade is complete.",
+    "signals": [
+     "zero"
+    ],
+    "links": {
+     "cve": "https://www.cve.org/CVERecord?id=CVE-2026-126628",
+     "zero": "https://zero.ethiack.com/e/CVE-2026-126628"
+    }
+   }
+  ]
+ }
+}
