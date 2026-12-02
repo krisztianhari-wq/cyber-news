@@ -1,0 +1,1021 @@
+{
+ "date": "2026-12-02",
+ "generatedAt": "2026-12-02T06:00:14.210Z",
+ "model": null,
+ "editorial": "heuristic",
+ "itemCount": 60,
+ "feeds": [
+  {
+   "name": "Al Jazeera",
+   "ok": true,
+   "items": 12
+  },
+  {
+   "name": "AP News (via Google News)",
+   "ok": true,
+   "items": 12
+  },
+  {
+   "name": "BBC World",
+   "ok": true,
+   "items": 12
+  },
+  {
+   "name": "BleepingComputer",
+   "ok": true,
+   "items": 12
+  },
+  {
+   "name": "BSI Germany",
+   "ok": false,
+   "error": "HTTP 403"
+  },
+  {
+   "name": "CERT-EU",
+   "ok": true,
+   "items": 3
+  },
+  {
+   "name": "CERT-FR",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "CERT.at",
+   "ok": true,
+   "items": 1
+  },
+  {
+   "name": "CISA Advisories",
+   "ok": true,
+   "items": 3
+  },
+  {
+   "name": "CyberScoop",
+   "ok": true,
+   "items": 5
+  },
+  {
+   "name": "Dark Reading",
+   "ok": true,
+   "items": 3
+  },
+  {
+   "name": "Defense One",
+   "ok": true,
+   "items": 3
+  },
+  {
+   "name": "DW World",
+   "ok": true,
+   "items": 6
+  },
+  {
+   "name": "EDPB",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "ENISA",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "ESET WeLiveSecurity",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "EU Commission – Digital",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Euractiv (via Google News)",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Euronews – Europe",
+   "ok": false,
+   "error": "HTTP 406"
+  },
+  {
+   "name": "Europol",
+   "ok": true,
+   "items": 3
+  },
+  {
+   "name": "Google Threat Intelligence",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Help Net Security",
+   "ok": true,
+   "items": 10
+  },
+  {
+   "name": "IAPP",
+   "ok": true,
+   "items": 1
+  },
+  {
+   "name": "Krebs on Security",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Microsoft Security Blog",
+   "ok": true,
+   "items": 2
+  },
+  {
+   "name": "NCSC UK",
+   "ok": true,
+   "items": 2
+  },
+  {
+   "name": "NKI Hungary",
+   "ok": true,
+   "items": 4
+  },
+  {
+   "name": "NPR World",
+   "ok": true,
+   "items": 6
+  },
+  {
+   "name": "OpenAI News",
+   "ok": true,
+   "items": 1
+  },
+  {
+   "name": "Politico Europe",
+   "ok": true,
+   "items": 10
+  },
+  {
+   "name": "Rapid7 Blog",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Reuters (via Google News)",
+   "ok": true,
+   "items": 12
+  },
+  {
+   "name": "Reuters World (via Google News)",
+   "ok": true,
+   "items": 12
+  },
+  {
+   "name": "SANS ISC",
+   "ok": true,
+   "items": 4
+  },
+  {
+   "name": "Schneier on Security",
+   "ok": true,
+   "items": 1
+  },
+  {
+   "name": "SecurityWeek",
+   "ok": true,
+   "items": 8
+  },
+  {
+   "name": "Simon Willison",
+   "ok": true,
+   "items": 6
+  },
+  {
+   "name": "Talos Intelligence",
+   "ok": true,
+   "items": 1
+  },
+  {
+   "name": "The Hacker News",
+   "ok": true,
+   "items": 12
+  },
+  {
+   "name": "The Record",
+   "ok": true,
+   "items": 5
+  },
+  {
+   "name": "The Register – Security",
+   "ok": true,
+   "items": 7
+  },
+  {
+   "name": "Unit 42",
+   "ok": true,
+   "items": 2
+  },
+  {
+   "name": "Wired – AI",
+   "ok": true,
+   "items": 6
+  },
+  {
+   "name": "Zero Day Initiative",
+   "ok": true,
+   "items": 0
+  }
+ ],
+ "items": [
+  {
+   "id": "2026-12-02-001",
+   "title": "2026-022: Critical vulnerabilities in Nginx",
+   "url": "https://cert.europa.eu/publications/security-advisories/2026-022/",
+   "source": "CERT-EU",
+   "published": "2026-12-02T06:00:11.075Z",
+   "category": "eu-threat-landscape",
+   "summary": "On 18 November 2026, F5 published an advisory addressing five vulnerabilities in NGINX that allow an unauthenticated remote attacker to execute code with the privileges of the NGINX worker process. While researchers managed to successfully demonstrate the use of CVE-2026-123007,…",
+   "relevance": 3,
+   "tags": []
+  },
+  {
+   "id": "2026-12-02-002",
+   "title": "2026-021: High Severity Vulnerability in Java SE and OpenJDK",
+   "url": "https://cert.europa.eu/publications/security-advisories/2026-021/",
+   "source": "CERT-EU",
+   "published": "2026-12-02T06:00:11.075Z",
+   "category": "eu-threat-landscape",
+   "summary": "On 17 November 2026, Oracle and the OpenJDK project released fixes for CVE-2026-114938, a high severity vulnerability in OpenJDK which could lead, under certain circumstances, in unauthenticated Remote Code Execution (RCE). CERT-EU recommends updating vulnerable version of OpenJ…",
+   "relevance": 3,
+   "tags": []
+  },
+  {
+   "id": "2026-12-02-003",
+   "title": "2026-020: Critical Vulnerabilities in Citrix NetScaler ADC and NetScaler Gateway",
+   "url": "https://cert.europa.eu/publications/security-advisories/2026-020/",
+   "source": "CERT-EU",
+   "published": "2026-12-02T06:00:11.075Z",
+   "category": "eu-threat-landscape",
+   "summary": "On 12 November 2026, the Cloud Software Group published security bulletins for its Citrix products addressing 28 memory flaws in Citrix NetScaler ADC and Citrix NetScaler Gateway. One of these vulnerabilities, CVE-2026-120868, affects every deployment, including those using the…",
+   "relevance": 3,
+   "tags": []
+  },
+  {
+   "id": "2026-12-02-004",
+   "title": "2026. 12. 01. A Google lehetővé teszi a keresési előzményeket az MI-betanítás letiltása mellett A Google hétfőn jelentette be, hogy új beállítást vezet be, amellyel a felhasználók úgy tilthatják le k…",
+   "url": "https://nki.gov.hu/it-biztonsag/hirek/a-google-lehetove-teszi-a-keresesi-elozmenyeket-az-mi-betanitas-letiltasa-mellett/",
+   "source": "NKI Hungary",
+   "published": "2026-12-02T06:00:06.534Z",
+   "category": "eu-threat-landscape",
+   "summary": "2026. 12. 01. A Google lehetővé teszi a keresési előzményeket az MI-betanítás letiltása mellett A Google hétfőn jelentette be, hogy új beállítást vezet be, amellyel a felhasználók úgy tilthatják le k…",
+   "relevance": 3,
+   "tags": []
+  },
+  {
+   "id": "2026-12-02-005",
+   "title": "2026. 12. 01. Sokan lemondanának a közösségi oldalukról, ha csak igazolvánnyal lehetne használni A Big Brother Watch megbízásából, a YouGov kutatóintézet készített felmérést az Egyesült Királyságban…",
+   "url": "https://nki.gov.hu/it-biztonsag/hirek/sokan-lemondananak-a-kozossegi-oldalukrol-ha-csak-igazolvannyal-lehetne-hasznalni/",
+   "source": "NKI Hungary",
+   "published": "2026-12-02T06:00:06.534Z",
+   "category": "eu-threat-landscape",
+   "summary": "2026. 12. 01. Sokan lemondanának a közösségi oldalukról, ha csak igazolvánnyal lehetne használni A Big Brother Watch megbízásából, a YouGov kutatóintézet készített felmérést az Egyesült Királyságban…",
+   "relevance": 3,
+   "tags": []
+  },
+  {
+   "id": "2026-12-02-006",
+   "title": "2026. 12. 01. A dm vásárlóinak adatait is megszerezték egy külső szolgáltatót ért kibertámadásban Adatvédelmi incidensről tájékoztatta vásárlóit a német dm drogérialánc, kibertámadás érte az egyik kü…",
+   "url": "https://nki.gov.hu/it-biztonsag/hirek/a-dm-vasarloinak-adatait-is-megszereztek-egy-kulso-szolgaltatot-ert-kibertamadasban/",
+   "source": "NKI Hungary",
+   "published": "2026-12-02T06:00:06.534Z",
+   "category": "eu-threat-landscape",
+   "summary": "2026. 12. 01. A dm vásárlóinak adatait is megszerezték egy külső szolgáltatót ért kibertámadásban Adatvédelmi incidensről tájékoztatta vásárlóit a német dm drogérialánc, kibertámadás érte az egyik kü…",
+   "relevance": 3,
+   "tags": []
+  },
+  {
+   "id": "2026-12-02-007",
+   "title": "2026. 11. 30. Adatvédelmi incidens történt a japán McDonald’s-nál Súlyos adatvédelmi incidensről számolt be az étteremlánc japán leányvállalata, amely során a támadók hozzáférést szereztek az étterem…",
+   "url": "https://nki.gov.hu/it-biztonsag/hirek/adatvedelmi-incidens-tortent-a-japan-mcdonalds-nal/",
+   "source": "NKI Hungary",
+   "published": "2026-12-02T06:00:06.534Z",
+   "category": "eu-threat-landscape",
+   "summary": "2026. 11. 30. Adatvédelmi incidens történt a japán McDonald’s-nál Súlyos adatvédelmi incidensről számolt be az étteremlánc japán leányvállalata, amely során a támadók hozzáférést szereztek az étterem…",
+   "relevance": 3,
+   "tags": []
+  },
+  {
+   "id": "2026-12-02-008",
+   "title": "19 arrested in EUR 153 million fuel fraud crackdown",
+   "url": "https://www.europol.europa.eu/media-press/newsroom/news/19-arrested-in-eur-153-million-fuel-fraud-crackdown",
+   "source": "Europol",
+   "published": "2026-12-02T06:00:05.312Z",
+   "category": "eu-threat-landscape",
+   "summary": "A major criminal network suspected of defrauding Spain of an estimated EUR 153 million in VAT on the sale of fuel has been targeted in a coordinated operation across four European countries. On 18 November 2026, law enforcement authorities in Spain, Bulgaria, Italy and Malta car…",
+   "relevance": 3,
+   "tags": []
+  },
+  {
+   "id": "2026-12-02-009",
+   "title": "Operation OPSON XV dismantles food fraud networks, seizing EUR 79 million in counterfeit products",
+   "url": "https://www.europol.europa.eu/media-press/newsroom/news/operation-opson-xv-dismantles-food-fraud-networks-seizing-eur-79-million-in-counterfeit-products",
+   "source": "Europol",
+   "published": "2026-12-02T06:00:05.312Z",
+   "category": "eu-threat-landscape",
+   "summary": "Operation OPSON XV, which ran from December 2025 to May 2026, involved 57 countries across several continents. Authorities conducted 17 071 inspections, leading to 79 arrests, 428 individuals reported to judicial authorities, and the disruption of 18 organised crime groups.Key f…",
+   "relevance": 3,
+   "tags": []
+  },
+  {
+   "id": "2026-12-02-010",
+   "title": "Law enforcement follow crypto money trail behind billion-euro illegal streaming industry",
+   "url": "https://www.europol.europa.eu/media-press/newsroom/news/law-enforcement-follow-crypto-money-trail-behind-billion-euro-illegal-streaming-industry",
+   "source": "Europol",
+   "published": "2026-12-02T06:00:05.312Z",
+   "category": "eu-threat-landscape",
+   "summary": "Police from 11 countries have joined forces to go after the money behind Europe's illegal streaming industry, tracing cryptocurrency payments used to finance criminal networks profiting from digital piracy.During a five-day operation coordinated by Europol in Seville, Spain, fro…",
+   "relevance": 3,
+   "tags": []
+  },
+  {
+   "id": "2026-12-02-011",
+   "title": "The Garante's recent 805M euro sanction on the ePrivacy Directive",
+   "url": "https://iapp.org/news/a/the-garante-s-recent-805m-euro-sanction-on-the-e-privacy-directive",
+   "source": "IAPP",
+   "published": "2026-12-02T06:00:04.664Z",
+   "category": "policy-regulation",
+   "summary": "The Garante's recent 805M euro sanction on the ePrivacy Directive",
+   "relevance": 3,
+   "tags": []
+  },
+  {
+   "id": "2026-12-02-012",
+   "title": "Bulldozer at glacial lake: Kashmiris protest India building Himalayan road",
+   "url": "https://www.aljazeera.com/news/2026/12/2/bulldozer-at-glacial-lake-kashmiris-protest-india-building-himalayan-road?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-02T05:37:40.000Z",
+   "category": "global-security",
+   "summary": "Excavation near Sheshnag Lake sparks fears of ecological destruction as India pushes through infrastructure projects.",
+   "relevance": 3,
+   "tags": []
+  },
+  {
+   "id": "2026-12-02-013",
+   "title": "Macron’s warning to Trump — and a hint at his own future",
+   "url": "https://www.politico.eu/podcast/brussels-playbook-podcast/macrons-warning-to-trump-and-a-hint-at-his-own-future/",
+   "source": "Politico Europe",
+   "published": "2026-12-02T05:05:00.000Z",
+   "category": "policy-regulation",
+   "summary": "Presented by TikTok.",
+   "relevance": 3,
+   "tags": []
+  },
+  {
+   "id": "2026-12-02-014",
+   "title": "OpenAI models beat UK’s toughest-ever cybersecurity test",
+   "url": "https://www.aljazeera.com/economy/2026/12/2/openai-models-beat-uks-toughest-ever-cybersecurity-test?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-02T05:03:15.000Z",
+   "category": "global-security",
+   "summary": "AI Security Institute says GPT-6.2 Astra and GPT-6 Astra can defeat best-practice cybersecurity measures.",
+   "relevance": 3,
+   "tags": []
+  },
+  {
+   "id": "2026-12-02-015",
+   "title": "Rubio heads to NATO amid growing frustration over US handling of Ukraine war",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUnhsY2JFaFRHcTFGeEVVOEpROHRGcGtUQV9nRFVsSTFHN3J3bWpKUXliY1lTRXpxNVRJSjJVWWRLV1dxWDF6NzVidEFvbEVySFV2M2RtZDkxXzg5NWVLUHBObHVYdDg2X0JWXzBHalA3RHVfdGVFMFVGMEdfZ1RQSmVMbmR5M2ZXbGdDcS15OHJUVW5xSDNvSXhvTF9QVERINXlPQ25SOEtCQTdfSDdFeE93?oc=5",
+   "source": "Reuters World (via Google News)",
+   "published": "2026-12-02T05:03:00.000Z",
+   "category": "global-security",
+   "summary": "Rubio heads to NATO amid growing frustration over US handling of Ukraine war Reuters",
+   "relevance": 3,
+   "tags": []
+  },
+  {
+   "id": "2026-12-02-016",
+   "title": "Two device types account for more than 93% of targeted IoT attacks",
+   "url": "https://www.helpnetsecurity.com/2026/12/02/zscaler-iot-malware-attacks-report/",
+   "source": "Help Net Security",
+   "published": "2026-12-02T05:00:11.000Z",
+   "category": "incidents-threats",
+   "summary": "Zscaler blocked more than 7.4 million malware transactions involving Internet of Things (IoT) devices from September 2025 through August 2026, according to its 2026 ThreatLabz report. Routers and cameras accounted for more than 93% of attacks aimed at specific devices in the ana…",
+   "relevance": 3,
+   "tags": []
+  },
+  {
+   "id": "2026-12-02-017",
+   "title": "Papua New Guinea rejects Bougainville’s bid for independence",
+   "url": "https://www.aljazeera.com/news/2026/12/2/papua-new-guinea-rejects-bougainvilles-bid-for-independence?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-02T04:50:35.000Z",
+   "category": "global-security",
+   "summary": "Lawmakers vote against ratifying a referendum in which residents of Bougainville overwhelmingly chose independence.",
+   "relevance": 3,
+   "tags": []
+  },
+  {
+   "id": "2026-12-02-018",
+   "title": "Iran threatens Gulf oil exports as Trump says he’s not looking for a deal",
+   "url": "https://www.aljazeera.com/news/2026/12/2/iran-threatens-gulf-oil-exports-as-trump-says-hes-not-looking-for-a-deal?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-02T04:44:15.000Z",
+   "category": "global-security",
+   "summary": "Iran's parliament speaker warns of retaliation unless the US lifts its blockade of Iranian ports.",
+   "relevance": 3,
+   "tags": []
+  },
+  {
+   "id": "2026-12-02-019",
+   "title": "US House passes bill to force further Epstein file releases",
+   "url": "https://www.aljazeera.com/news/2026/12/2/us-house-passes-bill-to-force-further-epstein-file-releases?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-02T04:41:23.000Z",
+   "category": "global-security",
+   "summary": "The bill would allow state attorneys general and victims to sue the federal government for the release of more records.",
+   "relevance": 3,
+   "tags": []
+  },
+  {
+   "id": "2026-12-02-020",
+   "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
+   "url": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2026-12-02T04:40:45.000Z",
+   "category": "global-security",
+   "summary": "The Nvidia CEO is facing questions from members of two congressional committees on Capitol Hill.",
+   "relevance": 3,
+   "tags": []
+  },
+  {
+   "id": "2026-12-02-021",
+   "title": "US lawmakers react to Jensen Huang closed-door testimony",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/2/us-lawmakers-react-to-jensen-huang-closed-door-testimony?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-02T04:36:14.000Z",
+   "category": "global-security",
+   "summary": "Nvidia CEO Jensen Huang has been grilled by US lawmakers in an 11-hour long closed-door session on Capitol Hill.",
+   "relevance": 3,
+   "tags": []
+  },
+  {
+   "id": "2026-12-02-022",
+   "title": "Klingbeils letzter Kampf",
+   "url": "https://www.politico.eu/podcast/berlin-playbook-podcast/klingbeils-letzter-kampf/",
+   "source": "Politico Europe",
+   "published": "2026-12-02T04:30:00.000Z",
+   "category": "policy-regulation",
+   "summary": "Präsentiert von YouTube.",
+   "relevance": 3,
+   "tags": []
+  },
+  {
+   "id": "2026-12-02-023",
+   "title": "France strike puts wages and students’ futures in the spotlight",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/2/aje-onl-nf_2-12-sv-workers-students-nationwide-strike-021226?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-02T04:28:20.000Z",
+   "category": "global-security",
+   "summary": "Workers and students have taken to the streets of Paris to demand higher wages and better funding for schools.",
+   "relevance": 3,
+   "tags": []
+  },
+  {
+   "id": "2026-12-02-024",
+   "title": "Paraguay arrests former first lady in Ueno bank collapse inquiry",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/2/paraguay-arrests-former-first-lady-in-ueno-bank-collapse-inquiry?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-02T04:28:06.000Z",
+   "category": "global-security",
+   "summary": "Former Paraguayan first lady Leticia Ocampos has been arrested on suspicion of money laundering and illicit enrichment.",
+   "relevance": 3,
+   "tags": []
+  },
+  {
+   "id": "2026-12-02-028",
+   "title": "Britain eyeing Vox over Gibraltar sovereignty claims",
+   "url": "https://www.politico.eu/article/spain-uk-relations-vox-party-gibraltar-sovereignty-claims/",
+   "source": "Politico Europe",
+   "published": "2026-12-02T03:00:00.000Z",
+   "category": "policy-regulation",
+   "summary": "Officials and foreign policy experts warned that the far-right party is likely to ramp up rhetoric over the British territory.",
+   "relevance": 3,
+   "tags": []
+  },
+  {
+   "id": "2026-12-02-029",
+   "title": "UK civil servants advised to stockpile 7 days of food in private meeting",
+   "url": "https://www.politico.eu/article/uk-civil-servants-advised-to-stockpile-7-days-of-food-in-private-meeting/",
+   "source": "Politico Europe",
+   "published": "2026-12-02T03:00:00.000Z",
+   "category": "policy-regulation",
+   "summary": "Senior officials gave the informal guidance to a group of civil servants — but a public campaign now talks of three days.",
+   "relevance": 3,
+   "tags": []
+  },
+  {
+   "id": "2026-12-02-030",
+   "title": "US wants NATO-lite for Ukraine. Allies aren’t so sure.",
+   "url": "https://www.politico.eu/article/the-us-wants-nato-lite-for-ukraine-allies-arent-so-sure/",
+   "source": "Politico Europe",
+   "published": "2026-12-02T03:00:00.000Z",
+   "category": "policy-regulation",
+   "summary": "Washington's partners aren't clear on what the White House is proposing to guarantee Ukraine's security, but worry it will hurt NATO.",
+   "relevance": 3,
+   "tags": []
+  },
+  {
+   "id": "2026-12-02-031",
+   "title": "Christmas is coming but there won’t be a miracle for France’s centrists",
+   "url": "https://www.politico.eu/article/france-presidential-election-2027-moderate-candidates/",
+   "source": "Politico Europe",
+   "published": "2026-12-02T03:00:00.000Z",
+   "category": "policy-regulation",
+   "summary": "The moderates hopes for a political savior are fading fast.",
+   "relevance": 3,
+   "tags": []
+  },
+  {
+   "id": "2026-12-02-035",
+   "title": "A civil rights coalition asks the new Congress to prioritize its causes",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQY0h1NzRhTTg3NUpJVWtGaGVYaUN1cURGRkFWVXpEcDNaaHo2MGhkUDZsankxT19zX3E1bWttR1lhU3Frc0NKY204Zl82Y0JFT0hkcU9ENHpXQk4yTHZ6cHlnWXhtMFBJVWxtVk1Ha2hCTUVuUzNnbFNNV1JfNEFQZEFPUEpwOXJSV0toYVZRak1aSnR1bEFZWGdKckZUY0ZhbVFERENNYUhRRmhS?oc=5",
+   "source": "AP News (via Google News)",
+   "published": "2026-12-02T02:28:00.000Z",
+   "category": "incidents-threats",
+   "summary": "A civil rights coalition asks the new Congress to prioritize its causes AP News",
+   "relevance": 3,
+   "tags": []
+  },
+  {
+   "id": "2026-12-02-038",
+   "title": "ISC Stormcast For Wednesday, December 2nd, 2026 https://isc.sans.edu/podcastdetail/10200, (Wed, Dec 2nd)",
+   "url": "https://isc.sans.edu/diary/rss/33566",
+   "source": "SANS ISC",
+   "published": "2026-12-02T02:00:02.000Z",
+   "category": "vulns-malware-ttps",
+   "summary": "(c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.",
+   "relevance": 3,
+   "tags": []
+  },
+  {
+   "id": "2026-12-02-039",
+   "title": "[Document] Transcription intégrale de l’interview d’Emmanuel Macron à Politico",
+   "url": "https://www.politico.eu/article/document-transcription-integrale-de-linterview-demmanuel-macron-a-politico/",
+   "source": "Politico Europe",
+   "published": "2026-12-02T00:28:22.000Z",
+   "category": "policy-regulation",
+   "summary": "POLITICO a traduit l'interview d'Emmanuel Macron par Alex Burns, directeur de la rédaction, à l'occasion du sommet DECODED organisé à San Francisco ce 1er décembre. Le chef de l'Etat y parle IA, souveraineté européenne mais aussi politique.",
+   "relevance": 3,
+   "tags": []
+  },
+  {
+   "id": "2026-12-02-040",
+   "title": "Estonia closes its border with Russia after officials blame Moscow for sabotage and arson plots",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOWmtlcjNaQk4yOFNpaVBOUlpnU09lMEY3aWJmN2c5MzFBU0tuMnV6ZU5QX09zUFU0UXAxUXNYV0JPMHJOSmxXdHhsZjJERndOelFtMVRlSWdoc2tENjBna25uLTltZ2pfbklxOHlaMVprTjEzR2tIalRMc1d4aFNmMEkwcHNqWm9tQXFuVE1tcmtRNEZnbUNaa2ljZEVkbFo0WFlFMnVlSW1mRGMxSG5pcnBSR2dDUQ?oc=5",
+   "source": "AP News (via Google News)",
+   "published": "2026-12-02T00:21:00.000Z",
+   "category": "incidents-threats",
+   "summary": "Estonia closes its border with Russia after officials blame Moscow for sabotage and arson plots AP News",
+   "relevance": 3,
+   "tags": []
+  },
+  {
+   "id": "2026-12-02-043",
+   "title": "Large CSV imports in Datasette (Datasette Advent Day 1)",
+   "url": "https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/",
+   "source": "Simon Willison",
+   "published": "2026-12-01T23:59:01.000Z",
+   "category": "ai-security",
+   "summary": "Large CSV imports in Datasette (Datasette Advent Day 1) My open source project Datasette has accumulated a lot of new features this year that I haven't done a great job in explaining. I've decided to fix that this December through an advent calendar format: every day up to Chris…",
+   "relevance": 3,
+   "tags": []
+  },
+  {
+   "id": "2026-12-02-044",
+   "title": "OpenAI's latest models compromised a network simulation without human help or a built-in flaw",
+   "url": "https://www.theregister.com/security/2026/12/01/openais-latest-models-compromised-a-network-simulation-without-human-help-or-a-built-in-flaw/5313838",
+   "source": "The Register – Security",
+   "published": "2026-12-01T23:38:28.000Z",
+   "category": "incidents-threats",
+   "summary": "Security safeguards were disabled for the test, but the models are evolving fast",
+   "relevance": 3,
+   "tags": []
+  },
+  {
+   "id": "2026-12-02-046",
+   "title": "Carney says hackers breached some Canadian government data",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPM0xCRU5MVDFxRDA0MGNxSkFmaW0zUUdMMlhkSDRZY1BrbkZKR3MteDhCVzV0M3Zxa2VUelJnTDQ5aWpqNm5KT05EcU1lTUJXSjU0YXBNYnV0QjgxOFFwcDVhUjVjamlwWEdScVBrZHZ3NTdtSl9pcWJNalZWWE1RZ1BUbm13OHJUYURnejE5ODJuZGlDWlFmek92dWR3TlV5UnFBa3dHZFFObmhwbGxrSw?oc=5",
+   "source": "Reuters (via Google News)",
+   "published": "2026-12-01T23:10:18.000Z",
+   "category": "incidents-threats",
+   "summary": "Carney says hackers breached some Canadian government data Reuters",
+   "relevance": 3,
+   "tags": []
+  },
+  {
+   "id": "2026-12-02-047",
+   "title": "datasette 1.0a46",
+   "url": "https://simonwillison.net/2026/Dec/1/datasette-2/",
+   "source": "Simon Willison",
+   "published": "2026-12-01T23:08:10.000Z",
+   "category": "ai-security",
+   "summary": "Release: datasette 1.0a46 The big new feature in this alpha is large CSV imports, which I demonstrate in the first video in a new advent calendar series that I'm planning on running up to Christmas. Also in this release: row pages now list incoming many-to-one foreign key rows,…",
+   "relevance": 3,
+   "tags": []
+  },
+  {
+   "id": "2026-12-02-048",
+   "title": "Pushing the Boundaries of PPL: EDR Tampering via PPLhost",
+   "url": "https://unit42.paloaltonetworks.com/bypassing-windows-ppl-pplhost/",
+   "source": "Unit 42",
+   "published": "2026-12-01T23:00:43.000Z",
+   "category": "vulns-malware-ttps",
+   "summary": "We made PPLhost as a PoC for BYOVSDLL and Custom Service Routine, allowing bypass of Windows Protected Process Light after admin compromise. The post Pushing the Boundaries of PPL: EDR Tampering via PPLhost appeared first on Unit 42 .",
+   "relevance": 3,
+   "tags": []
+  },
+  {
+   "id": "2026-12-02-049",
+   "title": "Canada confirms government data stolen in cyberattack as Carney warns of AI threat",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNQnNLZTZxT0pKd3J2T0R1bVMybF9HYWt0RllmMmRsM0lFTi05ZUZqSF92TlhSWkt6dmZTTzFYQThTa2NmczhPRkNPNU14cVdhY0E0NHpCWXVwTDdTb3BJVjFaakhrRmV4YXBuWExYcGZ0ZFE4ck5URU0tRFZLdWZFRnFMczJsdTJJNEU0Y2llcWh5cU01RkRXNV9aRkdLRWJ0WXV0cXVpSEZ4Y21URTNfRWJXa01IYllISXExTzVqTXFzR1dVU0pFcA?oc=5",
+   "source": "AP News (via Google News)",
+   "published": "2026-12-01T22:46:00.000Z",
+   "category": "incidents-threats",
+   "summary": "Canada confirms government data stolen in cyberattack as Carney warns of AI threat AP News",
+   "relevance": 3,
+   "tags": []
+  },
+  {
+   "id": "2026-12-02-051",
+   "title": "Officials vote to strip John Wayne’s name from California airport over actor’s racist comments",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNX3NNNkVBcUluU2Joa1h4X3FmYUc5VWZrcGRfZUc3SFJhcW5tMXMwUHBCQkRuWU0xNUVqemc5aWgyVFlzLVVXaGl0QkdjalhFRE1yN2FkOTV4SThweDVoYUt0aUd3b2pNczA4NThuWTVqOHFwd3ZoemJneEQzUFBzNDVYX2RlbG1Kc2V2SlBVaTlZdXNrb3VBU2ZCSHNvZkd2YXlxQlM2WQ?oc=5",
+   "source": "AP News (via Google News)",
+   "published": "2026-12-01T22:39:00.000Z",
+   "category": "incidents-threats",
+   "summary": "Officials vote to strip John Wayne’s name from California airport over actor’s racist comments AP News",
+   "relevance": 3,
+   "tags": []
+  },
+  {
+   "id": "2026-12-02-052",
+   "title": "Threat actors use AI-assisted framework to target Linux systems",
+   "url": "https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/",
+   "source": "Microsoft Security Blog",
+   "published": "2026-12-01T22:34:57.000Z",
+   "category": "vulns-malware-ttps",
+   "summary": "Learn how AI-assisted attacks accelerated Linux server intrusions, and how defenders can detect, contain, and mitigate similar activity. The post Threat actors use AI-assisted framework to target Linux systems appeared first on Microsoft Security Blog .",
+   "relevance": 3,
+   "tags": []
+  },
+  {
+   "id": "2026-12-02-055",
+   "title": "Docker Sandboxes bug could leak AI API keys via malicious updates",
+   "url": "https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/",
+   "source": "BleepingComputer",
+   "published": "2026-12-01T21:59:05.000Z",
+   "category": "incidents-threats",
+   "summary": "A vulnerability in Docker Sandboxes, a tool for running AI coding agents in isolated environments, could leak developers' API keys to an attacker distributing malicious updates to third-party agent kits. [...]",
+   "relevance": 3,
+   "tags": []
+  },
+  {
+   "id": "2026-12-02-056",
+   "title": "ty 1.0",
+   "url": "https://simonwillison.net/2026/Dec/1/ty/",
+   "source": "Simon Willison",
+   "published": "2026-12-01T21:53:09.000Z",
+   "category": "ai-security",
+   "summary": "ty 1.0 Astral's fast type checker for Python has hit 1.0, and they now \"recommend it for production use\". ty is now the default and most widely-deployed type checker at OpenAI, providing coverage for many millions of lines of critical Python. Internally, migrating to ty resulted…",
+   "relevance": 3,
+   "tags": []
+  },
+  {
+   "id": "2026-12-02-057",
+   "title": "Black October and This Moment in Cybersecurity",
+   "url": "https://unit42.paloaltonetworks.com/black-october/",
+   "source": "Unit 42",
+   "published": "2026-12-01T21:45:59.000Z",
+   "category": "vulns-malware-ttps",
+   "summary": "Unit 42 addresses how AI is increasing the speed and volume of cyberattacks, urging organizations to adopt AI-powered defenses and autonomous containment. The post Black October and This Moment in Cybersecurity appeared first on Unit 42 .",
+   "relevance": 3,
+   "tags": []
+  },
+  {
+   "id": "2026-12-02-058",
+   "title": "Canada Spots AI Threats to Government Networks",
+   "url": "https://www.darkreading.com/cyber-risk/canada-ai-threats-government-networks",
+   "source": "Dark Reading",
+   "published": "2026-12-01T21:33:10.000Z",
+   "category": "incidents-threats",
+   "summary": "Officials plan precautionary website shutdowns as AI-enabled attacks targeting government systems surface in Canada and other countries.",
+   "relevance": 3,
+   "tags": []
+  },
+  {
+   "id": "2026-12-02-059",
+   "title": "Un retour en 2032 ? Emmanuel Macron laisse la porte ouverte",
+   "url": "https://www.politico.eu/article/un-retour-en-2032-emmanuel-macron-laisse-la-porte-ouverte/",
+   "source": "Politico Europe",
+   "published": "2026-12-01T21:30:00.000Z",
+   "category": "policy-regulation",
+   "summary": "Dans un entretien accordé à POLITICO, le chef de l’Etat confie ne pas avoir pris de décision quant à une éventuelle candidature à l’Elysée dans cinq ans.",
+   "relevance": 3,
+   "tags": []
+  },
+  {
+   "id": "2026-12-02-060",
+   "title": "Nucléaire : Emmanuel Macron confirme la construction de huit nouveaux réacteurs",
+   "url": "https://www.politico.eu/article/nucleaire-emmanuel-macron-confirme-la-construction-de-huit-nouveaux-reacteurs/",
+   "source": "Politico Europe",
+   "published": "2026-12-01T21:30:00.000Z",
+   "category": "policy-regulation",
+   "summary": "PARIS — Emmanuel Macron compte bien engager la construction de réacteurs nucléaires supplémentaires à quelques mois du terme de son second mandat, a confirmé le chef de l’Etat dans un entretien à POLITICO. “Je vais annoncer huit nouveaux [EPR] dans quelques jours”, a assuré le p…",
+   "relevance": 3,
+   "tags": []
+  },
+  {
+   "id": "2026-12-02-063",
+   "title": "AI hacking frameworks are speeding up cyberattacks in every corner of the world",
+   "url": "https://cyberscoop.com/cisa-guide-agentic-offensive-frameworks-ai-cyberattacks/",
+   "source": "CyberScoop",
+   "published": "2026-12-01T21:13:17.000Z",
+   "category": "incidents-threats",
+   "summary": "CISA's guide lands alongside similar alerts from Switzerland, Italy and Germany, each describing familiar attacks that now move faster and reach further. The post AI hacking frameworks are speeding up cyberattacks in every corner of the world appeared first on CyberScoop .",
+   "relevance": 3,
+   "tags": []
+  },
+  {
+   "id": "2026-12-02-065",
+   "title": "AT Protocol: The Spaces Public Beta is Now Live",
+   "url": "https://simonwillison.net/2026/Dec/1/at-protocol-spaces/",
+   "source": "Simon Willison",
+   "published": "2026-12-01T20:48:54.000Z",
+   "category": "ai-security",
+   "summary": "AT Protocol: The Spaces Public Beta is Now Live Huge new feature for AT Protocol, the open protocol standard and network used by Bluesky. Up until now everything you publish on AT Protocol has been public (and extensively mirrored across the public network). This new work introd…",
+   "relevance": 3,
+   "tags": []
+  },
+  {
+   "id": "2026-12-02-066",
+   "title": "Elon Musk’s Neuralink Widens Its Lead in the Brain Implant Race",
+   "url": "https://www.wired.com/story/elon-musk-neuralink-widens-lead-in-brain-implant-race/",
+   "source": "Wired – AI",
+   "published": "2026-12-01T20:42:45.000Z",
+   "category": "ai-security",
+   "summary": "The company has received FDA approval to launch the first pivotal trial for an implantable brain-computer interface in the US, a key step toward commercialization.",
+   "relevance": 3,
+   "tags": []
+  },
+  {
+   "id": "2026-12-02-078",
+   "title": "Amazon Says Its Open-Weight Ergo AI Model Is the ‘Most Capable’ to Date",
+   "url": "https://www.wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date/",
+   "source": "Wired – AI",
+   "published": "2026-12-01T17:35:16.000Z",
+   "category": "ai-security",
+   "summary": "Ergo gives the US a homegrown open-weight model to compete with both China and proprietary AI labs.",
+   "relevance": 3,
+   "tags": []
+  },
+  {
+   "id": "2026-12-02-083",
+   "title": "Microsoft named a Leader in the first-ever Gartner® Magic Quadrant™ for Integrated Security Operations Center Systems",
+   "url": "https://www.microsoft.com/en-us/security/blog/2026/12/01/microsoft-named-a-leader-in-the-first-ever-gartner-magic-quadrant-for-integrated-security-operations-center-systems/",
+   "source": "Microsoft Security Blog",
+   "published": "2026-12-01T17:00:00.000Z",
+   "category": "vulns-malware-ttps",
+   "summary": "​We’re honored that Microsoft has been named a Leader in the inaugural Gartner® Magic Quadrant™ for Integrated Security Operations Center Systems. The post Microsoft named a Leader in the first-ever Gartner® Magic Quadrant™ for Integrated Security Operations Center Systems appea…",
+   "relevance": 3,
+   "tags": []
+  },
+  {
+   "id": "2026-12-02-084",
+   "title": "OpenAI and AWS expand partnership at re:Invent",
+   "url": "https://openai.com/index/openai-aws-reinvent-2026",
+   "source": "OpenAI News",
+   "published": "2026-12-01T16:30:00.000Z",
+   "category": "ai-security",
+   "summary": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
+   "relevance": 3,
+   "tags": []
+  },
+  {
+   "id": "2026-12-02-085",
+   "title": "Quoting Josh Dunsterville",
+   "url": "https://simonwillison.net/2026/Dec/1/josh-dunsterville/",
+   "source": "Simon Willison",
+   "published": "2026-12-01T16:10:18.000Z",
+   "category": "ai-security",
+   "summary": "Grok Build (previously Cursor, not to be confused with the previous Grok Build, now the Grok Build terminal) by SpaceXSI (previously SpaceXAI, previously xAI, aka XAI Corp, owner of X (previously Twitter) by X Corp) by SpaceX &mdash; Josh Dunsterville , responding to Cursor is n…",
+   "relevance": 3,
+   "tags": []
+  },
+  {
+   "id": "2026-12-02-086",
+   "title": "‘Get a Grip!’ David Fincher, Alanis Morissette, and Margaret Atwood Piss Off Their Fans With AI",
+   "url": "https://www.wired.com/story/major-artists-and-creatives-are-pissing-off-fans-with-ai/",
+   "source": "Wired – AI",
+   "published": "2026-12-01T16:08:37.000Z",
+   "category": "ai-security",
+   "summary": "Admissions from director David Fincher and singer Alanis Morissette that they use the contentious technology are being met with hostility from fans who feel betrayed.",
+   "relevance": 3,
+   "tags": []
+  },
+  {
+   "id": "2026-12-02-087",
+   "title": "YouTube Used AI to Make Your Year-End Recap Extremely Personal",
+   "url": "https://www.wired.com/story/youtube-year-end-recaps-generative-ai/",
+   "source": "Wired – AI",
+   "published": "2026-12-01T14:00:00.000Z",
+   "category": "ai-security",
+   "summary": "YouTube developers relied heavily on AI to craft narratives out of massive datasets, like uncovering patterns in your viewing history. They also tried to not make it feel creepy.",
+   "relevance": 3,
+   "tags": []
+  },
+  {
+   "id": "2026-12-02-088",
+   "title": "A few words about Johannes and the Internet Storm Center, (Tue, Dec 1st)",
+   "url": "https://isc.sans.edu/diary/rss/33564",
+   "source": "SANS ISC",
+   "published": "2026-12-01T13:13:06.000Z",
+   "category": "vulns-malware-ttps",
+   "summary": "As some of you may already know, Dr. Johannes Ullrich will be stepping down as the director of the Internet Storm Center at the end of this year. Due to this development, we will be publishing a somewhat special series of diaries throughout December, in addition to the usual dia…",
+   "relevance": 3,
+   "tags": []
+  },
+  {
+   "id": "2026-12-02-090",
+   "title": "Nextgen Healthcare Mirth Connect",
+   "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-01",
+   "source": "CISA Advisories",
+   "published": "2026-12-01T12:00:00.000Z",
+   "category": "vulns-malware-ttps",
+   "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to execute arbitrary scripts, obtain credentials, and impersonate a server, which would result in a man-in-the-middle attack. The following versions of Nextgen Healthcare Mirth Connect are…",
+   "relevance": 3,
+   "tags": []
+  },
+  {
+   "id": "2026-12-02-091",
+   "title": "OFFIS DCMTK (DICOM Toolkit)",
+   "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-02",
+   "source": "CISA Advisories",
+   "published": "2026-12-01T12:00:00.000Z",
+   "category": "vulns-malware-ttps",
+   "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to make unauthorized changes, which would impact the integrity and availability of the product. The following versions of OFFIS DCMTK (DICOM Toolkit) are affected: Toolkit >=3.5.4|<=3.7.0…",
+   "relevance": 3,
+   "tags": []
+  },
+  {
+   "id": "2026-12-02-092",
+   "title": "WAGO OS Linux",
+   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-335-01",
+   "source": "CISA Advisories",
+   "published": "2026-12-01T12:00:00.000Z",
+   "category": "vulns-malware-ttps",
+   "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow a low-privileged remote attacker to inject shell commands into routing parameters or to modify root-owned PROFIBUS parameters, including device addressing and SSA settings. The following versions of W…",
+   "relevance": 3,
+   "tags": []
+  },
+  {
+   "id": "2026-12-02-097",
+   "title": "The times, they are a-changing: A look at evolving third-party testing in the agentic AI era",
+   "url": "https://blog.talosintelligence.com/the-times-they-are-a-changing-a-look-at-evolving-third-party-testing-in-the-agentic-ai-era/",
+   "source": "Talos Intelligence",
+   "published": "2026-12-01T11:00:00.000Z",
+   "category": "vulns-malware-ttps",
+   "summary": "Third-party security product testing matters now more than ever. As capabilities develop and exploitation windows shrink, Talos proposes a future model for continuous independent assurance.",
+   "relevance": 3,
+   "tags": []
+  }
+ ],
+ "radar": {
+  "since": "2026-12-01",
+  "generatedAt": "2026-12-02T06:00:14.210Z",
+  "total": 5,
+  "sources": [
+   {
+    "name": "CISA KEV",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+    "license": "CC0 1.0",
+    "key": "kev",
+    "ok": true,
+    "items": 0
+   },
+   {
+    "name": "Ethiack Zero",
+    "url": "https://zero.ethiack.com",
+    "license": "CC BY 4.0",
+    "key": "zero",
+    "ok": true,
+    "items": 6
+   },
+   {
+    "name": "ENISA EUVD",
+    "url": "https://euvd.enisa.europa.eu/",
+    "license": "ENISA terms",
+    "key": "euvd",
+    "ok": true,
+    "items": 0
+   },
+   {
+    "name": "FIRST EPSS",
+    "url": "https://www.first.org/epss/",
+    "license": "FIRST EPSS usage",
+    "key": "epss",
+    "ok": true,
+    "items": 2
+   }
+  ],
+  "items": [
+   {
+    "cve": "CVE-2026-139984",
+    "title": "Improper input validation in Waline OAuth login callback",
+    "vendor": "walinejs",
+    "product": "Waline",
+    "summary": "Waline versions through 1.43.6 have insufficient validation in the OAuth login callback. A remote, unauthenticated attacker may abuse this weakness when the OAuth callback is exposed.",
+    "zeroExploit": "2026-12-01",
+    "cvss": 7.3,
+    "mitigation": "No fixed version is recorded. Restrict public access to the OAuth login callback where feasible, such as through a reverse proxy or network access controls, and monitor vendor releases for an update.",
+    "epss": 0.00458,
+    "epssPct": 0.41413,
+    "signals": [
+     "zero"
+    ],
+    "links": {
+     "cve": "https://www.cve.org/CVERecord?id=CVE-2026-139984",
+     "zero": "https://zero.ethiack.com/e/CVE-2026-139984"
+    }
+   },
+   {
+    "cve": "CVE-2026-139983",
+    "title": "SQL injection in Waline mail parameter",
+    "vendor": "walinejs",
+    "product": "Waline",
+    "summary": "Waline versions through 1.43.4 are affected by an SQL-injection flaw associated with mail-related input handling. A remote unauthenticated attacker may influence database queries if they can reach the vulnerable processing; the affected endpoint is not identified in the advisory.",
+    "zeroExploit": "2026-12-01",
+    "cvss": 7.3,
+    "mitigation": "Treat Waline versions through 1.43.4 as exposed and restrict unauthenticated remote access, such as by placing the service behind access controls, until an update is available. Upgrade to a vendor-provided corrected rel…",
+    "epss": 0.00316,
+    "epssPct": 0.26502,
+    "signals": [
+     "zero"
+    ],
+    "links": {
+     "cve": "https://www.cve.org/CVERecord?id=CVE-2026-139983",
+     "zero": "https://zero.ethiack.com/e/CVE-2026-139983"
+    }
+   },
+   {
+    "cve": "CVE-2026-128050",
+    "title": "Default credentials in Mirth Connect and related products",
+    "vendor": "Nextgen Healthcare",
+    "product": "Mirth Connect",
+    "summary": "Mirth Connect, BridgeLink, and Open Integration Engine are exposed when their initial administrator credentials remain unchanged and their API is network accessible. A remote attacker can use the default account to create channels that cause scripts to run on the host; on Mirth Connect, this also depends on RBAC not l…",
+    "zeroExploit": "2026-12-01",
+    "cvss": 9.3,
+    "mitigation": "Upgrade Mirth Connect to 4.7.0 and BridgeLink to 26.3.1. Change the default administrator password, restrict API access to trusted networks, and configure Mirth Connect RBAC; no fixed Open Integration Engine version is…",
+    "signals": [
+     "zero"
+    ],
+    "links": {
+     "cve": "https://www.cve.org/CVERecord?id=CVE-2026-128050",
+     "zero": "https://zero.ethiack.com/e/CVE-2026-128050"
+    }
+   },
+   {
+    "cve": "CVE-2026-140044",
+    "title": "Unsafe default HTTP document root in busybox-extras-openrc",
+    "vendor": "Alpine Linux",
+    "product": "busybox-extras-openrc",
+    "summary": "Alpine Linux busybox-extras-openrc 1.38.0-r8 can launch BusyBox httpd with the filesystem root as its served directory and root privileges. An unauthenticated remote client may read URL-reachable resources that the service can access when HTTPD_OPTS is unset and the HTTP service is reachable.",
+    "zeroExploit": "2026-12-01",
+    "cvss": 8.7,
+    "mitigation": "Set HTTPD_OPTS to use a dedicated document root and a non-root service account before starting the service. Restrict network access to the HTTP listener until that configuration is in place; no fixed package version is…",
+    "signals": [
+     "zero"
+    ],
+    "links": {
+     "cve": "https://www.cve.org/CVERecord?id=CVE-2026-140044",
+     "zero": "https://zero.ethiack.com/e/CVE-2026-140044"
+    }
+   },
+   {
+    "cve": "CVE-2026-140422",
+    "title": "Brute-force login protection failure in ARTEX",
+    "vendor": "BaaRai",
+    "product": "ARTEX",
+    "summary": "ARTEX 0.4.0 through versions before 0.5.1 does not sufficiently restrict repeated administrative login attempts. An unauthenticated remote attacker who can reach the admin login interface may repeatedly guess credentials and, if successful, gain access to administrative data and functions.",
+    "zeroExploit": "2026-12-01",
+    "cvss": 8.1,
+    "mitigation": "Upgrade ARTEX to version 0.5.1 or later. Until upgraded, restrict network access to the administrative login interface.",
+    "signals": [
+     "zero"
+    ],
+    "links": {
+     "cve": "https://www.cve.org/CVERecord?id=CVE-2026-140422",
+     "zero": "https://zero.ethiack.com/e/CVE-2026-140422"
+    }
+   }
+  ]
+ }
+}
