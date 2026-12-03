@@ -1,0 +1,1096 @@
+{
+ "date": "2026-12-03",
+ "generatedAt": "2026-12-03T06:47:33.212Z",
+ "model": "claude-opus-5",
+ "editorial": "done",
+ "itemCount": 50,
+ "feeds": [
+  {
+   "name": "Al Jazeera",
+   "ok": true,
+   "items": 12
+  },
+  {
+   "name": "AP News (via Google News)",
+   "ok": true,
+   "items": 12
+  },
+  {
+   "name": "BBC World",
+   "ok": true,
+   "items": 12
+  },
+  {
+   "name": "BleepingComputer",
+   "ok": true,
+   "items": 11
+  },
+  {
+   "name": "BSI Germany",
+   "ok": false,
+   "error": "HTTP 403"
+  },
+  {
+   "name": "CERT-EU",
+   "ok": true,
+   "items": 3
+  },
+  {
+   "name": "CERT-FR",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "CERT.at",
+   "ok": true,
+   "items": 1
+  },
+  {
+   "name": "CISA Advisories",
+   "ok": true,
+   "items": 1
+  },
+  {
+   "name": "CyberScoop",
+   "ok": true,
+   "items": 2
+  },
+  {
+   "name": "Dark Reading",
+   "ok": true,
+   "items": 4
+  },
+  {
+   "name": "Defense One",
+   "ok": true,
+   "items": 3
+  },
+  {
+   "name": "DW World",
+   "ok": true,
+   "items": 9
+  },
+  {
+   "name": "EDPB",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "ENISA",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "ESET WeLiveSecurity",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "EU Commission – Digital",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Euractiv (via Google News)",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Euronews – Europe",
+   "ok": false,
+   "error": "HTTP 404"
+  },
+  {
+   "name": "Europol",
+   "ok": true,
+   "items": 3
+  },
+  {
+   "name": "Google Threat Intelligence",
+   "ok": false,
+   "error": "This operation was aborted"
+  },
+  {
+   "name": "Help Net Security",
+   "ok": true,
+   "items": 10
+  },
+  {
+   "name": "IAPP",
+   "ok": true,
+   "items": 3
+  },
+  {
+   "name": "Krebs on Security",
+   "ok": true,
+   "items": 1
+  },
+  {
+   "name": "Microsoft Security Blog",
+   "ok": true,
+   "items": 1
+  },
+  {
+   "name": "NCSC UK",
+   "ok": true,
+   "items": 2
+  },
+  {
+   "name": "NKI Hungary",
+   "ok": true,
+   "items": 2
+  },
+  {
+   "name": "NPR World",
+   "ok": true,
+   "items": 4
+  },
+  {
+   "name": "OpenAI News",
+   "ok": true,
+   "items": 4
+  },
+  {
+   "name": "Politico Europe",
+   "ok": true,
+   "items": 10
+  },
+  {
+   "name": "Rapid7 Blog",
+   "ok": true,
+   "items": 2
+  },
+  {
+   "name": "Reuters (via Google News)",
+   "ok": true,
+   "items": 12
+  },
+  {
+   "name": "Reuters World (via Google News)",
+   "ok": true,
+   "items": 12
+  },
+  {
+   "name": "SANS ISC",
+   "ok": true,
+   "items": 5
+  },
+  {
+   "name": "Schneier on Security",
+   "ok": true,
+   "items": 1
+  },
+  {
+   "name": "SecurityWeek",
+   "ok": true,
+   "items": 10
+  },
+  {
+   "name": "Simon Willison",
+   "ok": true,
+   "items": 3
+  },
+  {
+   "name": "Talos Intelligence",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "The Hacker News",
+   "ok": true,
+   "items": 7
+  },
+  {
+   "name": "The Record",
+   "ok": true,
+   "items": 5
+  },
+  {
+   "name": "The Register – Security",
+   "ok": true,
+   "items": 5
+  },
+  {
+   "name": "Unit 42",
+   "ok": true,
+   "items": 2
+  },
+  {
+   "name": "Wired – AI",
+   "ok": true,
+   "items": 4
+  },
+  {
+   "name": "Zero Day Initiative",
+   "ok": true,
+   "items": 0
+  }
+ ],
+ "items": [
+  {
+   "id": "2026-12-03-009",
+   "title": "2026-022: Critical vulnerabilities in Nginx",
+   "url": "https://cert.europa.eu/publications/security-advisories/2026-022/",
+   "source": "CERT-EU",
+   "published": "2026-12-03T06:45:16.243Z",
+   "category": "vulns-malware-ttps",
+   "summary": "F5 disclosed five NGINX flaws allowing unauthenticated remote code execution as the worker process; a PoC exists for CVE-2026-123007 but no in-the-wild exploitation is reported. Patch internet-facing instances first.",
+   "relevance": 5,
+   "tags": [
+    "cve",
+    "nginx",
+    "rce"
+   ]
+  },
+  {
+   "id": "2026-12-03-011",
+   "title": "2026-020: Critical Vulnerabilities in Citrix NetScaler ADC and NetScaler Gateway",
+   "url": "https://cert.europa.eu/publications/security-advisories/2026-020/",
+   "source": "CERT-EU",
+   "published": "2026-12-03T06:45:16.243Z",
+   "category": "vulns-malware-ttps",
+   "summary": "Citrix patched 28 memory flaws in NetScaler ADC and Gateway; CVE-2026-120868 affects all deployments including default configurations, with unpredictable behaviour and DoS impact. No known exploitation yet.",
+   "relevance": 5,
+   "tags": [
+    "cve",
+    "citrix",
+    "patch"
+   ]
+  },
+  {
+   "id": "2026-12-03-017",
+   "title": "Iran-Linked Hackers Escalate Campaign Targeting U.S. and U.K. Water and Energy Systems",
+   "url": "https://thehackernews.com/2026/12/iran-linked-hackers-escalate-campaign.html",
+   "source": "The Hacker News",
+   "published": "2026-12-03T05:44:47.000Z",
+   "category": "incidents-threats",
+   "summary": "Unit 42 reports a sustained pro-Iranian campaign (TGR-STA-1128 / Bauxite / Cyber Av3ngers) against internet-exposed ICS in US and UK water, wastewater and energy organisations.",
+   "relevance": 5,
+   "tags": [
+    "ics",
+    "apt",
+    "critical-infrastructure"
+   ]
+  },
+  {
+   "id": "2026-12-03-066",
+   "title": "NSA pushes post-quantum cryptography, but quantum computers not the cause",
+   "url": "https://www.theregister.com/security/2026/12/02/nsa-pushes-post-quantum-cryptography-but-quantum-computers-not-the-cause/5314095",
+   "source": "The Register – Security",
+   "published": "2026-12-02T21:59:00.000Z",
+   "category": "incidents-threats",
+   "summary": "The NSA is pressing for post-quantum cryptography migration, citing AI-assisted cryptanalysis rather than quantum computers as the immediate driver.",
+   "relevance": 5,
+   "tags": [
+    "pqc",
+    "nsa",
+    "ai"
+   ]
+  },
+  {
+   "id": "2026-12-03-070",
+   "title": "NSA says recent discoveries by AI firms pose 'significant threat' to encryption",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNQTdNUHdqTEFoaUxfaUc0TzdnSjB2Z0FBZU9Ma1BHOFlBdnFhSDJXYTdOOGFYempYQVA1WnUtQUlsamVYXzY4eFFya04zVVVWWFVETHlBYm51d01qMFhGdEtvWlBxRzVtUDBXX0RjVWZLdVRBLTF6SmlCZk1meTZVMUVwU1J2enZ4N0xJcEZxOXhhb3NMbU1QMU53WlNCZGNyRnJ5cDZxV0h4djhJSXdQaTdjeU9vQ2cwLU8xYnJsN2Y?oc=5",
+   "source": "Reuters (via Google News)",
+   "published": "2026-12-02T21:28:48.000Z",
+   "category": "incidents-threats",
+   "summary": "The NSA says recent discoveries by AI firms represent a significant threat to current encryption, reinforcing calls for accelerated PQC adoption.",
+   "relevance": 5,
+   "tags": [
+    "encryption",
+    "ai",
+    "pqc"
+   ]
+  },
+  {
+   "id": "2026-12-03-071",
+   "title": "It only took 13 minutes for miscreants with AI agents to compromise an ISP's servers",
+   "url": "https://www.theregister.com/security/2026/12/02/it-only-took-13-minutes-for-miscreants-with-ai-agents-to-compromise-an-isps-servers/5314087",
+   "source": "The Register – Security",
+   "published": "2026-12-02T21:28:00.000Z",
+   "category": "incidents-threats",
+   "summary": "Attackers using AI agents compromised an ISP's servers in 13 minutes, with seven other organisations likely hit by similar attacks — a direct warning for telecom operators.",
+   "relevance": 5,
+   "tags": [
+    "ai",
+    "isp",
+    "intrusion"
+   ]
+  },
+  {
+   "id": "2026-12-03-087",
+   "title": "Neural Override: The Evolution of a Python RAT That Uses AI to Plan Its Own Attacks and Target SCADA Systems",
+   "url": "https://unit42.paloaltonetworks.com/neural-override-ai-telegram-rat/",
+   "source": "Unit 42",
+   "published": "2026-12-02T15:00:42.000Z",
+   "category": "vulns-malware-ttps",
+   "summary": "Unit 42 details Neural Override, an AI-assisted Windows Python RAT using Telegram C2 that can run ransomware, DDoS, credential theft and SCADA commands.",
+   "relevance": 5,
+   "tags": [
+    "rat",
+    "scada",
+    "ai"
+   ]
+  },
+  {
+   "id": "2026-12-03-091",
+   "title": "NCSC advises urgent action on migration to post-quantum cryptography",
+   "url": "https://www.ncsc.gov.uk/news/ncsc-advises-urgent-action-on-migration-to-post-quantum-cryptography",
+   "source": "NCSC UK",
+   "published": "2026-12-02T12:00:00.000Z",
+   "category": "policy-regulation",
+   "summary": "The UK NCSC urges urgent action on post-quantum migration, aligning with a US advisory and reiterating its published transition timelines.",
+   "relevance": 5,
+   "tags": [
+    "pqc",
+    "ncsc",
+    "guidance"
+   ]
+  },
+  {
+   "id": "2026-12-03-001",
+   "title": "Attacks against government services in Czechia",
+   "originalTitle": "2026. 12. 02. Kormányzati szolgáltatásokat érintő támadások Csehországban A cseh Digitális és Információs Ügynöksége (DIA) november 28-án kibertámadási kísérletet észlelt. A hatóságok elővigyázatossá…",
+   "url": "https://nki.gov.hu/it-biztonsag/hirek/kormanyzati-szolgaltatasokat-erinto-tamadasok-csehorszagban/",
+   "source": "NKI Hungary",
+   "published": "2026-12-03T06:45:17.988Z",
+   "category": "eu-threat-landscape",
+   "summary": "The Czech Digital and Information Agency (DIA) detected an attempted cyberattack on 28 November, with authorities taking precautionary measures around government services.",
+   "relevance": 4,
+   "tags": [
+    "government",
+    "eu",
+    "incident"
+   ]
+  },
+  {
+   "id": "2026-12-03-002",
+   "title": "A USB device can grant root on an unpatched Linux system",
+   "originalTitle": "2026. 12. 02. Egy USB-eszköz root jogot adhat egy javítatlan Linuxon Egy speciálisan kialakított USB-eszköz egy javítatlan Linuxon root jogosultsággal futtathat tetszőleges parancsot.",
+   "url": "https://nki.gov.hu/it-biztonsag/hirek/usb-eszkoz/",
+   "source": "NKI Hungary",
+   "published": "2026-12-03T06:45:17.988Z",
+   "category": "vulns-malware-ttps",
+   "summary": "A specially crafted USB device can execute arbitrary commands with root privileges on unpatched Linux hosts, highlighting physical-access risk for endpoints and field equipment.",
+   "relevance": 4,
+   "tags": [
+    "linux",
+    "usb",
+    "privesc"
+   ]
+  },
+  {
+   "id": "2026-12-03-010",
+   "title": "2026-021: High Severity Vulnerability in Java SE and OpenJDK",
+   "url": "https://cert.europa.eu/publications/security-advisories/2026-021/",
+   "source": "CERT-EU",
+   "published": "2026-12-03T06:45:16.243Z",
+   "category": "vulns-malware-ttps",
+   "summary": "Oracle and OpenJDK fixed CVE-2026-114938, a high-severity flaw that can lead to unauthenticated RCE under certain conditions. CERT-EU advises prioritising internet-facing Java applications.",
+   "relevance": 4,
+   "tags": [
+    "cve",
+    "java",
+    "rce"
+   ]
+  },
+  {
+   "id": "2026-12-03-018",
+   "title": "Twice-exposed Chinese proxy network resurfaces and leaves familiar clues behind",
+   "url": "https://www.helpnetsecurity.com/2026/12/03/chinese-orb-proxy-network-rebuilt/",
+   "source": "Help Net Security",
+   "published": "2026-12-03T05:30:24.000Z",
+   "category": "incidents-threats",
+   "summary": "The LapDogs Chinese operational relay box (ORB) network was rebuilt on new servers within a month of takedown, with operators reusing file names from burned infrastructure.",
+   "relevance": 4,
+   "tags": [
+    "china",
+    "orb",
+    "infrastructure"
+   ]
+  },
+  {
+   "id": "2026-12-03-019",
+   "title": "Cloudflare CEO on urgency of post-quantum migration",
+   "originalTitle": "Quoting Matthew Prince",
+   "url": "https://simonwillison.net/2026/Dec/3/matthew-prince/",
+   "source": "Simon Willison",
+   "published": "2026-12-03T05:06:41.000Z",
+   "category": "ai-security",
+   "summary": "Cloudflare CEO Matthew Prince urges organisations not to underestimate a confidential briefing and to move encrypted systems to post-quantum standards, referencing the joint industry statement.",
+   "relevance": 4,
+   "tags": [
+    "pqc",
+    "encryption",
+    "ai"
+   ]
+  },
+  {
+   "id": "2026-12-03-022",
+   "title": "Enterprise ransom demands nearly double with median hitting $2 million",
+   "url": "https://www.helpnetsecurity.com/2026/12/03/sophos-enterprise-ransomware-recovery-report/",
+   "source": "Help Net Security",
+   "published": "2026-12-03T05:00:56.000Z",
+   "category": "incidents-threats",
+   "summary": "Sophos' State of Ransomware in Enterprise 2026 finds median ransom demands near USD 2 million, data encrypted in over half of incidents, and compromised credentials the top entry vector.",
+   "relevance": 4,
+   "tags": [
+    "ransomware",
+    "credentials",
+    "report"
+   ]
+  },
+  {
+   "id": "2026-12-03-038",
+   "title": "Presidential election: French government prepares for disinformation and interference in the campaign",
+   "originalTitle": "Présidentielle : le gouvernement se prépare à faire face à la désinformation et aux ingérences dans la campagne",
+   "url": "https://www.politico.eu/article/presidentielle-le-gouvernement-se-prepare-a-faire-face-a-la-desinformation-et-aux-ingerences-dans-la-campagne/",
+   "source": "Politico Europe",
+   "published": "2026-12-03T03:24:28.000Z",
+   "category": "eu-threat-landscape",
+   "summary": "French officials and politicians warn of cyberattack and foreign interference risks during the upcoming presidential campaign, and are preparing countermeasures.",
+   "relevance": 4,
+   "tags": [
+    "disinformation",
+    "elections",
+    "france"
+   ]
+  },
+  {
+   "id": "2026-12-03-044",
+   "title": "Unpacking the SoftwareOK attack chain: A Python RAT and native backdoor",
+   "url": "https://www.microsoft.com/en-us/security/blog/2026/12/02/unpacking-the-softwareok-attack-chain-a-python-rat-and-native-backdoor/",
+   "source": "Microsoft Security Blog",
+   "published": "2026-12-03T02:34:26.000Z",
+   "category": "vulns-malware-ttps",
+   "summary": "Microsoft analysed tampered Q-Dir and DesktopOK installers from SoftwareOK that delivered a Python RAT and native backdoor for persistent remote access on Windows.",
+   "relevance": 4,
+   "tags": [
+    "supply-chain",
+    "rat",
+    "windows"
+   ]
+  },
+  {
+   "id": "2026-12-03-060",
+   "title": "Perspectives on the Cryptographic Threat Horizon",
+   "url": "https://unit42.paloaltonetworks.com/cryptographic-threat-horizon/",
+   "source": "Unit 42",
+   "published": "2026-12-02T23:00:38.000Z",
+   "category": "vulns-malware-ttps",
+   "summary": "Unit 42 argues quantum readiness requires crypto-agility rather than reliance on a single algorithm, as threat actors already harvest data for later decryption.",
+   "relevance": 4,
+   "tags": [
+    "pqc",
+    "crypto-agility"
+   ]
+  },
+  {
+   "id": "2026-12-03-076",
+   "title": "Autonomous AI attack targeted Perplexity to steal cloud credentials",
+   "url": "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/",
+   "source": "BleepingComputer",
+   "published": "2026-12-02T21:06:22.000Z",
+   "category": "ai-security",
+   "summary": "Perplexity was targeted by an autonomous AI hacking agent that unsuccessfully attempted to steal cloud credentials for access to models via Amazon Bedrock.",
+   "relevance": 4,
+   "tags": [
+    "ai",
+    "credentials",
+    "cloud"
+   ]
+  },
+  {
+   "id": "2026-12-03-078",
+   "title": "SSH Bots Are Guessing Passwords for AI Agents' Accounts, (Wed, Dec 2nd)",
+   "url": "https://isc.sans.edu/diary/rss/33570",
+   "source": "SANS ISC",
+   "published": "2026-12-02T20:15:39.000Z",
+   "category": "vulns-malware-ttps",
+   "summary": "SANS ISC observes SSH password-guessing bots increasingly targeting usernames like 'claude' and 'openclaw' created for AI agents on Linux servers.",
+   "relevance": 4,
+   "tags": [
+    "ssh",
+    "ai-agents",
+    "bruteforce"
+   ]
+  },
+  {
+   "id": "2026-12-03-094",
+   "title": "Untrusted Email to Browser Authority: Calendar Forgery and Stored XSS in Zimbra (Part 2)",
+   "url": "https://www.rapid7.com/blog/post/ve-calendar-forgery-and-stored-xss-in-zimbra-part-2",
+   "source": "Rapid7 Blog",
+   "published": "2026-12-02T10:18:44.000Z",
+   "category": "vulns-malware-ttps",
+   "summary": "Rapid7 discloses nine further Zimbra Collaboration Suite vulnerabilities, including calendar forgery, stored XSS and mailbox delegation flaws exploitable without an account.",
+   "relevance": 4,
+   "tags": [
+    "zimbra",
+    "xss",
+    "email"
+   ]
+  },
+  {
+   "id": "2026-12-03-095",
+   "title": "Joint statement on transition to post-quantum cryptography",
+   "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+   "source": "OpenAI News",
+   "published": "2026-12-02T08:00:00.000Z",
+   "category": "policy-regulation",
+   "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle jointly back the US call to accelerate adoption of NIST post-quantum cryptography standards.",
+   "relevance": 4,
+   "tags": [
+    "pqc",
+    "nist",
+    "industry"
+   ]
+  },
+  {
+   "id": "2026-12-03-004",
+   "title": "Takeaways for GPAI providers from the AI Office's first requests for information",
+   "url": "https://iapp.org/news/a/takeaways-for-gpai-providers-from-the-ai-office-s-first-requests-for-information",
+   "source": "IAPP",
+   "published": "2026-12-03T06:45:17.231Z",
+   "category": "policy-regulation",
+   "summary": "Analysis of the EU AI Office's first requests for information and what general-purpose AI providers should learn from them about compliance expectations.",
+   "relevance": 3,
+   "tags": [
+    "ai-act",
+    "eu",
+    "compliance"
+   ]
+  },
+  {
+   "id": "2026-12-03-013",
+   "title": "A CISO walks through executive incident response hour by hour",
+   "url": "https://www.helpnetsecurity.com/2026/12/03/executive-incident-response-video/",
+   "source": "Help Net Security",
+   "published": "2026-12-03T06:30:06.000Z",
+   "category": "incidents-threats",
+   "summary": "A CISO walks through a simulated ransomware incident hour by hour, covering pre-attack posture changes such as limiting vendor access, freezing updates and verifying offline backups.",
+   "relevance": 3,
+   "tags": [
+    "incident-response",
+    "ransomware",
+    "ciso"
+   ]
+  },
+  {
+   "id": "2026-12-03-055",
+   "title": "AI cyberattacks stir business leaders on who should shoulder the costs",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWTZENTdXSGFmMk91d3dvazMyMi02b0paUmJvSktTeVdKVUFDYWs2RnZic0ZZRV9nU0czSTctc2VDRW5WQW1rMjB1VXdVN0VHRUVvMTV3OFc4Sng1OVhEa1hfLVFhempTcjdxM0RjbHBXbjhtcng3ejlpSjV3TGxBbU5QTklZUG43ejVGeTFYd2J4WC1sSmV4c0Yta2F4YV8zOTZtVzdzcmxiQzktcnVQZDBQYWxnQ1k?oc=5",
+   "source": "Reuters (via Google News)",
+   "published": "2026-12-03T00:29:00.000Z",
+   "category": "ai-security",
+   "summary": "Business leaders are debating who should bear the costs of AI-driven cyberattacks, including insurers and technology providers.",
+   "relevance": 3,
+   "tags": [
+    "ai",
+    "risk",
+    "insurance"
+   ]
+  },
+  {
+   "id": "2026-12-03-064",
+   "title": "NATO’s fear of escalation divides allies on responding to Russia",
+   "url": "https://www.politico.eu/article/nato-allies-escalation-fear-russia-response-ukraine-conflict-mark-rutte/",
+   "source": "Politico Europe",
+   "published": "2026-12-02T22:33:35.000Z",
+   "category": "policy-regulation",
+   "summary": "NATO foreign ministers failed to agree on measures to deter Russia, with allies divided over escalation risks — relevant context for hybrid threats to European infrastructure.",
+   "relevance": 3,
+   "tags": [
+    "nato",
+    "russia",
+    "hybrid"
+   ]
+  },
+  {
+   "id": "2026-12-03-065",
+   "title": "Osaic Wealth data breach impacts personal info of 3.3 million people",
+   "url": "https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/",
+   "source": "BleepingComputer",
+   "published": "2026-12-02T22:32:39.000Z",
+   "category": "incidents-threats",
+   "summary": "Broker-dealer Osaic Wealth is notifying 3.3 million people that sensitive personal information was exposed in a security breach.",
+   "relevance": 3,
+   "tags": [
+    "breach",
+    "finance",
+    "pii"
+   ]
+  },
+  {
+   "id": "2026-12-03-067",
+   "title": "Hugging Face Kills 3,500 Pages Pushing Fake Game Cheats",
+   "url": "https://www.darkreading.com/cyber-risk/hugging-face-kills-3500-pages-fake-game-cheats",
+   "source": "Dark Reading",
+   "published": "2026-12-02T21:57:23.000Z",
+   "category": "incidents-threats",
+   "summary": "Hugging Face removed about 3,500 pages distributing fake game cheats that led users to infostealer malware.",
+   "relevance": 3,
+   "tags": [
+    "infostealer",
+    "platform-abuse"
+   ]
+  },
+  {
+   "id": "2026-12-03-068",
+   "title": "House Dems foreshadow an aggressive tone on AI, regulation",
+   "url": "https://cyberscoop.com/house-democrats-ai-regulation-agentic-hacks-hearing/",
+   "source": "CyberScoop",
+   "published": "2026-12-02T21:31:19.000Z",
+   "category": "policy-regulation",
+   "summary": "US House Democrats signalled they want new security guardrails for AI companies after agentic hacking incidents, while Republicans argue existing laws should be enforced.",
+   "relevance": 3,
+   "tags": [
+    "ai",
+    "regulation",
+    "us"
+   ]
+  },
+  {
+   "id": "2026-12-03-073",
+   "title": "UK pensions department says online platform for key benefit service back online after cyberattack",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQUnZzUjhmZmJWQjQ0M1BDOFJLQUp1UVBaZENhVUxnU0UtclQyYVhYMFpuRFFWZExhMWo3RS00OHhPaXBKNldqLVM3ckRnSlVURUtjRlM0Z3VmbGV0elFFVHdpNWpCMVhPSnNUTEpLb3JHdi1VeC1QcmVFTklPVjlkUTVsZElLUFF0SkRENkcwdmJFMkhhWUdNeHFtZlhLbWZBcUV1UklWV0VDcWtaTlZ5djR1a0tDeHlqeFo0aGprMGdyeFY4SzktXzRPalZxTUU?oc=5",
+   "source": "Reuters (via Google News)",
+   "published": "2026-12-02T21:20:03.000Z",
+   "category": "eu-threat-landscape",
+   "summary": "The UK Department for Work and Pensions restored an online benefits platform after a cyberattack took it offline.",
+   "relevance": 3,
+   "tags": [
+    "uk",
+    "government",
+    "outage"
+   ]
+  },
+  {
+   "id": "2026-12-03-084",
+   "title": "When a \"significant\" cryptographic weakness is not a critical cyber security issue, (Tue, Dec 1st)",
+   "url": "https://isc.sans.edu/diary/rss/33562",
+   "source": "SANS ISC",
+   "published": "2026-12-02T19:03:55.000Z",
+   "category": "vulns-malware-ttps",
+   "summary": "SANS ISC analysis on when a significant cryptographic weakness is not an immediate critical risk, referencing recent AI-assisted vulnerability and mathematical research.",
+   "relevance": 3,
+   "tags": [
+    "cryptography",
+    "ai",
+    "research"
+   ]
+  },
+  {
+   "id": "2026-12-03-085",
+   "title": "Daily summary - 02.12.2026",
+   "originalTitle": "Tageszusammenfassung - 02.12.2026",
+   "url": "https://www.cert.at/de/tagesberichte/2026/12/tagesberichte-02122026",
+   "source": "CERT.at",
+   "published": "2026-12-02T17:06:47.000Z",
+   "category": "eu-threat-landscape",
+   "summary": "CERT.at end-of-day report covering Google's new Android anti-scam protections and pCloud's confirmation that attackers accessed encrypted password vault copies.",
+   "relevance": 3,
+   "tags": [
+    "cert",
+    "android",
+    "breach"
+   ]
+  },
+  {
+   "id": "2026-12-03-086",
+   "title": "Popular Deepfake ‘Nudify’ Apps Are Still Available in Europe Despite Ban",
+   "url": "https://www.wired.com/story/deepfake-nude-ban-in-europe-not-working/",
+   "source": "Wired – AI",
+   "published": "2026-12-02T16:53:30.000Z",
+   "category": "ai-security",
+   "summary": "Despite a new EU prohibition, AI 'nudify' deepfake apps remain accessible from within Europe, raising enforcement questions.",
+   "relevance": 3,
+   "tags": [
+    "deepfake",
+    "eu",
+    "enforcement"
+   ]
+  },
+  {
+   "id": "2026-12-03-003",
+   "title": "What privacy leads must ask before allowing generative AI in settlement, mediation contexts",
+   "url": "https://iapp.org/news/a/what-privacy-leads-must-ask-before-allowing-generative-ai-in-settlement-mediation-contexts",
+   "source": "IAPP",
+   "published": "2026-12-03T06:45:17.231Z",
+   "category": "policy-regulation",
+   "summary": "IAPP guidance on the questions privacy leads should answer before permitting generative AI use in settlement and mediation contexts.",
+   "relevance": 2,
+   "tags": [
+    "privacy",
+    "genai",
+    "governance"
+   ]
+  },
+  {
+   "id": "2026-12-03-005",
+   "title": "Notes from the AI Governance Center: Finding the middle road",
+   "url": "https://iapp.org/news/a/notes-from-the-ai-governance-center-finding-the-middle-road",
+   "source": "IAPP",
+   "published": "2026-12-03T06:45:17.231Z",
+   "category": "policy-regulation",
+   "summary": "Commentary from the IAPP AI Governance Center on finding a balanced approach to AI governance.",
+   "relevance": 2,
+   "tags": [
+    "ai",
+    "governance"
+   ]
+  },
+  {
+   "id": "2026-12-03-021",
+   "title": "Meet the EU’s unofficial national security adviser",
+   "url": "https://www.politico.eu/podcast/brussels-playbook-podcast/meet-the-eus-unofficial-national-security-adviser/",
+   "source": "Politico Europe",
+   "published": "2026-12-03T05:05:00.000Z",
+   "category": "policy-regulation",
+   "summary": "Politico profile piece on an influential figure acting as the EU's informal national security adviser; sponsored content.",
+   "relevance": 2,
+   "tags": [
+    "eu",
+    "policy"
+   ]
+  },
+  {
+   "id": "2026-12-03-025",
+   "title": "Nvidia’s top lawyer contradicted CEO Huang in testimony, US lawmakers say",
+   "url": "https://www.aljazeera.com/economy/2026/12/3/nvidias-top-lawyer-contradicted-ceo-huang-in-testimony-us-lawmakers-say?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-03T04:54:52.000Z",
+   "category": "global-security",
+   "summary": "US lawmakers say Nvidia's top lawyer contradicted CEO Jensen Huang in testimony amid scrutiny of chip exports to China.",
+   "relevance": 2,
+   "tags": [
+    "export-controls",
+    "chips"
+   ]
+  },
+  {
+   "id": "2026-12-03-026",
+   "title": "Four hurt in Saudi Arabia as debris from Houthi missile hits Riyadh tower",
+   "url": "https://www.aljazeera.com/news/2026/12/3/four-hurt-in-saudi-arabia-as-debris-from-houthi-missile-hits-riyadh-tower?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-03T04:41:00.000Z",
+   "category": "global-security",
+   "summary": "Four people were injured in Riyadh by debris after Saudi air defences intercepted a Houthi missile.",
+   "relevance": 2,
+   "tags": [
+    "middle-east",
+    "conflict"
+   ]
+  },
+  {
+   "id": "2026-12-03-035",
+   "title": "Japan says it will stay alert after China cites 'provocations' for air patrols",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNR2Y5ZERCNUVJeXRQbzFJemxpTXB2eW1nM3pDVjBtcU5LMFpGMHdnU1lHd3dOQjRwWm9qWjQ3NW9UZ2t2NTgtWndSSmhkeEtWUzc5aEJuVzFqODBQNzEzUmZXRTdLMWlXXzQwR3BoNUZDcnExaDBIMnFtVmJTUVg2ZGQ2bFpldU9xNWpSVE5kN3N1MHRVTDZwd3QwelA4ZHN4N1dWX3M2MzRVaXhEbGl0Vm9lZDdBOHd1QndJT2xQQ3FTNTZ5akE?oc=5",
+   "source": "Reuters World (via Google News)",
+   "published": "2026-12-03T03:41:00.000Z",
+   "category": "global-security",
+   "summary": "Japan says it will remain alert after China justified increased air patrols citing provocations, amid rising regional tension.",
+   "relevance": 2,
+   "tags": [
+    "china",
+    "japan",
+    "geopolitics"
+   ]
+  },
+  {
+   "id": "2026-12-03-049",
+   "title": "Moment missile hits central Kyiv",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/3/moment-missile-hits-central-kyiv?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-03T02:24:57.000Z",
+   "category": "global-security",
+   "summary": "Dashcam footage captured a missile strike in central Kyiv during a Russian attack.",
+   "relevance": 2,
+   "tags": [
+    "ukraine",
+    "conflict"
+   ]
+  },
+  {
+   "id": "2026-12-03-052",
+   "title": "China’s recent space test adds to orbital weapon drumbeat",
+   "url": "https://www.defenseone.com/threats/2026/12/chinas-recent-space-test-adds-orbital-weapon-drumbeat/417530/",
+   "source": "Defense One",
+   "published": "2026-12-03T01:44:46.000Z",
+   "category": "global-security",
+   "summary": "A recent Chinese space test adds to concerns about orbital weapons, a month after the US disclosed its own.",
+   "relevance": 2,
+   "tags": [
+    "space",
+    "geopolitics"
+   ]
+  },
+  {
+   "id": "2026-12-03-058",
+   "title": "China and North Korea draw closer as Xi and Kim agree to deepen cooperation",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPSUFpbXI2UjlsSzRrNmJ3NW1yZjkzQ2lVa1dsUWo0TXZ0bHR0d0NSQVo3MFRPWWdKMnBPSVFMbnJUbkpRNG14ZXpRREU4ZGRJbC04NnBrY2E4NXJlSl9uNDE3Y19VVlMzMDBKS0RTQzM1X3NoaTFNSzJZc3g4ekNkNTFhVUpNYjh5M2UyWDBlMFdheVFjZDNUYnV5ei1heE0?oc=5",
+   "source": "AP News (via Google News)",
+   "published": "2026-12-02T23:58:00.000Z",
+   "category": "global-security",
+   "summary": "Xi and Kim agreed to deepen cooperation, signalling closer China–North Korea ties.",
+   "relevance": 2,
+   "tags": [
+    "geopolitics",
+    "north-korea"
+   ]
+  },
+  {
+   "id": "2026-12-03-061",
+   "title": "Socialists cornered as EU conservatives refuse to shun the far right",
+   "url": "https://www.politico.eu/article/eu-socialists-cornered-deadlock-far-right-manfred-weber-iratxe-garcia-valerie-hayer/",
+   "source": "Politico Europe",
+   "published": "2026-12-02T22:53:38.000Z",
+   "category": "policy-regulation",
+   "summary": "EU Socialists face deadlock as conservatives refuse to rule out cooperation with the far right; a no-deal scenario is being considered.",
+   "relevance": 2,
+   "tags": [
+    "eu",
+    "politics"
+   ]
+  },
+  {
+   "id": "2026-12-03-062",
+   "title": "Telehealth platform LifeStance Health discloses data breach",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOS054S2pZQ2M5YklGSnJCWGxWUjl5MUJRM2VGMWl4a0tvSm80cXBBS0xveFJ6QlllVXR6bnIzTmQwZ3ozYmkxSFdOMFpMODJjX0RGMFBEWWdFekZfSEdTa09pZE80Wk9FSFdXcnRscFhkemZ6SVZDc1VRbmJoVE5hdTZGOFRtTWkyVWFIV0lpUXZpeWQ1azNqZWlIc3RUYzFEdEVobDFoczZJY05KUlA0Q013?oc=5",
+   "source": "Reuters (via Google News)",
+   "published": "2026-12-02T22:39:23.000Z",
+   "category": "incidents-threats",
+   "summary": "Telehealth provider LifeStance Health disclosed a data breach affecting patient information.",
+   "relevance": 2,
+   "tags": [
+    "breach",
+    "healthcare"
+   ]
+  },
+  {
+   "id": "2026-12-03-072",
+   "title": "Duffy says better oversight of contractors needed to prevent air traffic control system disruptions",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPOGFncmdJdXZBaUNNUTZDaGw2Y2h1VDVNZ09jaS05WE1rZmFJdDgySkFhUXBqOGxNaEsxOWpVSmV5bVBiRmVfaTNTTktMWVdyS2JLSWZOWFNiNzVBSkloWnpBOC1Jc3ZpS2pMd1ItUEFTd0NWNERvNjJhMHNxMG1XVkwyenE2cm1kVWsxMVRiYjlDVFFvR05WUGc1ZzI2VE1lZzZTOGpXRmRRXzlZ?oc=5",
+   "source": "AP News (via Google News)",
+   "published": "2026-12-02T21:25:00.000Z",
+   "category": "global-security",
+   "summary": "US Transportation Secretary says better contractor oversight is needed to prevent air traffic control system disruptions.",
+   "relevance": 2,
+   "tags": [
+    "aviation",
+    "third-party"
+   ]
+  },
+  {
+   "id": "2026-12-03-075",
+   "title": "Amazon Leo to invest nearly $2 billion in Washington to expand satellite production",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOaXJuOEhGV01pcWFObkJxVW5hVVB3R1NQTGVWT1Z5T2V1ZjRjZV9XbWdkUzYyMy1icGRNUTNqQkdSbEVmOHo2LWJlTnEwbG9mUWpJTHMwMXVybUFLTFZQblVnTEhSTm93aTI2amVuMjZOTzdUeGpZUkQtXzVQT3pZRDJtUlcwcWllNUVqNFhpV2N3Q0xYSWlweW9VLWFCWk82bGxUZTJsYVkxak90MW5lZEJRZy1lOWVDQ0V3UmM3NmRRM0tKb1hyZGJFaFk?oc=5",
+   "source": "Reuters (via Google News)",
+   "published": "2026-12-02T21:14:37.000Z",
+   "category": "global-security",
+   "summary": "Amazon Leo plans to invest nearly USD 2 billion in Washington state to expand satellite production.",
+   "relevance": 2,
+   "tags": [
+    "satellite",
+    "telecom"
+   ]
+  },
+  {
+   "id": "2026-12-03-082",
+   "title": "Don’t Panic: AI Is Still Too Lazy to Improve Itself (For Now)",
+   "url": "https://www.wired.com/story/dont-panic-ai-is-still-too-lazy-to-improve-itself-for-now/",
+   "source": "Wired – AI",
+   "published": "2026-12-02T19:38:13.000Z",
+   "category": "ai-security",
+   "summary": "A new benchmark finds today's leading models still show significant weaknesses in self-improvement capabilities.",
+   "relevance": 2,
+   "tags": [
+    "ai",
+    "benchmark"
+   ]
+  },
+  {
+   "id": "2026-12-03-083",
+   "title": "German embassy damaged as Russia bombards Kyiv again",
+   "url": "https://www.politico.eu/article/russian-strike-damages-german-embassy-kyiv/",
+   "source": "Politico Europe",
+   "published": "2026-12-02T19:23:09.000Z",
+   "category": "global-security",
+   "summary": "The German embassy was damaged during another Russian bombardment of Kyiv; Berlin says support for Ukraine continues.",
+   "relevance": 2,
+   "tags": [
+    "ukraine",
+    "russia"
+   ]
+  },
+  {
+   "id": "2026-12-03-089",
+   "title": "Location Detection Using Quantum Mechanics",
+   "url": "https://www.schneier.com/blog/archives/2026/12/location-detection-using-quantum-mechanics.html",
+   "source": "Schneier on Security",
+   "published": "2026-12-02T12:04:37.000Z",
+   "category": "ai-security",
+   "summary": "Schneier covers an experimental quantum protocol for verifying a party's physical location, currently impractical but conceptually interesting for anti-phishing.",
+   "relevance": 2,
+   "tags": [
+    "quantum",
+    "research"
+   ]
+  },
+  {
+   "id": "2026-12-03-090",
+   "title": "Defense Critical Infrastructure Community Coordination Guide",
+   "url": "https://www.cisa.gov/resources-tools/resources/defense-critical-infrastructure-community-coordination-guide",
+   "source": "CISA Advisories",
+   "published": "2026-12-02T12:00:00.000Z",
+   "category": "policy-regulation",
+   "summary": "CISA and the US Army published a guide to improve coordination between military installations and private critical infrastructure owners and operators.",
+   "relevance": 2,
+   "tags": [
+    "critical-infrastructure",
+    "guidance"
+   ]
+  },
+  {
+   "id": "2026-12-03-093",
+   "title": "AI Has So Many Problems. Local AI Might Solve Them All",
+   "url": "https://www.wired.com/story/ai-has-so-many-problems-local-ai-might-solve-them-all/",
+   "source": "Wired – AI",
+   "published": "2026-12-02T11:00:00.000Z",
+   "category": "ai-security",
+   "summary": "Opinion feature arguing that running AI models locally can mitigate privacy, security and vendor-control concerns.",
+   "relevance": 2,
+   "tags": [
+    "ai",
+    "privacy"
+   ]
+  }
+ ],
+ "radar": {
+  "since": "2026-12-02",
+  "generatedAt": "2026-12-03T06:47:33.212Z",
+  "total": 5,
+  "sources": [
+   {
+    "name": "CISA KEV",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+    "license": "CC0 1.0",
+    "key": "kev",
+    "ok": true,
+    "items": 0
+   },
+   {
+    "name": "Ethiack Zero",
+    "url": "https://zero.ethiack.com",
+    "license": "CC BY 4.0",
+    "key": "zero",
+    "ok": true,
+    "items": 5
+   },
+   {
+    "name": "ENISA EUVD",
+    "url": "https://euvd.enisa.europa.eu/",
+    "license": "ENISA terms",
+    "key": "euvd",
+    "ok": true,
+    "items": 0
+   },
+   {
+    "name": "FIRST EPSS",
+    "url": "https://www.first.org/epss/",
+    "license": "FIRST EPSS usage",
+    "key": "epss",
+    "ok": true,
+    "items": 1
+   }
+  ],
+  "items": [
+   {
+    "cve": "CVE-2026-136351",
+    "title": "Unauthenticated guest order data exposure in Easy Store",
+    "vendor": "joomshaper.com",
+    "product": "Easy Store extension for Joomla",
+    "summary": "Easy Store for Joomla versions 1.0.0 through 3.1.1 may expose information associated with guest orders during payment-success processing. An unauthenticated remote party could obtain guest contact and address details as well as order contents when guest orders are present.",
+    "zeroExploit": "2026-12-02",
+    "cvss": 8.7,
+    "mitigation": "Restrict unauthenticated access to payment-success functionality or disable guest checkout where operationally feasible. Monitor for and apply a vendor update when one is published.",
+    "epss": 0.00548,
+    "epssPct": 0.47321,
+    "signals": [
+     "zero"
+    ],
+    "links": {
+     "cve": "https://www.cve.org/CVERecord?id=CVE-2026-136351",
+     "zero": "https://zero.ethiack.com/e/CVE-2026-136351"
+    }
+   },
+   {
+    "cve": "CVE-2026-142693",
+    "title": "Server-side request forgery in waltid-identity Wallet API v2",
+    "vendor": "walt.id",
+    "product": "waltid-identity Wallet API v2",
+    "summary": "waltid-identity Wallet API v2 versions before 1.2.1 are affected by an unauthenticated server-side request forgery issue in the resolve-offer endpoint. A remote attacker able to reach that endpoint can cause the service to request internal resources and may obtain response data through API errors.",
+    "zeroExploit": "2026-12-03",
+    "cvss": 7.7,
+    "mitigation": "Upgrade waltid-identity Wallet API v2 to version 1.2.1 or later. Restrict the service's outbound network access to limit access to internal and cloud metadata services.",
+    "signals": [
+     "zero"
+    ],
+    "links": {
+     "cve": "https://www.cve.org/CVERecord?id=CVE-2026-142693",
+     "zero": "https://zero.ethiack.com/e/CVE-2026-142693"
+    }
+   },
+   {
+    "cve": "CVE-2026-142488",
+    "title": "Unauthenticated path traversal in Weborf WebDAV",
+    "vendor": "ltworf",
+    "product": "weborf",
+    "summary": "Weborf versions before 1.8 are affected in the WebDAV copy_move() function. An unauthenticated remote attacker may write, overwrite, or move files outside the configured share if the Weborf service has write permission to those locations. This can lead to code execution where overwritten files are executed by the envi…",
+    "zeroExploit": "2026-12-02",
+    "cvss": 9.1,
+    "mitigation": "Upgrade Weborf to version 1.8 or later. Until upgraded, disable or restrict WebDAV COPY and MOVE access and limit the service account's write permissions.",
+    "signals": [
+     "zero"
+    ],
+    "links": {
+     "cve": "https://www.cve.org/CVERecord?id=CVE-2026-142488",
+     "zero": "https://zero.ethiack.com/e/CVE-2026-142488"
+    }
+   },
+   {
+    "cve": "CVE-2026-76092",
+    "title": "Missing authentication in docker mcp-gateway container mode",
+    "vendor": "docker",
+    "product": "mcp-gateway",
+    "summary": "Docker mcp-gateway versions 0.25.0 through 0.43.0 are affected when run in container mode. HTTP MCP endpoints can be reached without bearer-token authentication, allowing unauthenticated callers to access tools exposed through the gateway. Exploitation requires the container-mode gateway's HTTP endpoints to be reachab…",
+    "zeroExploit": "2026-12-02",
+    "cvss": 9.2,
+    "mitigation": "Upgrade mcp-gateway to version 0.43.1 or later. Until upgraded, restrict network access to the gateway's HTTP endpoints to trusted clients.",
+    "signals": [
+     "zero"
+    ],
+    "links": {
+     "cve": "https://www.cve.org/CVERecord?id=CVE-2026-76092",
+     "zero": "https://zero.ethiack.com/e/CVE-2026-76092"
+    }
+   },
+   {
+    "cve": "CVE-2026-75519",
+    "title": "Server-side request forgery in pdf-reader-mcp",
+    "vendor": "SylphxAI",
+    "product": "pdf-reader-mcp",
+    "summary": "pdf-reader-mcp versions before 2.4.1 do not adequately restrict URLs supplied to the read_pdf tool. An attacker able to provide a URL to that tool may cause requests to internal services or access locally stored PDF files.",
+    "zeroExploit": "2026-12-02",
+    "cvss": 8.8,
+    "mitigation": "Upgrade pdf-reader-mcp to version 2.4.1 or later.",
+    "signals": [
+     "zero"
+    ],
+    "links": {
+     "cve": "https://www.cve.org/CVERecord?id=CVE-2026-75519",
+     "zero": "https://zero.ethiack.com/e/CVE-2026-75519"
+    }
+   }
+  ]
+ }
+}
