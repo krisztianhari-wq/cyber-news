@@ -1,0 +1,1033 @@
+{
+ "date": "2026-12-05",
+ "generatedAt": "2026-12-05T06:47:06.578Z",
+ "model": "claude-opus-5",
+ "editorial": "done",
+ "itemCount": 47,
+ "feeds": [
+  {
+   "name": "Al Jazeera",
+   "ok": true,
+   "items": 12
+  },
+  {
+   "name": "AP News (via Google News)",
+   "ok": true,
+   "items": 12
+  },
+  {
+   "name": "BBC World",
+   "ok": true,
+   "items": 12
+  },
+  {
+   "name": "BleepingComputer",
+   "ok": true,
+   "items": 11
+  },
+  {
+   "name": "BSI Germany",
+   "ok": false,
+   "error": "HTTP 403"
+  },
+  {
+   "name": "CERT-EU",
+   "ok": true,
+   "items": 3
+  },
+  {
+   "name": "CERT-FR",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "CERT.at",
+   "ok": true,
+   "items": 1
+  },
+  {
+   "name": "CISA Advisories",
+   "ok": true,
+   "items": 1
+  },
+  {
+   "name": "CyberScoop",
+   "ok": true,
+   "items": 3
+  },
+  {
+   "name": "Dark Reading",
+   "ok": true,
+   "items": 4
+  },
+  {
+   "name": "Defense One",
+   "ok": true,
+   "items": 2
+  },
+  {
+   "name": "DW World",
+   "ok": true,
+   "items": 12
+  },
+  {
+   "name": "EDPB",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "ENISA",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "ESET WeLiveSecurity",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "EU Commission – Digital",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Euractiv (via Google News)",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Euronews – Europe",
+   "ok": false,
+   "error": "HTTP 404"
+  },
+  {
+   "name": "Europol",
+   "ok": true,
+   "items": 3
+  },
+  {
+   "name": "Google Threat Intelligence",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Help Net Security",
+   "ok": true,
+   "items": 10
+  },
+  {
+   "name": "IAPP",
+   "ok": true,
+   "items": 3
+  },
+  {
+   "name": "Krebs on Security",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Microsoft Security Blog",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "NCSC UK",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "NKI Hungary",
+   "ok": false,
+   "error": "fetch failed"
+  },
+  {
+   "name": "NPR World",
+   "ok": true,
+   "items": 7
+  },
+  {
+   "name": "OpenAI News",
+   "ok": true,
+   "items": 1
+  },
+  {
+   "name": "Politico Europe",
+   "ok": true,
+   "items": 10
+  },
+  {
+   "name": "Rapid7 Blog",
+   "ok": true,
+   "items": 1
+  },
+  {
+   "name": "Reuters (via Google News)",
+   "ok": true,
+   "items": 12
+  },
+  {
+   "name": "Reuters World (via Google News)",
+   "ok": true,
+   "items": 12
+  },
+  {
+   "name": "SANS ISC",
+   "ok": true,
+   "items": 2
+  },
+  {
+   "name": "Schneier on Security",
+   "ok": true,
+   "items": 2
+  },
+  {
+   "name": "SecurityWeek",
+   "ok": true,
+   "items": 8
+  },
+  {
+   "name": "Simon Willison",
+   "ok": true,
+   "items": 4
+  },
+  {
+   "name": "Talos Intelligence",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "The Hacker News",
+   "ok": true,
+   "items": 9
+  },
+  {
+   "name": "The Record",
+   "ok": true,
+   "items": 5
+  },
+  {
+   "name": "The Register – Security",
+   "ok": true,
+   "items": 8
+  },
+  {
+   "name": "Unit 42",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Wired – AI",
+   "ok": true,
+   "items": 2
+  },
+  {
+   "name": "Zero Day Initiative",
+   "ok": true,
+   "items": 0
+  }
+ ],
+ "items": [
+  {
+   "id": "2026-12-05-007",
+   "title": "2026-022: Critical vulnerabilities in Nginx",
+   "originalTitle": "2026-022: Critical vulnerabilities in Nginx",
+   "url": "https://cert.europa.eu/publications/security-advisories/2026-022/",
+   "source": "CERT-EU",
+   "published": "2026-12-05T06:45:15.553Z",
+   "category": "vulns-malware-ttps",
+   "summary": "F5 patched five NGINX flaws allowing unauthenticated remote code execution as the worker process; CVE-2026-123007 has been demonstrated by researchers but no in-the-wild exploitation is reported. CERT-EU urges prioritising internet-facing instances.",
+   "relevance": 5,
+   "tags": [
+    "cve",
+    "rce",
+    "nginx"
+   ]
+  },
+  {
+   "id": "2026-12-05-008",
+   "title": "2026-021: High severity vulnerability in Java SE and OpenJDK",
+   "originalTitle": "2026-021: High Severity Vulnerability in Java SE and OpenJDK",
+   "url": "https://cert.europa.eu/publications/security-advisories/2026-021/",
+   "source": "CERT-EU",
+   "published": "2026-12-05T06:45:15.553Z",
+   "category": "vulns-malware-ttps",
+   "summary": "Oracle and OpenJDK fixed CVE-2026-114938, a high-severity flaw that can lead to unauthenticated RCE under certain conditions. CERT-EU advises patching, prioritising internet-facing applications.",
+   "relevance": 5,
+   "tags": [
+    "cve",
+    "java",
+    "rce"
+   ]
+  },
+  {
+   "id": "2026-12-05-016",
+   "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
+   "url": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
+   "source": "The Hacker News",
+   "published": "2026-12-05T05:51:09.000Z",
+   "category": "vulns-malware-ttps",
+   "summary": "CISA added three actively exploited flaws in Ping Identity PingIDM and Microsoft Azure API Management to the KEV catalog, including CVE-2026-80325 (CVSS 9.3), with a federal patch deadline of 7 December 2026.",
+   "relevance": 5,
+   "tags": [
+    "kev",
+    "cve",
+    "identity"
+   ]
+  },
+  {
+   "id": "2026-12-05-054",
+   "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
+   "url": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
+   "source": "BleepingComputer",
+   "published": "2026-12-04T19:18:19.000Z",
+   "category": "vulns-malware-ttps",
+   "summary": "Attackers are exploiting critical flaw CVE-2026-136858 in JetBrains TeamCity On-Premises to hijack build agents, putting CI/CD pipelines and software supply chains at risk.",
+   "relevance": 5,
+   "tags": [
+    "cve",
+    "ci-cd",
+    "supply-chain"
+   ]
+  },
+  {
+   "id": "2026-12-05-065",
+   "title": "Exposing a Vulnerable Keycloak Server to the Internet, (Fri, Dec 4th)",
+   "url": "https://isc.sans.edu/diary/rss/33576",
+   "source": "SANS ISC",
+   "published": "2026-12-04T17:26:31.000Z",
+   "category": "vulns-malware-ttps",
+   "summary": "SANS ISC exposed a vulnerable Keycloak instance to the internet to observe exploitation of the 'Java4Shell' Base64 memory corruption flaw (CVE-2026-114938) and summarises the attacks seen.",
+   "relevance": 5,
+   "tags": [
+    "cve",
+    "keycloak",
+    "honeypot"
+   ]
+  },
+  {
+   "id": "2026-12-05-080",
+   "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+   "url": "https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+   "source": "CISA Advisories",
+   "published": "2026-12-04T12:00:00.000Z",
+   "category": "vulns-malware-ttps",
+   "summary": "CISA added CVE-2026-80325 and CVE-2026-80326 (Ping Identity PingIDM permission flaws) and CVE-2026-139934 (Azure API Management authorization flaw) to the KEV catalog based on active exploitation.",
+   "relevance": 5,
+   "tags": [
+    "kev",
+    "cve",
+    "azure"
+   ]
+  },
+  {
+   "id": "2026-12-05-009",
+   "title": "2026-020: Critical vulnerabilities in Citrix NetScaler ADC and Gateway",
+   "originalTitle": "2026-020: Critical Vulnerabilities in Citrix NetScaler ADC and NetScaler Gateway",
+   "url": "https://cert.europa.eu/publications/security-advisories/2026-020/",
+   "source": "CERT-EU",
+   "published": "2026-12-05T06:45:15.553Z",
+   "category": "vulns-malware-ttps",
+   "summary": "Cloud Software Group fixed 28 memory flaws in NetScaler ADC/Gateway; CVE-2026-120868 affects all deployments including default configurations, with impact described as unpredictable behaviour and DoS. No exploitation reported yet.",
+   "relevance": 4,
+   "tags": [
+    "cve",
+    "citrix",
+    "patch"
+   ]
+  },
+  {
+   "id": "2026-12-05-039",
+   "title": "China-linked hackers used AI to breach US agencies, NYT reports",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQN2hOY2VaZ2lTelNBeEY2UW9VY2tBUEttVU9Mal9mdmFvTVdJaUdTaS01Z1dmZnhabmluc2JNcDNWQVpWb2VBWkVTS044SGRyeEpheHBFazJEbThvejZfZGxhWG56RDlEeXB2cWo5Ty1XS2x2eDluSXZFOFJ2cVhCazBJalk2a3VLMWFkTERHRFZFbUw2ZHF6TEhvUlZiTnl3SEszRFFPOGZSbGNtdmVibk91NmJKS3h0NUNPUDBR?oc=5",
+   "source": "Reuters (via Google News)",
+   "published": "2026-12-05T01:06:53.000Z",
+   "category": "incidents-threats",
+   "summary": "The New York Times reports China-linked hackers used AI tooling to breach multiple US government agencies, per Reuters coverage.",
+   "relevance": 4,
+   "tags": [
+    "apt",
+    "ai",
+    "china"
+   ]
+  },
+  {
+   "id": "2026-12-05-045",
+   "title": "G.SKILL website hacked to distribute malware in software downloads",
+   "url": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
+   "source": "BleepingComputer",
+   "published": "2026-12-04T21:56:42.000Z",
+   "category": "incidents-threats",
+   "summary": "Attackers compromised memory maker G.SKILL's official website and altered software download links to deliver a Windows backdoor — a classic vendor supply-chain poisoning case.",
+   "relevance": 4,
+   "tags": [
+    "supply-chain",
+    "malware",
+    "backdoor"
+   ]
+  },
+  {
+   "id": "2026-12-05-048",
+   "title": "Roche activates security measures after possible cyber attack",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQX3Jkekp1WkdlaS1jalFRS25hVDNCcnc4LXk4TnMxcXRSckNnV01DaktjenhOa21vaWpaVTJOMS1Ua3pXczhoMkQ1SU9QSG03YWZ3QmwwV1JyYkp2LWtIdHZGOHc0UkI1OUxya1BuWVdFcFZsVkpqY3Ayd3N0MlpPRjhnWWpBR3FHYjQzdnJoZlRtM21qdExYYXJCNzN2U0MyaDFSZXRRQ3R4c2huY0RzOFNhekprYnl5QTdSVEFsVVBkUl9UWEdYd1poUWd2UHJu?oc=5",
+   "source": "Reuters (via Google News)",
+   "published": "2026-12-04T20:53:55.000Z",
+   "category": "incidents-threats",
+   "summary": "Swiss pharmaceutical group Roche activated security measures after a possible cyberattack, per Reuters.",
+   "relevance": 4,
+   "tags": [
+    "incident",
+    "pharma",
+    "europe"
+   ]
+  },
+  {
+   "id": "2026-12-05-050",
+   "title": "Chinese-linked hackers said to have hacked several US agencies, NYT reports",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVkZoUWMtRzdObWVJZTlTVTVMSUNZMlFwRXZrempOV3FQTkdFZkxtRW5QOHBBUFljNFdTSmNNdjZCU05oczFwbWVJTnBpM0YxREtSLTVNTkJ1NTY5eldObjNvdGZBZ2swR3VEM2pscFdzYXU1SHIyazQ1S0dyTnFRR01jMXlFMU9sZ0g4enM2UlpxZGdudnVUOWxhcFVfM3ptREdZamdWZ3gyMmFJU01tdWRpbTFxOFB1c1NWQW9mcVdqZw?oc=5",
+   "source": "Reuters (via Google News)",
+   "published": "2026-12-04T20:44:40.000Z",
+   "category": "incidents-threats",
+   "summary": "Reuters, citing the NYT, reports Chinese-linked hackers breached several US federal agencies.",
+   "relevance": 4,
+   "tags": [
+    "apt",
+    "china",
+    "espionage"
+   ]
+  },
+  {
+   "id": "2026-12-05-051",
+   "title": "Millions of PLCs At Risk From 40 New CODESYS Bugs",
+   "url": "https://www.darkreading.com/ics-ot-security/millions-plcs-risk-40-codesys-bugs",
+   "source": "Dark Reading",
+   "published": "2026-12-04T20:39:25.000Z",
+   "category": "vulns-malware-ttps",
+   "summary": "Researchers disclosed 40 new CODESYS vulnerabilities affecting millions of PLCs, potentially exposing safety-critical machinery; patching OT devices is slow and complex.",
+   "relevance": 4,
+   "tags": [
+    "ot",
+    "ics",
+    "cve"
+   ]
+  },
+  {
+   "id": "2026-12-05-057",
+   "title": "Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings",
+   "url": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/",
+   "source": "BleepingComputer",
+   "published": "2026-12-04T18:09:49.000Z",
+   "category": "vulns-malware-ttps",
+   "summary": "Google will stop trusting CA certificates using ECDSA P-256 keys in Chrome from March 2027, accelerating its post-quantum cryptography transition. PKI inventories should be reviewed now.",
+   "relevance": 4,
+   "tags": [
+    "pki",
+    "pqc",
+    "chrome"
+   ]
+  },
+  {
+   "id": "2026-12-05-060",
+   "title": "Italy working to meet year-end deadline for quantum-safe migration strategy, sources say",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZjJ1bEhrU2I5RFhkcjM4MjRDX0RWUGI4UUhTa04tcV94T1k2UlIybXpITmpqYkw3WkplaTJVLUNvTXB1eXpQNlJUZzdQeUdMSW1WOU93QThMUVBjN21zVTN6elNNWm00Y1V0U19RcFlMMUdKcS1GcWl3eHZfRmNxcmZmbEdYZG1Ba2pRekhrdG54VFpqRVNnUVVfNk9BMkhjckpqamR4OGN2Rm16UVl4bjUyaW1EUjJjejJ4Qzc2aklKWUVqcFE?oc=5",
+   "source": "Reuters (via Google News)",
+   "published": "2026-12-04T18:01:07.000Z",
+   "category": "policy-regulation",
+   "summary": "Italy is reportedly working to meet a year-end deadline for its national quantum-safe migration strategy, part of the broader European PQC push.",
+   "relevance": 4,
+   "tags": [
+    "pqc",
+    "eu",
+    "strategy"
+   ]
+  },
+  {
+   "id": "2026-12-05-062",
+   "title": "NIST mulls more ‘aggressive’ timeline on PQC migration as Google phases out older forms of encryption",
+   "url": "https://cyberscoop.com/nist-post-quantum-encryption-standards-deprecation-timeline/",
+   "source": "CyberScoop",
+   "published": "2026-12-04T17:40:19.000Z",
+   "category": "policy-regulation",
+   "summary": "NIST is considering a more aggressive post-quantum migration timeline as Google phases out older encryption; experts say it reflects future uncertainty rather than a known break.",
+   "relevance": 4,
+   "tags": [
+    "pqc",
+    "nist",
+    "cryptography"
+   ]
+  },
+  {
+   "id": "2026-12-05-067",
+   "title": "Google, Mozilla kicking out P-256 in wake of mystery cryptographic algo weakness",
+   "url": "https://www.theregister.com/security/2026/12/04/google-mozilla-kicking-out-p-256-in-wake-of-mystery-cryptographic-algo-weakness/5314707",
+   "source": "The Register – Security",
+   "published": "2026-12-04T17:02:00.000Z",
+   "category": "vulns-malware-ttps",
+   "summary": "Google and Mozilla are removing trust in ECDSA P-256 CA certificates within roughly three months, citing an undisclosed cryptographic weakness and web resilience concerns.",
+   "relevance": 4,
+   "tags": [
+    "pki",
+    "cryptography",
+    "browsers"
+   ]
+  },
+  {
+   "id": "2026-12-05-068",
+   "title": "Daily summary - 04.12.2026 (CERT.at)",
+   "originalTitle": "Tageszusammenfassung - 04.12.2026",
+   "url": "https://www.cert.at/de/tagesberichte/2026/12/tagesberichte-04122026",
+   "source": "CERT.at",
+   "published": "2026-12-04T17:00:39.000Z",
+   "category": "eu-threat-landscape",
+   "summary": "CERT.at's end-of-day report flags a critical unauthenticated RCE in vBulletin and active exploitation of critical Veeam flaws patched in August.",
+   "relevance": 4,
+   "tags": [
+    "cve",
+    "veeam",
+    "rce"
+   ]
+  },
+  {
+   "id": "2026-12-05-071",
+   "title": "November's Outages Are a Resilience Wake-up Call",
+   "url": "https://www.darkreading.com/cyber-risk/november-outages-resilience-wake-up-call",
+   "source": "Dark Reading",
+   "published": "2026-12-04T16:25:19.000Z",
+   "category": "incidents-threats",
+   "summary": "Dark Reading analysis of November's major outages (FAA, Microsoft) traces them to authorised changes gone wrong, highlighting change-management fragility in critical networks.",
+   "relevance": 4,
+   "tags": [
+    "resilience",
+    "outage",
+    "change-management"
+   ]
+  },
+  {
+   "id": "2026-12-05-003",
+   "title": "UK secures latest AI safety pledges from major frontier model developers",
+   "url": "https://iapp.org/news/a/uk-secures-latest-ai-safety-pledges-from-major-frontier-model-developers",
+   "source": "IAPP",
+   "published": "2026-12-05T06:45:18.491Z",
+   "category": "policy-regulation",
+   "summary": "The UK obtained new voluntary AI safety commitments from major frontier model developers, continuing its non-binding approach to frontier AI governance.",
+   "relevance": 3,
+   "tags": [
+    "ai",
+    "policy",
+    "uk"
+   ]
+  },
+  {
+   "id": "2026-12-05-005",
+   "title": "Fake carriers, real losses: organised crime exploits Europe's freight platforms",
+   "url": "https://www.europol.europa.eu/media-press/newsroom/news/fake-carriers-real-losses-organised-crime-exploits-europes-freight-platforms",
+   "source": "Europol",
+   "published": "2026-12-05T06:45:16.261Z",
+   "category": "eu-threat-landscape",
+   "summary": "Europol warns organised crime groups are abusing European digital freight platforms with fake carrier identities; TAPA EMEA logged over 9,000 cargo crime incidents in H1 2026 with losses in the hundreds of millions of euros.",
+   "relevance": 3,
+   "tags": [
+    "fraud",
+    "supply-chain",
+    "europol"
+   ]
+  },
+  {
+   "id": "2026-12-05-017",
+   "title": "Two people killed and at least 11 wounded in Russian missile attack on Kyiv",
+   "url": "https://www.aljazeera.com/news/2026/12/5/two-killed-and-at-least-11-wounded-in-russian-missile-attack-on-kyiv?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-05T05:28:55.000Z",
+   "category": "global-security",
+   "summary": "A Russian missile attack on Kyiv killed two people and wounded at least 11, following days of strikes on the Ukrainian capital.",
+   "relevance": 3,
+   "tags": [
+    "ukraine",
+    "russia",
+    "conflict"
+   ]
+  },
+  {
+   "id": "2026-12-05-042",
+   "title": "Why a cybersecurity scare sent bitcoin and other cryptocurrencies down sharply",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNVy01SG1kUGJSN2xYYkt6bVN4bUdJWjJhM2x5bTMzeUlIN2VJSTQyM216UTRfTkNyUUFEc09oSW1hMFl0bDVSZUdINXM5dFJ1bVFkazRtMzdLaUdMbWk3N1BnRUNGYW9HSlU3ajlXMlJ4cDVIRDNkeGlPWmswU0xtVzFmQ09RcGsycUJYcXFqTkNTaXFNakEtN2c0dzdXUTNLOWh6WXA4SmY5MkQ4U3ZIUEZFNWd2MEZKYXc?oc=5",
+   "source": "AP News (via Google News)",
+   "published": "2026-12-04T22:44:00.000Z",
+   "category": "incidents-threats",
+   "summary": "AP explains how a cybersecurity scare, linked to concerns about cryptographic security, triggered a sharp sell-off in bitcoin and other cryptocurrencies.",
+   "relevance": 3,
+   "tags": [
+    "crypto",
+    "markets"
+   ]
+  },
+  {
+   "id": "2026-12-05-047",
+   "title": "American Bar Association: ‘AI-powered malicious activity’ has kept website down for 10 days",
+   "url": "https://therecord.media/american-bar-extended-website-outage-ai-attacks",
+   "source": "The Record",
+   "published": "2026-12-04T21:00:00.000Z",
+   "category": "incidents-threats",
+   "summary": "The American Bar Association says its website has been down since 24 November due to a high volume of 'AI-powered malicious activity', with no restoration timeline.",
+   "relevance": 3,
+   "tags": [
+    "ddos",
+    "ai",
+    "availability"
+   ]
+  },
+  {
+   "id": "2026-12-05-052",
+   "title": "Bitcoin tumbles below $50,000 as AI advances spread anxiety about the security of cryptocurrencies",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTG9TVTZCeXpiMG1Scm5xMUdzOWZmRndHWXVDRmc5cVpaTGJnUFc5QXlJbWszemxhaTYxVUlCTWdGVjJNbmx3NHVVZE5ZemF4SGhnV0RyMDdBWGgzVDc2bkdGcUQweUFkX1d6MnNOWkZfNlRuWlhUZHVfV2tndkg3V0xOcGJqVVQ4LXV6Q1plSU5Fa1FCZEE?oc=5",
+   "source": "AP News (via Google News)",
+   "published": "2026-12-04T19:49:00.000Z",
+   "category": "incidents-threats",
+   "summary": "Bitcoin fell below $50,000 as fears spread that AI advances could undermine the cryptography securing cryptocurrencies.",
+   "relevance": 3,
+   "tags": [
+    "crypto",
+    "ai",
+    "cryptography"
+   ]
+  },
+  {
+   "id": "2026-12-05-059",
+   "title": "EXCLUSIVE: Iran-linked hackers steal US inmate data, send bomb threats to jails",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUDktQjZKQmZEdy1PZWdLaFhaeTUxdDJqY0NsTjJrcnFaVE9VNC1hTHI0Z285LTk1LURHNkY5NzM1eFlFb1dGQlpaZzdTNjM5bF9CZ3hVZXBIeHV3N2ZXbHd2X0NiMVpLeXUxaDZpYTRlbDRQbnQ2V2UwNkdDcWRtTmxIUG9DeGdjOEIxSXMwckQ1MzlFUHVZRjNLbWVZVldjeHhnczdET2FsSHdEa0E?oc=5",
+   "source": "Reuters (via Google News)",
+   "published": "2026-12-04T18:02:38.000Z",
+   "category": "incidents-threats",
+   "summary": "Reuters exclusive: Iran-linked hackers stole US inmate data and used it to send bomb threats to jails, combining data theft with intimidation operations.",
+   "relevance": 3,
+   "tags": [
+    "iran",
+    "data-breach",
+    "hacktivism"
+   ]
+  },
+  {
+   "id": "2026-12-05-063",
+   "title": "‘Exceptionally unwise’: Dutch PM slams US bill on chip export controls",
+   "url": "https://www.politico.eu/article/exceptionally-unwise-dutch-pm-jetten-slams-us-bill-chip-export-controls-match-act/",
+   "source": "Politico Europe",
+   "published": "2026-12-04T17:36:03.000Z",
+   "category": "policy-regulation",
+   "summary": "The Dutch PM criticised the US MATCH Act on chip export controls as 'exceptionally unwise', warning of major disruption to the European semiconductor supply chain including ASML.",
+   "relevance": 3,
+   "tags": [
+    "supply-chain",
+    "semiconductors",
+    "eu-us"
+   ]
+  },
+  {
+   "id": "2026-12-05-064",
+   "title": "DOJ issues guidance on corporate use of AI, saying it will not be a ‘general regulator’ of deployment",
+   "url": "https://therecord.media/artificial-intelligence-doj-regulation",
+   "source": "The Record",
+   "published": "2026-12-04T17:30:00.000Z",
+   "category": "policy-regulation",
+   "summary": "The US DOJ published guidance on corporate AI use and compliance with existing law, stating it will not act as a general regulator of AI development or deployment.",
+   "relevance": 3,
+   "tags": [
+    "ai",
+    "compliance",
+    "us"
+   ]
+  },
+  {
+   "id": "2026-12-05-069",
+   "title": "DoorDash says AI tools used to steal user data",
+   "url": "https://therecord.media/doordash-data-breach-used-ai-tools",
+   "source": "The Record",
+   "published": "2026-12-04T16:47:00.000Z",
+   "category": "incidents-threats",
+   "summary": "DoorDash says attackers used AI tools to steal customer names, phone numbers and addresses; full bank details, card data and passwords were reportedly not accessed.",
+   "relevance": 3,
+   "tags": [
+    "data-breach",
+    "ai",
+    "pii"
+   ]
+  },
+  {
+   "id": "2026-12-05-001",
+   "title": "Notes from the IAPP Canada: Did the security standard just change?",
+   "url": "https://iapp.org/news/a/notes-from-the-iapp-canada-did-the-security-standard-just-change",
+   "source": "IAPP",
+   "published": "2026-12-05T06:45:18.491Z",
+   "category": "policy-regulation",
+   "summary": "IAPP commentary from its Canada conference discussing whether the baseline expectation for reasonable security practices has shifted. Mainly privacy-governance context.",
+   "relevance": 2,
+   "tags": [
+    "privacy",
+    "governance"
+   ]
+  },
+  {
+   "id": "2026-12-05-002",
+   "title": "A view from DC: Everyone is talking about recursive self-improvement",
+   "url": "https://iapp.org/news/a/a-view-from-dc-everyone-is-talking-about-recursive-self-improvement",
+   "source": "IAPP",
+   "published": "2026-12-05T06:45:18.491Z",
+   "category": "ai-security",
+   "summary": "IAPP Washington column on the growing policy debate around recursive self-improvement in AI systems and its regulatory implications.",
+   "relevance": 2,
+   "tags": [
+    "ai",
+    "policy"
+   ]
+  },
+  {
+   "id": "2026-12-05-004",
+   "title": "English Channel migrant smugglers on shore – 12 arrests across France, Germany, Netherlands and the UK",
+   "url": "https://www.europol.europa.eu/media-press/newsroom/news/english-channel-migrant-smugglers-on-shore-12-arrests-across-france-germany-netherlands-uk",
+   "source": "Europol",
+   "published": "2026-12-05T06:45:16.261Z",
+   "category": "eu-threat-landscape",
+   "summary": "A Europol-coordinated operation led by French police disrupted an English Channel migrant smuggling network, with 12 arrests in France, Germany, the Netherlands and the UK. The group is also linked to arms trafficking and money laundering.",
+   "relevance": 2,
+   "tags": [
+    "europol",
+    "organised-crime"
+   ]
+  },
+  {
+   "id": "2026-12-05-006",
+   "title": "The Council of the EU appoints Mr Jürgen Ebner as new Executive Director of Europol",
+   "url": "https://www.europol.europa.eu/media-press/newsroom/news/council-of-eu-appoints-mr-jurgen-ebner-new-executive-director-of-europol",
+   "source": "Europol",
+   "published": "2026-12-05T06:45:16.261Z",
+   "category": "eu-threat-landscape",
+   "summary": "The Council of the EU appointed Jürgen Ebner as Europol's new Executive Director, with a four-year term starting 16 December 2026.",
+   "relevance": 2,
+   "tags": [
+    "europol",
+    "eu"
+   ]
+  },
+  {
+   "id": "2026-12-05-013",
+   "title": "Why Europe is struggling to contain the rise of the far right",
+   "url": "https://www.aljazeera.com/opinions/2026/12/5/why-europe-is-struggling-to-contain-the-rise-of-the-far-right?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-05T06:08:25.000Z",
+   "category": "global-security",
+   "summary": "Analysis of how mainstream European parties adopting far-right positions has failed to contain its rise, using Spain's election as an example.",
+   "relevance": 2,
+   "tags": [
+    "europe",
+    "politics"
+   ]
+  },
+  {
+   "id": "2026-12-05-015",
+   "title": "Anthropic investor calls for global AI regulations or risk extinction",
+   "url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2026-12-05T06:01:17.000Z",
+   "category": "ai-security",
+   "summary": "A billionaire Anthropic investor publicly urged governments to adopt global AI regulation, warning of catastrophic risk if they do not act.",
+   "relevance": 2,
+   "tags": [
+    "ai",
+    "regulation"
+   ]
+  },
+  {
+   "id": "2026-12-05-018",
+   "title": "US Ambassador to UN Mike Waltz named as new White House press secretary",
+   "url": "https://www.bbc.co.uk/news/articles/c6894k714nelo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2026-12-05T05:25:10.000Z",
+   "category": "global-security",
+   "summary": "Mike Waltz, who previously left the national security adviser role after adding a journalist to a sensitive Signal chat, becomes White House press secretary.",
+   "relevance": 2,
+   "tags": [
+    "us",
+    "opsec"
+   ]
+  },
+  {
+   "id": "2026-12-05-021",
+   "title": "US F-16 pilot in good condition after fighter downed near Iran, US military says",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaEpFRVBXWlZuTWFoTjF0NDVJamMxcmR5NUZIMENuelJaMU83dURHQjlkbGdZbUxpRFVtVnpKZzdTU2FLLUdJWE1rTjdneEprWXpLdzVNa0cwN1dXS0RuZFFUUjQzNGw5VHN2alJhclZjRmo1VWU3N3VUQXNJamJqemlFUS16LVd1cnY3M3VjSkVQSDYzYWp2S0VoclVVcnRZSXpTNU9LYUZKR0ZvZE15NGYzUzVFQ3BFd0E?oc=5",
+   "source": "Reuters World (via Google News)",
+   "published": "2026-12-05T05:02:06.000Z",
+   "category": "global-security",
+   "summary": "The US military says the pilot of an F-16 downed near Iran is in good condition; cause of the loss is under investigation.",
+   "relevance": 2,
+   "tags": [
+    "military",
+    "iran"
+   ]
+  },
+  {
+   "id": "2026-12-05-024",
+   "title": "Trump says US F-16 pilot rescued after crash near Strait of Hormuz",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/trump-says-us-f-16-pilot-rescued-after-crash-near-strait-of-hormuz?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-05T04:16:28.000Z",
+   "category": "global-security",
+   "summary": "Trump confirmed the safe rescue of an F-16 pilot after the jet crashed off the coast of Oman near the Strait of Hormuz.",
+   "relevance": 2,
+   "tags": [
+    "military",
+    "gulf"
+   ]
+  },
+  {
+   "id": "2026-12-05-026",
+   "title": "Pakistan: Separatists seize hostages at Canadian-run mine",
+   "url": "https://www.dw.com/en/pakistan-separatists-seize-hostages-at-canadian-run-mine/a-80147501?maca=en-rss-en-world-4025-rdf",
+   "source": "DW World",
+   "published": "2026-12-05T04:04:00.000Z",
+   "category": "global-security",
+   "summary": "Separatist fighters seized hostages, including Australian and South African nationals, at a Canadian-run mining project in Pakistan.",
+   "relevance": 2,
+   "tags": [
+    "terrorism",
+    "hostages"
+   ]
+  },
+  {
+   "id": "2026-12-05-027",
+   "title": "Fear for Ukraine and Germany's leadership role. With Claudia Major",
+   "originalTitle": "Angst um die Ukraine und Deutschlands Führungsrolle. Mit Claudia Major",
+   "url": "https://www.politico.eu/podcast/berlin-playbook-podcast/angst-um-die-ukraine-und-deutschlands-fuhrungsrolle-mit-claudia-major/",
+   "source": "Politico Europe",
+   "published": "2026-12-05T04:01:00.000Z",
+   "category": "global-security",
+   "summary": "German-language Politico podcast episode discussing concerns over Ukraine and Germany's leadership role in European security.",
+   "relevance": 2,
+   "tags": [
+    "ukraine",
+    "germany",
+    "defence"
+   ]
+  },
+  {
+   "id": "2026-12-05-028",
+   "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+   "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2026-12-05T03:57:42.000Z",
+   "category": "global-security",
+   "summary": "BBC reports the pilot of a downed US fighter jet in the Strait of Hormuz was rescued; the cause of the crash remains unclear.",
+   "relevance": 2,
+   "tags": [
+    "military",
+    "gulf"
+   ]
+  },
+  {
+   "id": "2026-12-05-030",
+   "title": "Nvidia CEO accused of ‘willful blindness’ after transcript released",
+   "url": "https://www.aljazeera.com/news/2026/12/5/nvidia-ceo-accused-of-willful-blindness-after-transcript-released?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-05T03:48:59.000Z",
+   "category": "global-security",
+   "summary": "Released transcripts of Nvidia CEO Jensen Huang's closed-door testimony show repeated non-answers, prompting accusations of 'willful blindness'.",
+   "relevance": 2,
+   "tags": [
+    "nvidia",
+    "governance"
+   ]
+  },
+  {
+   "id": "2026-12-05-031",
+   "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
+   "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2026-12-05T03:48:08.000Z",
+   "category": "global-security",
+   "summary": "Former US national security adviser John Bolton was sentenced to six months in prison for mishandling classified material shared with family.",
+   "relevance": 2,
+   "tags": [
+    "classified",
+    "insider"
+   ]
+  },
+  {
+   "id": "2026-12-05-061",
+   "title": "EU to slash exports on critical minerals, scrap metal in bid to tackle Chinese dependence",
+   "url": "https://www.politico.eu/article/eu-exports-critical-minerals-scrap-metal-tackle-chinese-dependence/",
+   "source": "Politico Europe",
+   "published": "2026-12-04T17:48:07.000Z",
+   "category": "policy-regulation",
+   "summary": "The EU plans to restrict exports of critical minerals and scrap metal under its Circular Economy Act to reduce dependence on China and secure industrial supply.",
+   "relevance": 2,
+   "tags": [
+    "eu",
+    "supply-chain",
+    "trade"
+   ]
+  },
+  {
+   "id": "2026-12-05-066",
+   "title": "Japan's Daiichi Life to deploy Anthropic's Mythos for cyber defence, Nikkei reports",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNY0FRdlJyaGJfWnBkbXZhUjRhN01aRTJVejNLdFc4anlKQVVwbzZQb3c1UW1NX2VCQnRPQmhuQUEtTUZkdVotUVM0azVYSm0tcFQ5bGV1ODd6U2I1UWt5cWdtNHBERGk0U1RjdU5JYW9Zdmpfa3pQUllWODlYekpkZnJ0UENqelQwS2E2bEZ0d0NJbnBXc1hzTjBBanoyNkNCczhfa1E5M0p2VFlqcHdjVDBhNngtalNEeUNzeDRpT2g1eUdV?oc=5",
+   "source": "Reuters (via Google News)",
+   "published": "2026-12-04T17:09:54.000Z",
+   "category": "ai-security",
+   "summary": "Nikkei reports Japan's Daiichi Life will deploy Anthropic's Mythos system for cyber defence, an example of enterprise AI adoption in SOC operations.",
+   "relevance": 2,
+   "tags": [
+    "ai",
+    "soc",
+    "anthropic"
+   ]
+  },
+  {
+   "id": "2026-12-05-077",
+   "title": "EU to hold call with Witkoff and Kushner on Ukraine peace talks",
+   "url": "https://www.politico.eu/article/eu-us-hold-call-steve-witkoff-jared-kushner-ukraine-peace-talks/",
+   "source": "Politico Europe",
+   "published": "2026-12-04T14:09:10.000Z",
+   "category": "policy-regulation",
+   "summary": "The EU will hold a call with US envoys Witkoff and Kushner on Ukraine peace talks after leaders agreed a new format for EU participation.",
+   "relevance": 2,
+   "tags": [
+    "eu",
+    "ukraine",
+    "diplomacy"
+   ]
+  },
+  {
+   "id": "2026-12-05-079",
+   "title": "Detecting Police Cars Using Wi-Fi and Bluetooth",
+   "url": "https://www.schneier.com/blog/archives/2026/12/detecting-police-cars-using-wi-fi-and-bluetooth.html",
+   "source": "Schneier on Security",
+   "published": "2026-12-04T12:02:30.000Z",
+   "category": "ai-security",
+   "summary": "Schneier highlights SØPHIA, an Android app that identifies likely undercover police vehicles from Wi-Fi and Bluetooth emissions, illustrating wireless-emission privacy risks.",
+   "relevance": 2,
+   "tags": [
+    "wireless",
+    "privacy",
+    "surveillance"
+   ]
+  },
+  {
+   "id": "2026-12-05-082",
+   "title": "AI-Generated Math Is Littered With Problems. Humans Are Trying to Fix It With AI",
+   "url": "https://www.wired.com/story/ai-generated-math-problems-humans-fix-it/",
+   "source": "Wired – AI",
+   "published": "2026-12-04T10:30:00.000Z",
+   "category": "ai-security",
+   "summary": "Researchers built HumanLean, a system to fact-check AI-generated mathematical proofs and make them readable for humans, addressing AI output reliability.",
+   "relevance": 2,
+   "tags": [
+    "ai",
+    "verification"
+   ]
+  }
+ ],
+ "radar": {
+  "since": "2026-12-04",
+  "generatedAt": "2026-12-05T06:47:06.578Z",
+  "total": 3,
+  "sources": [
+   {
+    "name": "CISA KEV",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+    "license": "CC0 1.0",
+    "key": "kev",
+    "ok": true,
+    "items": 3
+   },
+   {
+    "name": "Ethiack Zero",
+    "url": "https://zero.ethiack.com",
+    "license": "CC BY 4.0",
+    "key": "zero",
+    "ok": false,
+    "error": "HTTP 500"
+   },
+   {
+    "name": "ENISA EUVD",
+    "url": "https://euvd.enisa.europa.eu/",
+    "license": "ENISA terms",
+    "key": "euvd",
+    "ok": true,
+    "items": 3
+   },
+   {
+    "name": "FIRST EPSS",
+    "url": "https://www.first.org/epss/",
+    "license": "FIRST EPSS usage",
+    "key": "epss",
+    "ok": true,
+    "items": 3
+   }
+  ],
+  "items": [
+   {
+    "cve": "CVE-2026-139934",
+    "title": "Microsoft Azure API Management Incorrect Authorization Vulnerability",
+    "vendor": "Microsoft",
+    "product": "Azure API Management (APIM)",
+    "summary": "Microsoft Azure API Management contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to send specially crafted requests to affected APIM Classic instances and perform unauthorized administrative operations, including secrets-management operations.",
+    "kevAdded": "2026-12-04",
+    "ransomware": false,
+    "euvdId": "EUVD-2026-143799",
+    "euvdExploited": "2026-12-04",
+    "cvss": 9.8,
+    "epss": 0.01499,
+    "epssPct": 0.75151,
+    "signals": [
+     "kev",
+     "euvd"
+    ],
+    "links": {
+     "cve": "https://www.cve.org/CVERecord?id=CVE-2026-139934",
+     "euvd": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-143799"
+    }
+   },
+   {
+    "cve": "CVE-2026-80325",
+    "title": "Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability",
+    "vendor": "Ping Identity",
+    "product": "PingIDM",
+    "summary": "Ping Identity PingIDM contains an incorrect permission assignment for critical resource vulnerability that allows an authenticated user to use policy object validation to execute arbitrary scripts on the IDM server. This could allow a user to gain unauthorized control over the application.",
+    "kevAdded": "2026-12-04",
+    "ransomware": false,
+    "euvdId": "EUVD-2026-141864",
+    "euvdExploited": "2026-12-04",
+    "cvss": 9.3,
+    "epss": 0.00697,
+    "epssPct": 0.54434,
+    "signals": [
+     "kev",
+     "euvd"
+    ],
+    "links": {
+     "cve": "https://www.cve.org/CVERecord?id=CVE-2026-80325",
+     "euvd": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-141864"
+    }
+   },
+   {
+    "cve": "CVE-2026-80326",
+    "title": "Ping Identity PingIDM Improper Preservation of Permissions Vulnerability",
+    "vendor": "Ping Identity",
+    "product": "PingIDM",
+    "summary": "Ping Identity PingIDM contains an improper preservation of permissions vulnerability that allows a lower privileged user to bypass field-level access controls through managed object copying. This could allow a user to obtain elevated privileges or gain unauthorized control over the application.",
+    "kevAdded": "2026-12-04",
+    "ransomware": false,
+    "euvdId": "EUVD-2026-141867",
+    "euvdExploited": "2026-12-04",
+    "cvss": 9.3,
+    "epss": 0.00605,
+    "epssPct": 0.5041,
+    "signals": [
+     "kev",
+     "euvd"
+    ],
+    "links": {
+     "cve": "https://www.cve.org/CVERecord?id=CVE-2026-80326",
+     "euvd": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-141867"
+    }
+   }
+  ]
+ }
+}
