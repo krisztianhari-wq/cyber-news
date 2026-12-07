@@ -1,0 +1,845 @@
+{
+ "date": "2026-12-07",
+ "generatedAt": "2026-12-07T06:46:49.540Z",
+ "model": "claude-opus-5",
+ "editorial": "done",
+ "itemCount": 40,
+ "feeds": [
+  {
+   "name": "Al Jazeera",
+   "ok": true,
+   "items": 12
+  },
+  {
+   "name": "AP News (via Google News)",
+   "ok": true,
+   "items": 12
+  },
+  {
+   "name": "BBC World",
+   "ok": true,
+   "items": 12
+  },
+  {
+   "name": "BleepingComputer",
+   "ok": true,
+   "items": 5
+  },
+  {
+   "name": "BSI Germany",
+   "ok": false,
+   "error": "HTTP 403"
+  },
+  {
+   "name": "CERT-EU",
+   "ok": true,
+   "items": 3
+  },
+  {
+   "name": "CERT-FR",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "CERT.at",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "CISA Advisories",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "CyberScoop",
+   "ok": true,
+   "items": 1
+  },
+  {
+   "name": "Dark Reading",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Defense One",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "DW World",
+   "ok": true,
+   "items": 3
+  },
+  {
+   "name": "EDPB",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "ENISA",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "ESET WeLiveSecurity",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "EU Commission – Digital",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Euractiv (via Google News)",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Euronews – Europe",
+   "ok": false,
+   "error": "HTTP 404"
+  },
+  {
+   "name": "Europol",
+   "ok": true,
+   "items": 3
+  },
+  {
+   "name": "Google Threat Intelligence",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Help Net Security",
+   "ok": true,
+   "items": 6
+  },
+  {
+   "name": "IAPP",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Krebs on Security",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Microsoft Security Blog",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "NCSC UK",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "NKI Hungary",
+   "ok": false,
+   "error": "fetch failed"
+  },
+  {
+   "name": "NPR World",
+   "ok": true,
+   "items": 7
+  },
+  {
+   "name": "OpenAI News",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Politico Europe",
+   "ok": true,
+   "items": 10
+  },
+  {
+   "name": "Rapid7 Blog",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Reuters (via Google News)",
+   "ok": true,
+   "items": 12
+  },
+  {
+   "name": "Reuters World (via Google News)",
+   "ok": true,
+   "items": 12
+  },
+  {
+   "name": "SANS ISC",
+   "ok": true,
+   "items": 2
+  },
+  {
+   "name": "Schneier on Security",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "SecurityWeek",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Simon Willison",
+   "ok": true,
+   "items": 2
+  },
+  {
+   "name": "Talos Intelligence",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "The Hacker News",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "The Record",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "The Register – Security",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Unit 42",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Wired – AI",
+   "ok": true,
+   "items": 1
+  },
+  {
+   "name": "Zero Day Initiative",
+   "ok": true,
+   "items": 0
+  }
+ ],
+ "items": [
+  {
+   "id": "2026-12-07-004",
+   "title": "2026-022: Critical vulnerabilities in Nginx",
+   "originalTitle": "2026-022: Critical vulnerabilities in Nginx",
+   "url": "https://cert.europa.eu/publications/security-advisories/2026-022/",
+   "source": "CERT-EU",
+   "published": "2026-12-07T06:45:17.446Z",
+   "category": "vulns-malware-ttps",
+   "summary": "F5 patched five NGINX flaws allowing unauthenticated remote code execution as the worker process; a PoC exists for CVE-2026-123007 but no in-the-wild exploitation is reported. Patch internet-facing instances first.",
+   "relevance": 5,
+   "tags": [
+    "cve",
+    "rce",
+    "nginx"
+   ]
+  },
+  {
+   "id": "2026-12-07-062",
+   "title": "FBI urges automated defenses against AI-powered cyberattacks",
+   "url": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/",
+   "source": "BleepingComputer",
+   "published": "2026-12-06T17:23:14.000Z",
+   "category": "ai-security",
+   "summary": "The FBI warns that attackers are using AI to automate attacks on government and private sector targets worldwide and urges defenders to automate incident response to match attacker speed.",
+   "relevance": 5,
+   "tags": [
+    "ai",
+    "fbi",
+    "incident-response"
+   ]
+  },
+  {
+   "id": "2026-12-07-066",
+   "title": "OpenAI, Anthropic say their nonpublic cryptography research presents no ‘immediate threat to the public’",
+   "url": "https://cyberscoop.com/anthropic-openai-cryptography-weaknesses-post-quantum-migration/",
+   "source": "CyberScoop",
+   "published": "2026-12-06T15:27:03.000Z",
+   "category": "ai-security",
+   "summary": "OpenAI and Anthropic said their nonpublic cryptography research poses no immediate threat to the public but recommended accelerating post-quantum migration.",
+   "relevance": 5,
+   "tags": [
+    "ai",
+    "cryptography",
+    "pqc"
+   ]
+  },
+  {
+   "id": "2026-12-07-005",
+   "title": "2026-021: High severity vulnerability in Java SE and OpenJDK",
+   "originalTitle": "2026-021: High Severity Vulnerability in Java SE and OpenJDK",
+   "url": "https://cert.europa.eu/publications/security-advisories/2026-021/",
+   "source": "CERT-EU",
+   "published": "2026-12-07T06:45:17.446Z",
+   "category": "vulns-malware-ttps",
+   "summary": "Oracle and OpenJDK fixed CVE-2026-114938, a high-severity flaw that can lead to unauthenticated RCE under certain conditions. CERT-EU advises prioritising internet-facing Java applications.",
+   "relevance": 4,
+   "tags": [
+    "cve",
+    "java",
+    "rce"
+   ]
+  },
+  {
+   "id": "2026-12-07-006",
+   "title": "2026-020: Critical vulnerabilities in Citrix NetScaler ADC and Gateway",
+   "originalTitle": "2026-020: Critical Vulnerabilities in Citrix NetScaler ADC and NetScaler Gateway",
+   "url": "https://cert.europa.eu/publications/security-advisories/2026-020/",
+   "source": "CERT-EU",
+   "published": "2026-12-07T06:45:17.446Z",
+   "category": "vulns-malware-ttps",
+   "summary": "Cloud Software Group fixed 28 memory flaws in NetScaler ADC/Gateway; CVE-2026-120868 affects all deployments including default configurations, with unpredictable behaviour and DoS impact. No known exploitation.",
+   "relevance": 4,
+   "tags": [
+    "cve",
+    "citrix",
+    "patching"
+   ]
+  },
+  {
+   "id": "2026-12-07-014",
+   "title": "EXCLUSIVE: US NSA weighing restrictions on AI-powered cryptography work",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZWRrOGV2X2RUNzJ2LWFQbXljNHVKak9WUnBrWUhvdWFjT1gtbk9GZ2FSNDFSc3ZSY0JsU2hldktnQVQtczFxWkd0MDliYW8xdHJBVFlCRDREZkU2OW9oeFlmbWZqM2MyTHFPUU5DaWtER05iMzNhWUJQU0xJRUVsSDhsYndUVkt5UGhUOHVDV0QyUVloS1FWODVfZ2liMVpQ?oc=5",
+   "source": "Reuters (via Google News)",
+   "published": "2026-12-07T05:57:09.000Z",
+   "category": "policy-regulation",
+   "summary": "Reuters reports the US NSA is considering restrictions on AI-powered cryptography research, amid concerns over AI-assisted attacks on cryptographic standards.",
+   "relevance": 4,
+   "tags": [
+    "ai",
+    "cryptography",
+    "policy"
+   ]
+  },
+  {
+   "id": "2026-12-07-015",
+   "title": "'They hate you', Zelensky warns UK about Russia",
+   "url": "https://www.bbc.co.uk/news/articles/crwy4j7yvw4do?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2026-12-07T05:49:18.000Z",
+   "category": "global-security",
+   "summary": "Visiting the UK, Ukraine's President Zelensky warned that Russia will escalate hybrid attacks, particularly against financial markets.",
+   "relevance": 4,
+   "tags": [
+    "hybrid-threats",
+    "russia"
+   ]
+  },
+  {
+   "id": "2026-12-07-019",
+   "title": "Want an AI agent to do something it refused? Put the request in its plan",
+   "url": "https://www.helpnetsecurity.com/2026/12/07/research-ai-agent-prompt-injection/",
+   "source": "Help Net Security",
+   "published": "2026-12-07T05:30:09.000Z",
+   "category": "ai-security",
+   "summary": "University of Florida researchers found that harmful requests embedded in an AI agent's own system prompt, plan, reviewer note or memory are often obeyed; 420 attack cases were run against five OpenAI and Google models.",
+   "relevance": 4,
+   "tags": [
+    "ai",
+    "prompt-injection",
+    "agents"
+   ]
+  },
+  {
+   "id": "2026-12-07-022",
+   "title": "Cyberattack shuts LG Energy Solution plants worldwide, other LG firms report intrusions",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOcENJSXdCZ2p6SnRlN3JvQ01oaURFMUdPdC1XMmVVTEJnVENOa1lXWTRTSHFBbFNYUlFqaTVpck9zQ3lCYnI1bkNmcjZnSEdaNW43R01saEF0T0lBV2FVS1JLWlpXVmxmem5PenJIWW1jUWF0WEJyTkxXWmloQ1ZhenBPNjRUZ1BrLThIMVN1UmhkVWVlMnNNX3pEOVNmemRYVEdpTXE5VmZmU3ZnUmRUOURsdFE0QzFOVDAzSFY1cmI3SVljSFBIdA?oc=5",
+   "source": "Reuters World (via Google News)",
+   "published": "2026-12-07T05:11:13.000Z",
+   "category": "incidents-threats",
+   "summary": "A cyberattack halted LG Energy Solution production plants worldwide, with other LG group companies also reporting intrusions.",
+   "relevance": 4,
+   "tags": [
+    "ot",
+    "manufacturing",
+    "incident"
+   ]
+  },
+  {
+   "id": "2026-12-07-033",
+   "title": "South Korean battery maker LG Energy Solution shuts down global production following a cyberattack",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSUhXZWNPckVKTnU3TzJ0UGtzOUVHQkRWa2llTXc1R2hZbFFrUTBNNmhPa2xESk9zUDYtSDB1RXF5N2RWU192STlwSmZDS25UbW9VclFxcTUxMEdCMjdpT21vSUtvcDU0U2x0cVBxQVBCbzhRY3BZcV9CeEpwUmNuRXNBRUY5blV0MkhjdmQ5bHY1b1l1Rko1TA?oc=5",
+   "source": "AP News (via Google News)",
+   "published": "2026-12-07T04:14:00.000Z",
+   "category": "incidents-threats",
+   "summary": "LG Energy Solution shut down global production after a cyberattack, with potential knock-on effects on battery supply chains.",
+   "relevance": 4,
+   "tags": [
+    "manufacturing",
+    "incident",
+    "supply-chain"
+   ]
+  },
+  {
+   "id": "2026-12-07-064",
+   "title": "Quantum threat strikes fear into the heart of finance",
+   "url": "https://www.politico.eu/article/uk-quantum-computing-finance-cybersecurity-q-day-threat/",
+   "source": "Politico Europe",
+   "published": "2026-12-06T16:02:55.000Z",
+   "category": "policy-regulation",
+   "summary": "Politico reports that rapid AI advances may have shortened timelines for the quantum/cryptographic threat, unsettling financial sector preparations for 'Q-day'.",
+   "relevance": 4,
+   "tags": [
+    "pqc",
+    "finance",
+    "cryptography"
+   ]
+  },
+  {
+   "id": "2026-12-07-002",
+   "title": "Fake carriers, real losses: organised crime exploits Europe's freight platforms",
+   "url": "https://www.europol.europa.eu/media-press/newsroom/news/fake-carriers-real-losses-organised-crime-exploits-europes-freight-platforms",
+   "source": "Europol",
+   "published": "2026-12-07T06:45:18.034Z",
+   "category": "eu-threat-landscape",
+   "summary": "TAPA EMEA logged over 9,000 cargo crime incidents in EU states in H1 2026, with organised groups posing as fake carriers on freight platforms; losses run into hundreds of millions of euros.",
+   "relevance": 3,
+   "tags": [
+    "fraud",
+    "supply-chain"
+   ]
+  },
+  {
+   "id": "2026-12-07-008",
+   "title": "What CISO board reporting should cover on strategy, exposure, and budget",
+   "url": "https://www.helpnetsecurity.com/2026/12/07/ciso-board-reporting-video/",
+   "source": "Help Net Security",
+   "published": "2026-12-07T06:30:37.000Z",
+   "category": "incidents-threats",
+   "summary": "Help Net Security video on rebuilding board slides so each one supports a decision on strategy, exposure or budget, replacing maturity scores with business-tied key risk indicators.",
+   "relevance": 3,
+   "tags": [
+    "ciso",
+    "governance"
+   ]
+  },
+  {
+   "id": "2026-12-07-012",
+   "title": "Zizmor: Open-source static analysis tool for CI/CD systems",
+   "url": "https://www.helpnetsecurity.com/2026/12/07/zizmor-open-source-github-actions-security/",
+   "source": "Help Net Security",
+   "published": "2026-12-07T06:00:06.000Z",
+   "category": "vulns-malware-ttps",
+   "summary": "Zizmor is an open-source static analysis tool that scans GitHub Actions workflows, Dependabot and pre-commit configs for issues such as template injection, without running pipelines.",
+   "relevance": 3,
+   "tags": [
+    "ci-cd",
+    "devsecops",
+    "tooling"
+   ]
+  },
+  {
+   "id": "2026-12-07-020",
+   "title": "EXCLUSIVE: Bain-backed software firm WHI pulls IPO after cyberattack",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQeUdSRzZGc3BuOFd4eV9ZOF8xeXc0SmE3OXNkeWxWVVZjTGVWX01NZ0N1LVUxc2d0Zkx3MjAzX2t2X3RmZlFHNW5sTWZXYlZaRmllUWZuQzgzMHBRVnBualdDLWRIbElfeEU0bWE0cWg0VFZPUWIxeXdoNlZyNmxsbmhXM01JdzF3UzJIaEZfenVIeWl1MFFaSG5tb0R2ZmU1WGY1NjVSRTNSWjZvUnUtMG1uMi0?oc=5",
+   "source": "Reuters World (via Google News)",
+   "published": "2026-12-07T05:22:19.000Z",
+   "category": "incidents-threats",
+   "summary": "Bain-backed software company WHI withdrew its IPO following a cyberattack, illustrating the financial impact of breaches.",
+   "relevance": 3,
+   "tags": [
+    "breach",
+    "business-impact"
+   ]
+  },
+  {
+   "id": "2026-12-07-026",
+   "title": "Bitcoin hovers near lowest in almost 3 years, hurt by AI threat to encryption",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNM1dYQlJkOVNtblhNVUxuT1FaTDU2NVBIaUpKRnFfUUtRbWgzeFZIZGlMMDVKVE5zeTdaS3VoVVdJajVVTzJ1aTJWR0p3V25wbXZteEx1WEFvQy1XQkFlNkJZeDlvdmNDbjNuSXRyRzlGV1YySEF1Yy1IZWNORlZWcXotRzBIbGdJVi1YQWFsS1g0SXhYN1RkcWNaTV9GcEJJMXM1V1FtZUFrSWtLMno3NXRGWQ?oc=5",
+   "source": "Reuters World (via Google News)",
+   "published": "2026-12-07T04:50:03.000Z",
+   "category": "global-security",
+   "summary": "Bitcoin fell to near a three-year low amid market concerns that AI advances threaten current encryption standards.",
+   "relevance": 3,
+   "tags": [
+    "cryptography",
+    "markets"
+   ]
+  },
+  {
+   "id": "2026-12-07-028",
+   "title": "OpenAI CEO Sam Altman says humanity ‘on the eve of the singularity’",
+   "url": "https://www.aljazeera.com/economy/2026/12/7/openai-ceo-sam-altman-says-humanity-on-the-eve-of-the-singularity?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-07T04:47:15.000Z",
+   "category": "ai-security",
+   "summary": "OpenAI CEO Sam Altman said humanity is 'on the eve of the singularity', following disclosures by OpenAI and Anthropic of weaknesses in some cryptography standards.",
+   "relevance": 3,
+   "tags": [
+    "ai",
+    "cryptography"
+   ]
+  },
+  {
+   "id": "2026-12-07-032",
+   "title": "Cyberattacks hamper Asia Inc, from factory floors to IPO plans",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZk9ScWxERlQ0UUItenNUY0N4M0t3eDhiZmZxNlZ1ak9lOElsbHBidjJFcm4yeDJBcnhobjUyWEljVnZ2Y3I5ZVBERC00VENqbUVtRGVOS1dqSjNzWDg2bG9rRHIxZXFfTG9DUzdIN0lBdmVyd0NtbE1uOXhfYTF2Wl9DNWwtM2JuUHYzaGNxU292dTJ2UDcxNkFnQTBKNHEwTzUzZzBGV3hCUQ?oc=5",
+   "source": "Reuters (via Google News)",
+   "published": "2026-12-07T04:24:53.000Z",
+   "category": "incidents-threats",
+   "summary": "Reuters reports a wave of cyberattacks disrupting Asian businesses, affecting factory operations and derailing IPO plans.",
+   "relevance": 3,
+   "tags": [
+    "incident",
+    "apac"
+   ]
+  },
+  {
+   "id": "2026-12-07-038",
+   "title": "Microsoft enabling ‘large-scale’ surveillance of Palestinians via Dutch data center, complaint claims",
+   "url": "https://www.politico.eu/article/microsoft-israel-palestinian-surveillance-data-netherlands/",
+   "source": "Politico Europe",
+   "published": "2026-12-07T03:00:00.000Z",
+   "category": "policy-regulation",
+   "summary": "Rights groups filed a request for a privacy investigation claiming Microsoft facilitates large-scale surveillance of Palestinians through biometric data held in a Dutch data centre.",
+   "relevance": 3,
+   "tags": [
+    "privacy",
+    "gdpr",
+    "cloud"
+   ]
+  },
+  {
+   "id": "2026-12-07-053",
+   "title": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
+   "url": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/",
+   "source": "BleepingComputer",
+   "published": "2026-12-06T21:27:55.000Z",
+   "category": "vulns-malware-ttps",
+   "summary": "ArtexPot, an open-source honeypot, exploits a flaw in the ARTEX AI pentesting framework to compromise attackers' own environments.",
+   "relevance": 3,
+   "tags": [
+    "honeypot",
+    "ai",
+    "offensive-tools"
+   ]
+  },
+  {
+   "id": "2026-12-07-055",
+   "title": "Liberty Mutual investigates data breach after hackers email customers",
+   "url": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/",
+   "source": "BleepingComputer",
+   "published": "2026-12-06T21:01:30.000Z",
+   "category": "incidents-threats",
+   "summary": "Liberty Mutual is investigating a third-party vendor breach after extortion group Redwire emailed customers claiming to have stolen and leaked personal data.",
+   "relevance": 3,
+   "tags": [
+    "extortion",
+    "third-party",
+    "data-breach"
+   ]
+  },
+  {
+   "id": "2026-12-07-058",
+   "title": "Principal Financial Group hit by cyberattack, takes systems offline",
+   "url": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/",
+   "source": "BleepingComputer",
+   "published": "2026-12-06T18:36:49.000Z",
+   "category": "incidents-threats",
+   "summary": "Principal Financial Group took all systems offline after a security breach, causing multi-day service disruption for customers.",
+   "relevance": 3,
+   "tags": [
+    "incident",
+    "finance"
+   ]
+  },
+  {
+   "id": "2026-12-07-069",
+   "title": "Ukraine peace talks plan includes path to ease sanctions on Russia",
+   "url": "https://www.politico.eu/article/europe-ukraine-peace-talks-russia-sanctions-framework/",
+   "source": "Politico Europe",
+   "published": "2026-12-06T13:15:05.000Z",
+   "category": "policy-regulation",
+   "summary": "European officials outlined a Ukraine peace talks framework including a path to easing sanctions on Russia, but say the process is stalled.",
+   "relevance": 3,
+   "tags": [
+    "ukraine",
+    "sanctions"
+   ]
+  },
+  {
+   "id": "2026-12-07-001",
+   "title": "English Channel migrant smugglers on shore – 12 arrests across France, Germany, Netherlands and the UK",
+   "url": "https://www.europol.europa.eu/media-press/newsroom/news/english-channel-migrant-smugglers-on-shore-12-arrests-across-france-germany-netherlands-uk",
+   "source": "Europol",
+   "published": "2026-12-07T06:45:18.034Z",
+   "category": "eu-threat-landscape",
+   "summary": "Europol-coordinated operation disrupted a Channel migrant smuggling network with 12 arrests in France, Germany, the Netherlands and the UK; the group is also linked to arms trafficking and money laundering.",
+   "relevance": 2,
+   "tags": [
+    "europol",
+    "organised-crime"
+   ]
+  },
+  {
+   "id": "2026-12-07-003",
+   "title": "The Council of the EU appoints Mr Jürgen Ebner as new Executive Director of Europol",
+   "url": "https://www.europol.europa.eu/media-press/newsroom/news/council-of-eu-appoints-mr-jurgen-ebner-new-executive-director-of-europol",
+   "source": "Europol",
+   "published": "2026-12-07T06:45:18.034Z",
+   "category": "eu-threat-landscape",
+   "summary": "The Council of the EU appointed Jürgen Ebner as Europol's new Executive Director for a four-year term starting 16 December 2026.",
+   "relevance": 2,
+   "tags": [
+    "europol",
+    "governance"
+   ]
+  },
+  {
+   "id": "2026-12-07-009",
+   "title": "China touts new era of military capability at air show as US officers look on",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQRWlCZ19pMjZJRGJqOGQwWjRNQTZBVXBnLURLMWwzcVF3QV95SHpKWVE1b05SQlJ6VENjY1BaaE0xdjVIQllZZjREQkYtcWNRVWNsVXUwNUxhWVh2OWJLN2dVTTJ6dHpXMWlLempLQ3ZpVXdrN3FLVTQ0V2FYM1oyWGtYNHVqU3FfNUNHLVJJU2pmRGQ1MnUzVVBQcFBmYzJDcVV4NGdValhzelhiUFI2V0Y4UTNnMDZGMHFFM1dudGF1MjQ?oc=5",
+   "source": "Reuters World (via Google News)",
+   "published": "2026-12-07T06:19:07.000Z",
+   "category": "global-security",
+   "summary": "China showcased new military capabilities at an air show attended by US officers, signalling advances in its defence technology.",
+   "relevance": 2,
+   "tags": [
+    "geopolitics"
+   ]
+  },
+  {
+   "id": "2026-12-07-024",
+   "title": "German court to deliver verdict in ‘White Tiger’ online child abuse case",
+   "url": "https://www.aljazeera.com/news/2026/12/7/german-court-to-deliver-verdict-in-white-tiger-online-child-abuse-case?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-07T05:04:59.000Z",
+   "category": "global-security",
+   "summary": "A German court is to rule in the 'White Tiger' online child abuse case against a 22-year-old accused of 204 offences, including one murder.",
+   "relevance": 2,
+   "tags": [
+    "cybercrime",
+    "law-enforcement"
+   ]
+  },
+  {
+   "id": "2026-12-07-025",
+   "title": "AI-run companies could copy themselves to dodge the law",
+   "url": "https://www.helpnetsecurity.com/2026/12/07/copy-ai-run-companies/",
+   "source": "Help Net Security",
+   "published": "2026-12-07T05:00:30.000Z",
+   "category": "policy-regulation",
+   "summary": "Researchers warn that proposed AI-managed corporations ('M-corps') in Delaware and Argentina could inherit corporate rights while evading accountability, since software can copy itself.",
+   "relevance": 2,
+   "tags": [
+    "ai",
+    "governance"
+   ]
+  },
+  {
+   "id": "2026-12-07-039",
+   "title": "Inside the German far right’s plan to take real power and humiliate Merz",
+   "url": "https://www.politico.eu/article/inside-german-far-right-plan-to-take-power-humiliate-merz/",
+   "source": "Politico Europe",
+   "published": "2026-12-07T03:00:00.000Z",
+   "category": "policy-regulation",
+   "summary": "Politico analysis of the German far right's bid to win Saxony-Anhalt, which would be its first regional government since WWII.",
+   "relevance": 2,
+   "tags": [
+    "germany",
+    "politics"
+   ]
+  },
+  {
+   "id": "2026-12-07-040",
+   "title": "How the backlash to Trump is shaping Europe",
+   "url": "https://www.politico.eu/article/europe-donald-trump-politico-28-2027/",
+   "source": "Politico Europe",
+   "published": "2026-12-07T03:00:00.000Z",
+   "category": "policy-regulation",
+   "summary": "Politico previews its POLITICO 28 ranking, highlighting figures driving Europe's push to reduce dependence on Washington.",
+   "relevance": 2,
+   "tags": [
+    "eu-politics",
+    "sovereignty"
+   ]
+  },
+  {
+   "id": "2026-12-07-041",
+   "title": "ISC Stormcast For Monday, December 7th, 2026 https://isc.sans.edu/podcastdetail/10206, (Mon, Dec 7th)",
+   "url": "https://isc.sans.edu/diary/rss/33580",
+   "source": "SANS ISC",
+   "published": "2026-12-07T02:15:11.000Z",
+   "category": "vulns-malware-ttps",
+   "summary": "Daily SANS Internet Storm Center podcast episode covering current threats and vulnerabilities.",
+   "relevance": 2,
+   "tags": [
+    "podcast",
+    "threat-intel"
+   ]
+  },
+  {
+   "id": "2026-12-07-042",
+   "title": "Australia's Woolworths says customer data sample published online after cyber attack",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNaG1TZE9pS21XME5BYjYzMms0Y2NVLW1zRHQtSWhmTHJ3SGFmR05ueHp0UmtqajVRdS1PclZDMllIbklFTnZuM2RVSnpGZFBCT3o1dHhVQ3MwM0x2SkFPemkySWpYNF9EN003RDkwS3pkWVNESm84TUtFQTU2cldWMi1qY3hxMkhQejRDWUFQd3B1aHpaX0N5dlktNUJrSDVOWE1mN3c5WW1rR2pVR18zNHc3eVNJaFJEVklQcWVrdnJWZTNGVXVid2pLWGdSQ0lJ?oc=5",
+   "source": "Reuters (via Google News)",
+   "published": "2026-12-07T01:47:43.000Z",
+   "category": "incidents-threats",
+   "summary": "Woolworths Australia confirmed a sample of customer data was published online following a cyberattack.",
+   "relevance": 2,
+   "tags": [
+    "data-breach",
+    "retail"
+   ]
+  },
+  {
+   "id": "2026-12-07-044",
+   "title": "Eisenkot says he is ready to form Israeli government",
+   "url": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2026-12-07T01:32:32.000Z",
+   "category": "global-security",
+   "summary": "Gadi Eisenkot declared readiness to form an Israeli minority government, moving closer to replacing Benjamin Netanyahu.",
+   "relevance": 2,
+   "tags": [
+    "geopolitics"
+   ]
+  },
+  {
+   "id": "2026-12-07-046",
+   "title": "Taiwan working with US to investigate transshipment of AI servers to China",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQQklkZ19QaF9FaWVsMmdRdlMwUkh4dUdDSFFxb1hIZkVVUVN0YzNLTGZSWldZSVhEcGhKbmVjakYwcU1NRUpxem1iOHFhSkg0czI1TzNQTEdqWTZtZ3Z4anQ3ZnR2Qk5nTkJJNU1zRmZ2RVVsbzZGd2Y0YkFTY2hqbURDSHZKQjVlXzdQRmdMNXFJNVFwMVBTamRvRVF4ekVOMVZWcE9nRTk2SHNwYkJadFJJcw?oc=5",
+   "source": "Reuters World (via Google News)",
+   "published": "2026-12-07T01:03:28.000Z",
+   "category": "global-security",
+   "summary": "Taiwan is cooperating with the US to investigate transshipment of AI servers to China, in the context of export controls.",
+   "relevance": 2,
+   "tags": [
+    "export-controls",
+    "ai"
+   ]
+  },
+  {
+   "id": "2026-12-07-047",
+   "title": "Standard Chartered restores digital banking services in some countries after outage",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNckxCeTNvZXhHT295ejhicEZBdDZCb2FlVmJJZFFTQVZkNVU1UE5CdXZHUHhXdlB6ZFM1eFFHX1JNWkZybWJPQzBuUXIzTHhkRjYzWGMxb2hSX1VfMjg2MlBVUTd1V2JnLXJ4UWwtSi1MWDlfdmpBZEE2cFpZcGlLbG4xcnJUWmI0cmJ2X3lWUVVIYW9FVURCS2xlVDhUZmM0SGd3T21wRmljWnBFeDdnMmlpY0lza19pLVdaOE1aOGZkNi1zN2NidVZn?oc=5",
+   "source": "Reuters (via Google News)",
+   "published": "2026-12-07T01:02:43.000Z",
+   "category": "incidents-threats",
+   "summary": "Standard Chartered restored digital banking services in some countries after an outage affecting customers.",
+   "relevance": 2,
+   "tags": [
+    "outage",
+    "finance"
+   ]
+  },
+  {
+   "id": "2026-12-07-049",
+   "title": "ParrotOS 7.5 updates Metasploit, Burp Suite and the GVM scanner stack",
+   "url": "https://www.helpnetsecurity.com/2026/12/07/parrotos-7-5-released/",
+   "source": "Help Net Security",
+   "published": "2026-12-06T23:15:50.000Z",
+   "category": "vulns-malware-ttps",
+   "summary": "ParrotOS 7.5 ships updated Metasploit, Burp Suite and GVM packages, moves APT sources to deb822 format and adds a Hyprland desktop; in-place upgrade is supported.",
+   "relevance": 2,
+   "tags": [
+    "tooling",
+    "pentesting"
+   ]
+  },
+  {
+   "id": "2026-12-07-054",
+   "title": "Wireshark 5.0.0 Released, (Sun, Dec 6th)",
+   "url": "https://isc.sans.edu/diary/rss/33578",
+   "source": "SANS ISC",
+   "published": "2026-12-06T21:21:01.000Z",
+   "category": "vulns-malware-ttps",
+   "summary": "Wireshark 5.0.0 has been released as a new major version of the network protocol analyser.",
+   "relevance": 2,
+   "tags": [
+    "tooling",
+    "network"
+   ]
+  },
+  {
+   "id": "2026-12-07-059",
+   "title": "Bill clamping down on chipmaking equipment could slip to next year, senator says",
+   "url": "https://www.politico.eu/article/bill-clamping-down-on-chipmaking-equipment-could-slip-to-next-year-senator-says/",
+   "source": "Politico Europe",
+   "published": "2026-12-06T18:09:23.000Z",
+   "category": "policy-regulation",
+   "summary": "A US bill restricting chipmaking equipment exports may be dropped from the annual defence package and slip to next year, according to Senator Ruben Gallego.",
+   "relevance": 2,
+   "tags": [
+    "export-controls",
+    "semiconductors"
+   ]
+  },
+  {
+   "id": "2026-12-07-061",
+   "title": "Giorgia Meloni and Marine Le Pen lock arms in Rome",
+   "url": "https://www.politico.eu/article/giorgia-meloni-marine-le-pen-lock-arms-rome/",
+   "source": "Politico Europe",
+   "published": "2026-12-06T17:38:34.000Z",
+   "category": "policy-regulation",
+   "summary": "Marine Le Pen's warm reception by Giorgia Meloni in Rome signals a possible right-wing alliance that could shift the balance of power in Brussels.",
+   "relevance": 2,
+   "tags": [
+    "eu-politics"
+   ]
+  },
+  {
+   "id": "2026-12-07-067",
+   "title": "Monash IVF data breach exposes fertility, patient data",
+   "url": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/",
+   "source": "BleepingComputer",
+   "published": "2026-12-06T15:13:25.000Z",
+   "category": "incidents-threats",
+   "summary": "Australian provider Monash IVF confirmed attackers breached its network and stole patient health and fertility treatment data.",
+   "relevance": 2,
+   "tags": [
+    "data-breach",
+    "healthcare"
+   ]
+  }
+ ],
+ "radar": {
+  "since": "2026-12-06",
+  "generatedAt": "2026-12-07T06:46:49.540Z",
+  "total": 0,
+  "sources": [
+   {
+    "name": "CISA KEV",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+    "license": "CC0 1.0",
+    "key": "kev",
+    "ok": true,
+    "items": 0
+   },
+   {
+    "name": "Ethiack Zero",
+    "url": "https://zero.ethiack.com",
+    "license": "CC BY 4.0",
+    "key": "zero",
+    "ok": false,
+    "error": "HTTP 500"
+   },
+   {
+    "name": "ENISA EUVD",
+    "url": "https://euvd.enisa.europa.eu/",
+    "license": "ENISA terms",
+    "key": "euvd",
+    "ok": true,
+    "items": 0
+   },
+   {
+    "name": "FIRST EPSS",
+    "url": "https://www.first.org/epss/",
+    "license": "FIRST EPSS usage",
+    "key": "epss",
+    "ok": true,
+    "items": 0
+   }
+  ],
+  "items": []
+ }
+}
