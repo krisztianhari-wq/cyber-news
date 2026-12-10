@@ -1,0 +1,1150 @@
+{
+ "date": "2026-12-10",
+ "generatedAt": "2026-12-10T06:47:30.835Z",
+ "model": "claude-opus-5",
+ "editorial": "done",
+ "itemCount": 48,
+ "feeds": [
+  {
+   "name": "Al Jazeera",
+   "ok": true,
+   "items": 12
+  },
+  {
+   "name": "AP News (via Google News)",
+   "ok": true,
+   "items": 12
+  },
+  {
+   "name": "BBC World",
+   "ok": true,
+   "items": 12
+  },
+  {
+   "name": "BleepingComputer",
+   "ok": true,
+   "items": 11
+  },
+  {
+   "name": "BSI Germany",
+   "ok": false,
+   "error": "HTTP 403"
+  },
+  {
+   "name": "CERT-EU",
+   "ok": true,
+   "items": 3
+  },
+  {
+   "name": "CERT-FR",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "CERT.at",
+   "ok": true,
+   "items": 2
+  },
+  {
+   "name": "CISA Advisories",
+   "ok": true,
+   "items": 1
+  },
+  {
+   "name": "CyberScoop",
+   "ok": true,
+   "items": 5
+  },
+  {
+   "name": "Dark Reading",
+   "ok": true,
+   "items": 5
+  },
+  {
+   "name": "Defense One",
+   "ok": true,
+   "items": 6
+  },
+  {
+   "name": "DW World",
+   "ok": true,
+   "items": 9
+  },
+  {
+   "name": "EDPB",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "ENISA",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "ESET WeLiveSecurity",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "EU Commission – Digital",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Euractiv (via Google News)",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Euronews – Europe",
+   "ok": false,
+   "error": "HTTP 404"
+  },
+  {
+   "name": "Europol",
+   "ok": true,
+   "items": 3
+  },
+  {
+   "name": "Google Threat Intelligence",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Help Net Security",
+   "ok": true,
+   "items": 10
+  },
+  {
+   "name": "IAPP",
+   "ok": true,
+   "items": 2
+  },
+  {
+   "name": "Krebs on Security",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Microsoft Security Blog",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "NCSC UK",
+   "ok": true,
+   "items": 1
+  },
+  {
+   "name": "NKI Hungary",
+   "ok": false,
+   "error": "fetch failed"
+  },
+  {
+   "name": "NPR World",
+   "ok": true,
+   "items": 4
+  },
+  {
+   "name": "OpenAI News",
+   "ok": true,
+   "items": 3
+  },
+  {
+   "name": "Politico Europe",
+   "ok": true,
+   "items": 10
+  },
+  {
+   "name": "Rapid7 Blog",
+   "ok": true,
+   "items": 1
+  },
+  {
+   "name": "Reuters (via Google News)",
+   "ok": true,
+   "items": 12
+  },
+  {
+   "name": "Reuters World (via Google News)",
+   "ok": true,
+   "items": 12
+  },
+  {
+   "name": "SANS ISC",
+   "ok": true,
+   "items": 3
+  },
+  {
+   "name": "Schneier on Security",
+   "ok": true,
+   "items": 1
+  },
+  {
+   "name": "SecurityWeek",
+   "ok": true,
+   "items": 9
+  },
+  {
+   "name": "Simon Willison",
+   "ok": true,
+   "items": 6
+  },
+  {
+   "name": "Talos Intelligence",
+   "ok": true,
+   "items": 1
+  },
+  {
+   "name": "The Hacker News",
+   "ok": true,
+   "items": 12
+  },
+  {
+   "name": "The Record",
+   "ok": true,
+   "items": 5
+  },
+  {
+   "name": "The Register – Security",
+   "ok": true,
+   "items": 8
+  },
+  {
+   "name": "Unit 42",
+   "ok": true,
+   "items": 2
+  },
+  {
+   "name": "Wired – AI",
+   "ok": true,
+   "items": 5
+  },
+  {
+   "name": "Zero Day Initiative",
+   "ok": true,
+   "items": 0
+  }
+ ],
+ "items": [
+  {
+   "id": "2026-12-10-006",
+   "title": "2026-024: Critical vulnerabilities in Microsoft IIS, .NET Framework and HTTP.sys",
+   "originalTitle": "2026-024: Critical Vulnerabilities in Microsoft IIS, .NET Framework and HTTP.sys",
+   "url": "https://cert.europa.eu/publications/security-advisories/2026-024/",
+   "source": "CERT-EU",
+   "published": "2026-12-10T06:45:18.015Z",
+   "category": "vulns-malware-ttps",
+   "summary": "CERT-EU advisory on CVE-2026-142748 (NemesIIS, critical ASP.NET RCE) and CVE-2026-145705 (iis2bleed, HTTP.sys info disclosure leaking web.config). A PoC exploit has since been reported.",
+   "relevance": 5,
+   "tags": [
+    "cve",
+    "iis",
+    "patching"
+   ]
+  },
+  {
+   "id": "2026-12-10-007",
+   "title": "2026-023: Critical zero-day vulnerability in Microsoft Exchange Server",
+   "originalTitle": "2026-023: Critical Zero-Day Vulnerability in Microsoft Exchange Server",
+   "url": "https://cert.europa.eu/publications/security-advisories/2026-023/",
+   "source": "CERT-EU",
+   "published": "2026-12-10T06:45:18.015Z",
+   "category": "vulns-malware-ttps",
+   "summary": "CVE-2026-145693 allows arbitrary JavaScript execution in a user's browser via Exchange OWA. No permanent patch yet; CERT-EU urges applying Microsoft's mitigation on all on-prem Exchange SE OWA instances.",
+   "relevance": 5,
+   "tags": [
+    "cve",
+    "exchange",
+    "zero-day"
+   ]
+  },
+  {
+   "id": "2026-12-10-011",
+   "title": "Hackers Exploit Cisco Secure Email Gateway Flaw That Can Grant Full Root Access",
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html",
+   "source": "The Hacker News",
+   "published": "2026-12-10T06:20:08.000Z",
+   "category": "incidents-threats",
+   "summary": "Cisco patched CVE-2026-131530, an actively exploited code injection flaw in the Secure Email Gateway anti-spam engine allowing unauthenticated remote attack, reportedly up to root access.",
+   "relevance": 5,
+   "tags": [
+    "cve",
+    "cisco",
+    "exploited"
+   ]
+  },
+  {
+   "id": "2026-12-10-054",
+   "title": "CVE-2026-142748 (NemesIIS) and CVE-2026-145705 (IIS2Bleed)",
+   "url": "https://blog.talosintelligence.com/cve-2026-142748-nemesiis-exploitation/",
+   "source": "Talos Intelligence",
+   "published": "2026-12-10T00:22:19.000Z",
+   "category": "vulns-malware-ttps",
+   "summary": "Cisco Talos is tracking NemesIIS (CVE-2026-142748), a critical pre-auth RCE in ASP.NET on .NET Framework, and IIS2Bleed (CVE-2026-145705), both patched by Microsoft on 8 December.",
+   "relevance": 5,
+   "tags": [
+    "cve",
+    "iis",
+    "rce"
+   ]
+  },
+  {
+   "id": "2026-12-10-057",
+   "title": "HashiCorp confirms Terraform cloud breach, suspends services",
+   "url": "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/",
+   "source": "BleepingComputer",
+   "published": "2026-12-09T23:05:10.000Z",
+   "category": "incidents-threats",
+   "summary": "HashiCorp suspended HCP Terraform cloud services after confirming attackers gained unauthorised access to the environment; the investigation into the earlier disclosed breach continues.",
+   "relevance": 5,
+   "tags": [
+    "supply-chain",
+    "breach",
+    "iac"
+   ]
+  },
+  {
+   "id": "2026-12-10-061",
+   "title": "Critical Microsoft 'NemesIIS' Flaw Under Active Exploitation",
+   "url": "https://www.darkreading.com/vulnerabilities-threats/critical-microsoft-nemesiis-flaw-active-exploitation",
+   "source": "Dark Reading",
+   "published": "2026-12-09T22:52:05.000Z",
+   "category": "vulns-malware-ttps",
+   "summary": "Dark Reading reports active exploitation of CVE-2026-142748 (NemesIIS), an RCE in Microsoft IIS with potentially broad reach across the tech ecosystem.",
+   "relevance": 5,
+   "tags": [
+    "cve",
+    "iis",
+    "exploited"
+   ]
+  },
+  {
+   "id": "2026-12-10-064",
+   "title": "NemesIIS: Critical Unauthenticated Vulnerability in Microsoft IIS ASP.NET Actively Exploited",
+   "url": "https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/",
+   "source": "Unit 42",
+   "published": "2026-12-09T22:30:29.000Z",
+   "category": "vulns-malware-ttps",
+   "summary": "Unit 42 analysis of NemesIIS (CVE-2026-142748), a critical unauthenticated RCE in Microsoft IIS/.NET Framework under active exploitation, with patching guidance.",
+   "relevance": 5,
+   "tags": [
+    "cve",
+    "iis",
+    "rce"
+   ]
+  },
+  {
+   "id": "2026-12-10-071",
+   "title": "NemesIIS is living up to its name: Hackers are scanning servers for latest Microsoft vulnerability",
+   "url": "https://cyberscoop.com/nemesiis-cve-2026-142748-microsoft-aspnet-vulnerability-exploited/",
+   "source": "CyberScoop",
+   "published": "2026-12-09T21:04:30.000Z",
+   "category": "incidents-threats",
+   "summary": "Security firms report global honeypot activity scanning for NemesIIS, urging urgent patching of exposed Microsoft IIS servers.",
+   "relevance": 5,
+   "tags": [
+    "cve",
+    "scanning",
+    "iis"
+   ]
+  },
+  {
+   "id": "2026-12-10-074",
+   "title": "Critical Microsoft NemesIIS bug under widespread attack just hours after disclosure",
+   "url": "https://www.theregister.com/security/2026/12/09/critical-microsoft-nemesiis-bug-under-widespread-attack-just-hours-after-disclosure/5315704",
+   "source": "The Register – Security",
+   "published": "2026-12-09T20:52:52.000Z",
+   "category": "vulns-malware-ttps",
+   "summary": "The Register reports widespread attacks against the critical NemesIIS Microsoft flaw within hours of disclosure.",
+   "relevance": 5,
+   "tags": [
+    "cve",
+    "iis",
+    "exploited"
+   ]
+  },
+  {
+   "id": "2026-12-10-078",
+   "title": "NemesIIS - patch your Microsoft IIS servers immediately, (Wed, Dec 9th)",
+   "url": "https://isc.sans.edu/diary/rss/33592",
+   "source": "SANS ISC",
+   "published": "2026-12-09T18:20:17.000Z",
+   "category": "vulns-malware-ttps",
+   "summary": "SANS ISC raised Infocon to Yellow after a full RCE exploit for NemesIIS became public, warning it could easily be made wormable; patch IIS servers immediately.",
+   "relevance": 5,
+   "tags": [
+    "cve",
+    "iis",
+    "infocon"
+   ]
+  },
+  {
+   "id": "2026-12-10-086",
+   "title": "CISA Adds Six Known Exploited Vulnerabilities to Catalog",
+   "url": "https://www.cisa.gov/news-events/alerts/2026/12/09/cisa-adds-six-known-exploited-vulnerabilities-catalog",
+   "source": "CISA Advisories",
+   "published": "2026-12-09T12:00:00.000Z",
+   "category": "vulns-malware-ttps",
+   "summary": "CISA added six actively exploited CVEs to the KEV catalog, including Microsoft .NET Framework (CVE-2026-142748), Cisco Secure Email Gateway, WhatsApp, Linux kernel BPF and two F5 products.",
+   "relevance": 5,
+   "tags": [
+    "kev",
+    "cve",
+    "patching"
+   ]
+  },
+  {
+   "id": "2026-12-10-087",
+   "title": "Active exploitation of vulnerability affecting Microsoft .NET Framework ASP.NET",
+   "url": "https://www.ncsc.gov.uk/news/active-exploitation-of-vulnerability-affecting-microsoft-net-framework-aspnet",
+   "source": "NCSC UK",
+   "published": "2026-12-09T12:00:00.000Z",
+   "category": "eu-threat-landscape",
+   "summary": "The UK NCSC urges organisations to act immediately on CVE-2026-142748, the critical actively exploited ASP.NET/.NET Framework vulnerability.",
+   "relevance": 5,
+   "tags": [
+    "cve",
+    "ncsc",
+    "advisory"
+   ]
+  },
+  {
+   "id": "2026-12-10-089",
+   "title": "NemesIIS (CVE-2026-142748): Critical Unauthenticated Remote Code Execution In Microsoft .NET Framework",
+   "url": "https://www.rapid7.com/blog/post/etr-nemesiis-cve-2026-142748-critical-unauthenticated-remote-code-execution-in-microsoft-net-framework",
+   "source": "Rapid7 Blog",
+   "published": "2026-12-09T10:44:57.000Z",
+   "category": "vulns-malware-ttps",
+   "summary": "Rapid7 details NemesIIS (CVE-2026-142748), CVSS 9.8 unauthenticated RCE via a crafted HTTP request to ASP.NET apps using runtime compilation; added to CISA KEV on 9 December.",
+   "relevance": 5,
+   "tags": [
+    "cve",
+    "rce",
+    "kev"
+   ]
+  },
+  {
+   "id": "2026-12-10-090",
+   "title": "Critical vulnerability in Microsoft IIS/ASP.NET (NemesIIS) actively exploited - updates available",
+   "originalTitle": "Kritische Sicherheitslücke in Microsoft IIS/ASP.NET (NemesIIS) - aktiv ausgenutzt - Updates verfügbar",
+   "url": "https://www.cert.at/de/warnungen/2026/12/kritische-schwachstellen-in-iis",
+   "source": "CERT.at",
+   "published": "2026-12-09T09:06:21.000Z",
+   "category": "eu-threat-landscape",
+   "summary": "CERT.at warns that NemesIIS lets unauthenticated attackers run code on IIS servers with a single HTTP request, chaining path handling, cookieless session and runtime compilation flaws; default Windows IIS/ASP.NET installs are affected.",
+   "relevance": 5,
+   "tags": [
+    "cve",
+    "iis",
+    "cert-at"
+   ]
+  },
+  {
+   "id": "2026-12-10-002",
+   "title": "The EU AI Act deadline moved, the record-keeping obligation did not",
+   "url": "https://iapp.org/news/a/the-eu-ai-act-deadline-moved-the-record-keeping-obligation-did-not",
+   "source": "IAPP",
+   "published": "2026-12-10T06:45:19.061Z",
+   "category": "policy-regulation",
+   "summary": "IAPP notes that although an EU AI Act deadline was postponed, the record-keeping obligation remains in force. Compliance teams should not assume a blanket delay.",
+   "relevance": 4,
+   "tags": [
+    "ai-act",
+    "compliance",
+    "eu"
+   ]
+  },
+  {
+   "id": "2026-12-10-008",
+   "title": "2026-022: Critical vulnerabilities in Nginx",
+   "originalTitle": "2026-022: Critical vulnerabilities in Nginx",
+   "url": "https://cert.europa.eu/publications/security-advisories/2026-022/",
+   "source": "CERT-EU",
+   "published": "2026-12-10T06:45:18.015Z",
+   "category": "vulns-malware-ttps",
+   "summary": "F5 disclosed five NGINX flaws permitting unauthenticated remote code execution as the worker process; CVE-2026-123007 was demonstrated by researchers. No in-the-wild exploitation reported yet; patch internet-facing systems first.",
+   "relevance": 4,
+   "tags": [
+    "cve",
+    "nginx",
+    "patching"
+   ]
+  },
+  {
+   "id": "2026-12-10-020",
+   "title": "Just 7% of organizations using AI agents can track, stop and identify them",
+   "url": "https://www.helpnetsecurity.com/2026/12/10/ai-agent-oversight-issues/",
+   "source": "Help Net Security",
+   "published": "2026-12-10T05:30:37.000Z",
+   "category": "ai-security",
+   "summary": "Survey finds only 7% of organisations using AI agents can show what an agent did, halt it mid-task and attribute actions; 35% can do none of these. Agent observability remains a major governance gap.",
+   "relevance": 4,
+   "tags": [
+    "ai",
+    "agents",
+    "governance"
+   ]
+  },
+  {
+   "id": "2026-12-10-027",
+   "title": "At most companies AppSec teams aren’t the ones securing AI features",
+   "url": "https://www.helpnetsecurity.com/2026/12/10/mend-io-ai-assisted-coding-security-report/",
+   "source": "Help Net Security",
+   "published": "2026-12-10T05:00:33.000Z",
+   "category": "ai-security",
+   "summary": "Mend.io report: 70% of practitioners at large firms say AI writes or heavily modifies at least a quarter of production code, and half saw security backlogs grow, with AppSec teams often not owning AI feature security.",
+   "relevance": 4,
+   "tags": [
+    "ai",
+    "appsec",
+    "devsecops"
+   ]
+  },
+  {
+   "id": "2026-12-10-070",
+   "title": "Fortra Confirms Cobalt Strike Disruption Was a Cyberattack",
+   "url": "https://www.darkreading.com/cyberattacks-data-breaches/fortra-confirms-cobalt-strike-disruption-cyberattack",
+   "source": "Dark Reading",
+   "published": "2026-12-09T21:14:07.000Z",
+   "category": "incidents-threats",
+   "summary": "Fortra confirmed that the incident which led it to revoke all Cobalt Strike licences and take its download server offline was a cyberattack with an AI-assisted component.",
+   "relevance": 4,
+   "tags": [
+    "supply-chain",
+    "cobalt-strike",
+    "ai"
+   ]
+  },
+  {
+   "id": "2026-12-10-073",
+   "title": "Bare metal host Latitude.sh breach led to customer server hacks",
+   "url": "https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/",
+   "source": "BleepingComputer",
+   "published": "2026-12-09T20:57:15.000Z",
+   "category": "incidents-threats",
+   "summary": "Bare metal provider Latitude.sh suffered a cyberattack that disrupted its management platform and virtual machines and led to compromises of customer servers.",
+   "relevance": 4,
+   "tags": [
+    "cloud",
+    "breach",
+    "hosting"
+   ]
+  },
+  {
+   "id": "2026-12-10-081",
+   "title": "Daily summary - 09.12.2026",
+   "originalTitle": "Tageszusammenfassung - 09.12.2026",
+   "url": "https://www.cert.at/de/tagesberichte/2026/12/tagesberichte-09122026",
+   "source": "CERT.at",
+   "published": "2026-12-09T17:56:17.000Z",
+   "category": "eu-threat-landscape",
+   "summary": "CERT.at daily report covers the HashiCorp GitHub breach exposing release-signing credentials across 12 repositories including Vault and Terraform providers, and an ExtendThemes WordPress supply-chain attack creating rogue admins.",
+   "relevance": 4,
+   "tags": [
+    "supply-chain",
+    "hashicorp",
+    "wordpress"
+   ]
+  },
+  {
+   "id": "2026-12-10-084",
+   "title": "The Malware Iran Used to Hack US Water Utilities Was Disruptive, Simple, and Likely AI-Coded",
+   "url": "https://www.wired.com/story/the-malware-iran-used-to-hack-us-water-utilities-was-disruptive-simple-and-likely-ai-coded/",
+   "source": "Wired – AI",
+   "published": "2026-12-09T13:00:00.000Z",
+   "category": "ai-security",
+   "summary": "Dragos uncovered 'Turntag', simple but disruptive malware likely written with AI assistance, used in Iran's campaign against more than a hundred US water utilities.",
+   "relevance": 4,
+   "tags": [
+    "ics",
+    "ai",
+    "apt"
+   ]
+  },
+  {
+   "id": "2026-12-10-085",
+   "title": "AI’s Cryptography Breakthroughs Present a Danger—and an Opportunity",
+   "url": "https://www.schneier.com/blog/archives/2026/12/ais-cryptography-breakthroughs-present-a-danger-and-an-opportunity.html",
+   "source": "Schneier on Security",
+   "published": "2026-12-09T12:03:32.000Z",
+   "category": "ai-security",
+   "summary": "Schneier essay on AI systems becoming effective at breaking cryptographic algorithms, framing the development as both a risk and an opportunity for defenders.",
+   "relevance": 4,
+   "tags": [
+    "ai",
+    "cryptography"
+   ]
+  },
+  {
+   "id": "2026-12-10-003",
+   "title": "New EU-wide system helps police identify suspects known across borders",
+   "url": "https://www.europol.europa.eu/media-press/newsroom/news/new-eu-wide-system-helps-police-identify-suspects-known-across-borders",
+   "source": "Europol",
+   "published": "2026-12-10T06:45:19.021Z",
+   "category": "eu-threat-landscape",
+   "summary": "Europol launched EPRIS, allowing EU law enforcement to query other Member States' police record indexes in a single search, replacing manual bilateral requests.",
+   "relevance": 3,
+   "tags": [
+    "europol",
+    "law-enforcement",
+    "eu"
+   ]
+  },
+  {
+   "id": "2026-12-10-009",
+   "title": "AI-written CUDA kernels can pass their tests and still be unsafe",
+   "url": "https://www.helpnetsecurity.com/2026/12/10/nvidia-ai-generated-cuda-kernels/",
+   "source": "Help Net Security",
+   "published": "2026-12-10T06:30:25.000Z",
+   "category": "ai-security",
+   "summary": "NVIDIA research found 5.9% of AI-generated CUDA kernels that passed benchmark tests still contained memory safety or race condition violations, highlighting risks of trusting coding agents' test results.",
+   "relevance": 3,
+   "tags": [
+    "ai",
+    "secure-coding"
+   ]
+  },
+  {
+   "id": "2026-12-10-013",
+   "title": "Third-party risk doesn’t stand still. Your vendor review process shouldn’t either",
+   "url": "https://www.helpnetsecurity.com/2026/12/10/nudge-security-adaptive-risk-management/",
+   "source": "Help Net Security",
+   "published": "2026-12-10T06:00:05.000Z",
+   "category": "incidents-threats",
+   "summary": "Help Net Security argues point-in-time vendor reviews drift out of date and proposes a four-step adaptive third-party risk process tied to changing usage.",
+   "relevance": 3,
+   "tags": [
+    "tprm",
+    "supply-chain"
+   ]
+  },
+  {
+   "id": "2026-12-10-021",
+   "title": "Putin’s plan to fracture the West is working, Zelenskyy warns",
+   "url": "https://www.politico.eu/article/volodymyr-zelenskyy-warns-vladimir-putin-succeeding-dividing-western-allies/",
+   "source": "Politico Europe",
+   "published": "2026-12-10T05:25:00.000Z",
+   "category": "global-security",
+   "summary": "Zelenskyy tells POLITICO that Russia is exploiting EU-US divisions and could attack a NATO member if the alliance does not push back.",
+   "relevance": 3,
+   "tags": [
+    "russia",
+    "nato",
+    "geopolitics"
+   ]
+  },
+  {
+   "id": "2026-12-10-030",
+   "title": "Australia calls for global response to wave of AI-fuelled hacks",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTDI0cXA2cVBhSXNFT3JIYzZhM1NJNnpra2piTDlaa2dVNEJDaEh6X25QLW5BTWxKM2NIY05ua2ZqZGtvZUt0aEtRV3ExRy03U2lpLXJFREJVVlI3SEtBUDBHcUFFSkxHUEVRb1BJTVJqREpsOEU4bV9SMGlhTUpEZEJEQXpqVGprQVRubmUyMXVVV1ZEV2VWQWdTeW9iN0VFNHl2OWRZUEtEUVk0?oc=5",
+   "source": "Reuters World (via Google News)",
+   "published": "2026-12-10T04:31:34.000Z",
+   "category": "incidents-threats",
+   "summary": "Australia is calling for a coordinated global response to a wave of AI-assisted cyberattacks affecting its organisations.",
+   "relevance": 3,
+   "tags": [
+    "ai",
+    "policy",
+    "incident"
+   ]
+  },
+  {
+   "id": "2026-12-10-049",
+   "title": "Australian minister likens cyberattacks to wildfires: manageable but inevitable",
+   "url": "https://www.theregister.com/security/2026/12/10/australian-minister-likens-cyberattacks-to-wildfires-manageable-but-inevitable/5315760",
+   "source": "The Register – Security",
+   "published": "2026-12-10T02:21:12.000Z",
+   "category": "incidents-threats",
+   "summary": "An Australian minister compared cyberattacks to wildfires as further incidents hit the country; Woolworths closed its web stores and redirected shoppers to DoorDash, which was then also attacked.",
+   "relevance": 3,
+   "tags": [
+    "retail",
+    "incident"
+   ]
+  },
+  {
+   "id": "2026-12-10-055",
+   "title": "Nvidia blames ransomware gang's leak on third-party supplier",
+   "url": "https://www.theregister.com/security/2026/12/10/nvidia-blames-ransomware-gangs-leak-on-third-party-supplier/5315739",
+   "source": "The Register – Security",
+   "published": "2026-12-10T00:08:44.000Z",
+   "category": "incidents-threats",
+   "summary": "Nvidia attributes data leaked by the ransomware group 'The Gentlemen' to a third-party supplier rather than its own systems.",
+   "relevance": 3,
+   "tags": [
+    "ransomware",
+    "supply-chain"
+   ]
+  },
+  {
+   "id": "2026-12-10-065",
+   "title": "UK's Hargreaves hit by cyberattack, says investments are safe",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPR1psc3RzcHk4VmxRWmRoSDAxWjM1S01VaVl0d1o5SWtGM2h5S1d1MWtNMk1iRDBjS184WFFaSHJ5V1BDanM0RkNRcFFGaUdYSF9aSEpIR25XV05UUU5kRFI2ZlU3ZHVISkJ5aVBxX2VLWElwd2c0NXlxRWNzUGVoejN1ZU16RGxzWUIwWEMxLXFtbkdrUHRkY2UzOWd1UnlFUGJpamVPY1Q2TXdIRDJCV3pn?oc=5",
+   "source": "Reuters (via Google News)",
+   "published": "2026-12-09T22:20:06.000Z",
+   "category": "incidents-threats",
+   "summary": "UK investment platform Hargreaves Lansdown was hit by a cyberattack; the firm says client investments are safe.",
+   "relevance": 3,
+   "tags": [
+    "finance",
+    "breach"
+   ]
+  },
+  {
+   "id": "2026-12-10-066",
+   "title": "Advocates press Congress to include Stop CSAM Act in defense bill",
+   "url": "https://cyberscoop.com/stop-csam-act-ndaa-encryption-section-230-hawley-durbin/",
+   "source": "CyberScoop",
+   "published": "2026-12-09T22:19:22.000Z",
+   "category": "policy-regulation",
+   "summary": "Advocates push Congress to attach the Stop CSAM Act to the defense bill; digital rights groups warn the measure would weaken encryption.",
+   "relevance": 3,
+   "tags": [
+    "encryption",
+    "legislation"
+   ]
+  },
+  {
+   "id": "2026-12-10-069",
+   "title": "1988 VHS rental privacy law can apply to online video consumers, high court rules",
+   "url": "https://therecord.media/supreme-court-1988-vppa-online-video-ruling",
+   "source": "The Record",
+   "published": "2026-12-09T21:32:00.000Z",
+   "category": "policy-regulation",
+   "summary": "The US Supreme Court ruled the 1988 Video Privacy Protection Act can apply to online video consumers, with potential implications for targeted advertising and data brokers.",
+   "relevance": 3,
+   "tags": [
+    "privacy",
+    "courts"
+   ]
+  },
+  {
+   "id": "2026-12-10-001",
+   "title": "Israel's AI rulebook is filling up fast",
+   "url": "https://iapp.org/news/a/israels-ai-rulebook-is-filling-up-fast",
+   "source": "IAPP",
+   "published": "2026-12-10T06:45:19.061Z",
+   "category": "policy-regulation",
+   "summary": "IAPP overview of Israel's rapidly expanding AI governance rulebook. Limited direct impact on EU telecom operations.",
+   "relevance": 2,
+   "tags": [
+    "ai",
+    "governance"
+   ]
+  },
+  {
+   "id": "2026-12-10-016",
+   "title": "Drone warfare belies Nvidia CEO’s claims that China’s military can’t use older chips",
+   "url": "https://www.defenseone.com/technology/2026/12/drone-warfare-belies-nvidia-ceos-claims-chinas-military-cant-use-older-chips/417694/",
+   "source": "Defense One",
+   "published": "2026-12-10T05:51:39.000Z",
+   "category": "global-security",
+   "summary": "Analysis contesting Nvidia's CEO claim that China's military cannot use older chips, pointing to drone warfare as evidence.",
+   "relevance": 2,
+   "tags": [
+    "export-controls",
+    "geopolitics"
+   ]
+  },
+  {
+   "id": "2026-12-10-017",
+   "title": "TensorFlow 2.22: What’s new and what breaks",
+   "url": "https://www.helpnetsecurity.com/2026/12/10/tensorflow-2-22-released/",
+   "source": "Help Net Security",
+   "published": "2026-12-10T05:50:25.000Z",
+   "category": "ai-security",
+   "summary": "TensorFlow 2.22 no longer installs TensorBoard by default, breaking tf.summary and Keras TensorBoard callbacks with ImportError until the package is installed separately.",
+   "relevance": 2,
+   "tags": [
+    "ai",
+    "dependencies"
+   ]
+  },
+  {
+   "id": "2026-12-10-018",
+   "title": "How Russia's war in Ukraine is changing life in Kaliningrad",
+   "url": "https://www.dw.com/en/how-russia-s-war-in-ukraine-is-changing-life-in-kaliningrad/a-80183619?maca=en-rss-en-world-4025-rdf",
+   "source": "DW World",
+   "published": "2026-12-10T05:46:00.000Z",
+   "category": "global-security",
+   "summary": "DW report on growing isolation, fear and economic hardship in Russia's Kaliningrad exclave since the full-scale invasion of Ukraine.",
+   "relevance": 2,
+   "tags": [
+    "russia",
+    "geopolitics"
+   ]
+  },
+  {
+   "id": "2026-12-10-019",
+   "title": "What part did ChatGPT play in Canadian mass shooting?",
+   "url": "https://www.dw.com/en/what-part-did-chatgpt-play-in-canadian-mass-shooting/a-80184856?maca=en-rss-en-world-4025-rdf",
+   "source": "DW World",
+   "published": "2026-12-10T05:43:00.000Z",
+   "category": "ai-security",
+   "summary": "Court-released chat logs indicate a shooter in a Canadian mass shooting used ChatGPT to plan the attack, renewing scrutiny of chatbot safeguards.",
+   "relevance": 2,
+   "tags": [
+    "ai",
+    "safety"
+   ]
+  },
+  {
+   "id": "2026-12-10-023",
+   "title": "Israeli parliament to vote on new government, pushing Netanyahu from office",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQOU9jSkxVakxGTjZZSmllRTRHSEpYcFNtZU1VTlc4d3VJSEVObURDenA1OV9lRUdwVm1EakYzRDFTZTRERUEtamdsNXV5LUY4dU9NWGVkLVhHOHpfZmtXRGJ3OUtzbUFCVlVGZ3p3dFB0dlZGem1jb0k4VlF4czJ3OENkQXhqLXdVLWhmTzFQc2FlcFVnY2k5d2ZqRFdjQlpCSkRzQ2VweWNRWFVyRTBmYUh0R0R4Y2JV?oc=5",
+   "source": "Reuters World (via Google News)",
+   "published": "2026-12-10T05:08:07.000Z",
+   "category": "global-security",
+   "summary": "Israel's parliament is set to vote on a new government that would remove Netanyahu from office.",
+   "relevance": 2,
+   "tags": [
+    "geopolitics"
+   ]
+  },
+  {
+   "id": "2026-12-10-032",
+   "title": "Nvidia slashes Huang's salary to $1 as chipmaker details mounting legal woes",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUDZCY2lJcjQ2ckh0RWRMaS1LZU1xSG5lX2JwQjk4VE1XWjk3WFNkNFREc2VTWHlrOXNNOW4zS3lMdG1IQmtTcEQtUTllX09CZHZLaHZJdHV4YlpaaHpSWHN6ZnBWd1VhZFloS25EVy1YVThfS09FbDFiMEJsSjU1bDFlRkhCUGZrSk5lZkRUZk5xeUFsVFhQRWNwcVo3bGJjWGM3emhlU0N0N3ktQlVnS0FXSWo5OFluMi1sc2EycUI?oc=5",
+   "source": "Reuters World (via Google News)",
+   "published": "2026-12-10T04:14:28.000Z",
+   "category": "global-security",
+   "summary": "Nvidia cut CEO Jensen Huang's salary to $1 while disclosing mounting legal exposure in a delayed filing.",
+   "relevance": 2,
+   "tags": [
+    "nvidia",
+    "governance"
+   ]
+  },
+  {
+   "id": "2026-12-10-033",
+   "title": "Colombia’s president says drone missed him but killed a woman",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/colombias-president-says-drone-missed-him-but-killed-a-woman?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-10T04:08:43.000Z",
+   "category": "global-security",
+   "summary": "Colombia's president says a drone attack missed his helicopter but killed a woman, which he called terrorism.",
+   "relevance": 2,
+   "tags": [
+    "drones",
+    "terrorism"
+   ]
+  },
+  {
+   "id": "2026-12-10-035",
+   "title": "Colombia president says he was targeted by drone strike",
+   "url": "https://www.dw.com/en/colombia-president-says-he-was-targeted-by-drone-strike/a-80186004?maca=en-rss-en-world-4025-rdf",
+   "source": "DW World",
+   "published": "2026-12-10T04:04:00.000Z",
+   "category": "global-security",
+   "summary": "DW coverage of the drone attack targeting Colombia's president in Pasto that killed one person; US Secretary of State voiced concern.",
+   "relevance": 2,
+   "tags": [
+    "drones",
+    "terrorism"
+   ]
+  },
+  {
+   "id": "2026-12-10-038",
+   "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
+   "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2026-12-10T03:59:52.000Z",
+   "category": "global-security",
+   "summary": "Nvidia cut its CEO's pay to $1 and warned of possible fines as investigations continue following an alleged China espionage scandal.",
+   "relevance": 2,
+   "tags": [
+    "nvidia",
+    "espionage"
+   ]
+  },
+  {
+   "id": "2026-12-10-041",
+   "title": "More kids on Instagram and TikTok than before Australia's social media ban, survey shows",
+   "url": "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2026-12-10T03:04:24.000Z",
+   "category": "global-security",
+   "summary": "A survey indicates more Australian children use most major social platforms than before the country's under-16 social media ban took effect.",
+   "relevance": 2,
+   "tags": [
+    "regulation",
+    "social-media"
+   ]
+  },
+  {
+   "id": "2026-12-10-042",
+   "title": "Global warming breaches 2C for first time in monthly record",
+   "url": "https://www.politico.eu/article/global-warming-breaches-2c-for-first-time-in-monthly-record/",
+   "source": "Politico Europe",
+   "published": "2026-12-10T03:01:00.000Z",
+   "category": "global-security",
+   "summary": "EU scientists report the first monthly record of global warming exceeding 2C, with November the hottest on record by a wide margin.",
+   "relevance": 2,
+   "tags": [
+    "climate"
+   ]
+  },
+  {
+   "id": "2026-12-10-063",
+   "title": "Nvidia Warns Investors of Potential Financial Fallout From Jensen Huang Scandal",
+   "url": "https://www.wired.com/story/nvidia-warns-of-coming-financial-hits-for-jensen-huang-scandal/",
+   "source": "Wired – AI",
+   "published": "2026-12-09T22:45:59.000Z",
+   "category": "ai-security",
+   "summary": "Nvidia's delayed earnings filing discloses government investigations into the Jensen Huang scandal and warns investors of potential financial fallout.",
+   "relevance": 2,
+   "tags": [
+    "nvidia",
+    "governance"
+   ]
+  },
+  {
+   "id": "2026-12-10-072",
+   "title": "OpenAI ‘Power Users’ Are Driving Up Water and Energy Use",
+   "url": "https://www.wired.com/story/openai-power-users-water-and-energy-use/",
+   "source": "Wired – AI",
+   "published": "2026-12-09T21:00:00.000Z",
+   "category": "ai-security",
+   "summary": "A new report estimates the water and energy footprint of individual AI queries, noting OpenAI power users drive consumption up while overall figures remain undisclosed.",
+   "relevance": 2,
+   "tags": [
+    "ai",
+    "sustainability"
+   ]
+  },
+  {
+   "id": "2026-12-10-077",
+   "title": "The Guy Behind Siri Wants to Make Online Shopping Less Scammy",
+   "url": "https://www.wired.com/story/the-internet-sucks-but-better-things-are-possible-maybe/",
+   "source": "Wired – AI",
+   "published": "2026-12-09T19:45:00.000Z",
+   "category": "ai-security",
+   "summary": "Profile of Tom Gruber's effort to make agentic online shopping safer as AI shopping agents proliferate this holiday season.",
+   "relevance": 2,
+   "tags": [
+    "ai",
+    "agents",
+    "fraud"
+   ]
+  }
+ ],
+ "radar": {
+  "since": "2026-12-09",
+  "generatedAt": "2026-12-10T06:47:30.835Z",
+  "total": 9,
+  "sources": [
+   {
+    "name": "CISA KEV",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+    "license": "CC0 1.0",
+    "key": "kev",
+    "ok": true,
+    "items": 6
+   },
+   {
+    "name": "Ethiack Zero",
+    "url": "https://zero.ethiack.com",
+    "license": "CC BY 4.0",
+    "key": "zero",
+    "ok": true,
+    "items": 5
+   },
+   {
+    "name": "ENISA EUVD",
+    "url": "https://euvd.enisa.europa.eu/",
+    "license": "ENISA terms",
+    "key": "euvd",
+    "ok": true,
+    "items": 6
+   },
+   {
+    "name": "FIRST EPSS",
+    "url": "https://www.first.org/epss/",
+    "license": "FIRST EPSS usage",
+    "key": "epss",
+    "ok": true,
+    "items": 3
+   }
+  ],
+  "items": [
+   {
+    "cve": "CVE-2026-142748",
+    "title": "Microsoft .NET Framework Code Injection Vulnerability",
+    "vendor": "Microsoft",
+    "product": ".NET Framework",
+    "summary": "Microsoft .NET Framework contains a code injection vulnerability in the ASP.NET dynamic compilation pipeline that allows an unauthenticated attacker to execute arbitrary code via a specially crafted HTTP request path processed by an affected application.",
+    "kevAdded": "2026-12-09",
+    "ransomware": false,
+    "euvdId": "EUVD-2026-149816",
+    "euvdExploited": "2026-12-09",
+    "cvss": 9.8,
+    "epss": 0.09176,
+    "epssPct": 0.95507,
+    "signals": [
+     "kev",
+     "euvd"
+    ],
+    "links": {
+     "cve": "https://www.cve.org/CVERecord?id=CVE-2026-142748",
+     "euvd": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-149816"
+    }
+   },
+   {
+    "cve": "CVE-2026-23871",
+    "title": "Meta Platforms WhatsApp Improper Input Validation Vulnerability",
+    "vendor": "Meta Platforms",
+    "product": "WhatsApp",
+    "summary": "Meta Platforms WhatsApp contains an improper input validation that could have caused a target's device to reveal its IP information to an attacker if an attacker sent media from an attacker-controlled URL when a crafted Click to WhatsApp ad-reply message was rendered and displayed in a message thread.",
+    "kevAdded": "2026-12-09",
+    "ransomware": false,
+    "euvdId": "EUVD-2026-131648",
+    "euvdExploited": "2026-12-09",
+    "cvss": 3.5,
+    "epss": 0.0048,
+    "epssPct": 0.43144,
+    "signals": [
+     "kev",
+     "euvd"
+    ],
+    "links": {
+     "cve": "https://www.cve.org/CVERecord?id=CVE-2026-23871",
+     "euvd": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-131648"
+    }
+   },
+   {
+    "cve": "CVE-2026-52910",
+    "title": "Linux Kernel BPF Reuseport Race Condition Vulnerability",
+    "vendor": "Linux",
+    "product": "Kernel",
+    "summary": "Linux Kernel contains a race condition in the BPF reuseport mechanism due to improper synchronization when a cBPF program is detached while existing readers may still access it. This condition can result in use-after-free and memory corruption. An attacker with local access may exploit the vulnerability to escalate pr…",
+    "kevAdded": "2026-12-09",
+    "ransomware": false,
+    "euvdId": "EUVD-2026-38034",
+    "euvdExploited": "2026-12-09",
+    "cvss": 7.8,
+    "epss": 0.00157,
+    "epssPct": 0.04979,
+    "signals": [
+     "kev",
+     "euvd"
+    ],
+    "links": {
+     "cve": "https://www.cve.org/CVERecord?id=CVE-2026-52910",
+     "euvd": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-38034"
+    }
+   },
+   {
+    "cve": "CVE-2026-145717",
+    "title": "F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') Vulnerability",
+    "vendor": "F5",
+    "product": "BIG-IP APM",
+    "summary": "F5 BIG-IP Access Policy Manager (APM) contains an improper neutralization of directives in dynamically evaluated code vulnerability when APM is provisioned and a Virtual Desktop Infrastructure (VDI) profile is configured. An unauthenticated remote attacker can send crafted requests that cause the Traffic Management Mi…",
+    "kevAdded": "2026-12-09",
+    "ransomware": false,
+    "euvdId": "EUVD-2026-151540",
+    "euvdExploited": "2026-12-09",
+    "cvss": 9.3,
+    "signals": [
+     "kev",
+     "euvd"
+    ],
+    "links": {
+     "cve": "https://www.cve.org/CVERecord?id=CVE-2026-145717",
+     "euvd": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-151540"
+    }
+   },
+   {
+    "cve": "CVE-2026-144435",
+    "title": "F5 AI Guardrails and Red Team Server-Side Request Forgery Vulnerability",
+    "vendor": "F5",
+    "product": "AI Guardrails and Red Team",
+    "summary": "F5 AI Guardrails and F5 AI Red Team contains a server-side request forgery vulnerability. When configured with the non-default CAI_MODERATOR_ALLOW_WORKFLOW_PRIVATE_URL setting enabled, an authenticated attacker with high-level administrative access may cause the affected system to send HTTP requests to services on the…",
+    "kevAdded": "2026-12-09",
+    "ransomware": false,
+    "euvdId": "EUVD-2026-151552",
+    "euvdExploited": "2026-12-09",
+    "cvss": 8.5,
+    "signals": [
+     "kev",
+     "euvd"
+    ],
+    "links": {
+     "cve": "https://www.cve.org/CVERecord?id=CVE-2026-144435",
+     "euvd": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-151552"
+    }
+   },
+   {
+    "cve": "CVE-2026-131530",
+    "title": "Cisco Secure Email Gateway Improper Neutralization of Directives in Dynamically Evaluated Code Vulnerability",
+    "vendor": "Cisco",
+    "product": "Secure Email Gateway",
+    "summary": "Cisco AsyncOS Software for Cisco Secure Email Gateway contains an improper neutralization of directives in dynamically evaluated code vulnerability in the Anti-Spam engine's email-header parsing logic. An unauthenticated remote attacker can send a crafted email containing arbitrary code in certain SMTP headers, which…",
+    "kevAdded": "2026-12-09",
+    "ransomware": false,
+    "euvdId": "EUVD-2026-151655",
+    "euvdExploited": "2026-12-09",
+    "cvss": 6.5,
+    "signals": [
+     "kev",
+     "euvd"
+    ],
+    "links": {
+     "cve": "https://www.cve.org/CVERecord?id=CVE-2026-131530",
+     "euvd": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-151655"
+    }
+   },
+   {
+    "cve": "CVE-2026-149209",
+    "title": "Missing authentication in kiwifs content routes",
+    "vendor": "kiwifs",
+    "product": "kiwifs",
+    "summary": "Affected kiwifs releases expose certain raw and generated-content routes without the normal authentication checks. An unauthenticated remote requester may retrieve or enumerate page and file content, including private material, when those routes are reachable.",
+    "zeroExploit": "2026-12-10",
+    "cvss": 8.7,
+    "mitigation": "Upgrade kiwifs to version 0.19.65 or later. Until upgraded, restrict network access to the affected service endpoints.",
+    "signals": [
+     "zero"
+    ],
+    "links": {
+     "cve": "https://www.cve.org/CVERecord?id=CVE-2026-149209",
+     "zero": "https://zero.ethiack.com/e/CVE-2026-149209"
+    }
+   },
+   {
+    "cve": "CVE-2026-149095",
+    "title": "Path traversal in YiShaAdmin file deletion endpoint",
+    "vendor": "liukuo362573",
+    "product": "YiShaAdmin",
+    "summary": "YiShaAdmin through version 3.1 has a path traversal issue in its file-deletion functionality. An unauthenticated remote attacker who can access the affected endpoint may delete arbitrary application files, potentially causing service disruption.",
+    "zeroExploit": "2026-12-09",
+    "cvss": 8.7,
+    "mitigation": "Disable or restrict network access to the affected file-deletion endpoint and require authentication and path validation before permitting deletions. Upgrade to a vendor-provided corrected release when one is published;…",
+    "signals": [
+     "zero"
+    ],
+    "links": {
+     "cve": "https://www.cve.org/CVERecord?id=CVE-2026-149095",
+     "zero": "https://zero.ethiack.com/e/CVE-2026-149095"
+    }
+   },
+   {
+    "cve": "CVE-2026-104071",
+    "title": "Unauthenticated file inclusion in SPIP ACS plugin",
+    "vendor": "SPIP Contrib",
+    "product": "ACS (Agence Composants SPIP)",
+    "summary": "SPIP sites using ACS releases before 4.3.7, or the 5.1.0 development release, are affected by an unauthenticated file inclusion flaw in the wrap action. A remote attacker able to reach that action may read server-local files or run code in the web server's context without logging in.",
+    "zeroExploit": "2026-12-09",
+    "cvss": 9.3,
+    "mitigation": "Upgrade ACS to version 4.3.7 or later, and do not deploy the affected 5.1.0 development release. Until updated, restrict unauthenticated access to the wrap action at the web server or reverse proxy.",
+    "signals": [
+     "zero"
+    ],
+    "links": {
+     "cve": "https://www.cve.org/CVERecord?id=CVE-2026-104071",
+     "zero": "https://zero.ethiack.com/e/CVE-2026-104071"
+    }
+   }
+  ]
+ }
+}
