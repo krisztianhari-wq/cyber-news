@@ -1,5 +1,6 @@
 import { defineConfig, type Plugin } from "vite";
 import react from "@vitejs/plugin-react";
+import { fileURLToPath } from "node:url";
 
 // Brand switch (see src/brand.ts): VITE_BRAND=yettel gives the Yettel title, favicon and palette hook;
 // anything else keeps index.html as written (sadrobot).
@@ -13,6 +14,7 @@ function brand(name: string | undefined): Plugin {
         .replace('<html lang="en">', '<html lang="en" data-brand="yettel">')
         .replace("<title>sadrobot Cyber Digest</title>", "<title>Yettel Cyber Digest</title>")
         .replace(/\s*<link rel="(icon|apple-touch-icon)"[^>]*>/g, "")
+        .replace(/\s*<script src="[^"]*\/theme-init\.js"><\/script>/, "")
         .replace("</title>", `</title>\n    <link rel="icon" href="${icon}" />`);
     },
   };
@@ -20,6 +22,7 @@ function brand(name: string | undefined): Plugin {
 
 export default defineConfig({
   plugins: [react(), brand(process.env.VITE_BRAND)],
+  resolve: { alias: { "@brand.css": fileURLToPath(new URL(process.env.VITE_BRAND === "yettel" ? "./src/yettel.css" : "./src/sadrobot.css", import.meta.url)) } },
   base: process.env.VITE_BASE ?? "/",
   build: { target: "es2022" },
 });

@@ -19,11 +19,11 @@ export function Logo({ fill = "#B4FF00", height = 22 }: { fill?: string; height?
     );
   }
   const base = import.meta.env.BASE_URL;
-  const size = Math.round(height * 1.6);
+  const size = Math.round(height * 1.4);
   return (
-    <span className="sr-logo" aria-label="sadrobot Daily" role="img">
-      <img src={`${base}sadrobot.png`} alt="" width={size} height={size} />
-      <span className="sr-word" style={{ fontSize: height }}>sadrobot <span>Daily</span></span>
+    <span className="sr-logo" aria-label="sadrobot Cyber Digest" role="img">
+      <img src={`${base}logo-512.png?v=5`} alt="" width={size} height={size} />
+      <span className="sr-word" style={{ fontSize: height * 0.8 }}>sadrobot</span>
     </span>
   );
 }
