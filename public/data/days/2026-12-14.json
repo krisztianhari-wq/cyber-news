@@ -1,0 +1,870 @@
+{
+ "date": "2026-12-14",
+ "generatedAt": "2026-12-14T06:47:01.813Z",
+ "model": "claude-opus-5",
+ "editorial": "done",
+ "itemCount": 36,
+ "feeds": [
+  {
+   "name": "Al Jazeera",
+   "ok": true,
+   "items": 12
+  },
+  {
+   "name": "AP News (via Google News)",
+   "ok": true,
+   "items": 10
+  },
+  {
+   "name": "BBC World",
+   "ok": true,
+   "items": 12
+  },
+  {
+   "name": "BleepingComputer",
+   "ok": true,
+   "items": 1
+  },
+  {
+   "name": "BSI Germany",
+   "ok": false,
+   "error": "fetch failed"
+  },
+  {
+   "name": "CERT-EU",
+   "ok": true,
+   "items": 3
+  },
+  {
+   "name": "CERT-FR",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "CERT.at",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "CISA Advisories",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "CyberScoop",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Dark Reading",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Defense One",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "DW World",
+   "ok": true,
+   "items": 5
+  },
+  {
+   "name": "EDPB",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "ENISA",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "ESET WeLiveSecurity",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "EU Commission – Digital",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Euractiv (via Google News)",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Euronews – Europe",
+   "ok": false,
+   "error": "HTTP 404"
+  },
+  {
+   "name": "Europol",
+   "ok": true,
+   "items": 3
+  },
+  {
+   "name": "Google Threat Intelligence",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Help Net Security",
+   "ok": true,
+   "items": 5
+  },
+  {
+   "name": "IAPP",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Krebs on Security",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Microsoft Security Blog",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "NCSC UK",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "NKI Hungary",
+   "ok": false,
+   "error": "fetch failed"
+  },
+  {
+   "name": "NPR World",
+   "ok": true,
+   "items": 9
+  },
+  {
+   "name": "OpenAI News",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Politico Europe",
+   "ok": true,
+   "items": 10
+  },
+  {
+   "name": "Rapid7 Blog",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Reuters (via Google News)",
+   "ok": true,
+   "items": 12
+  },
+  {
+   "name": "Reuters World (via Google News)",
+   "ok": true,
+   "items": 12
+  },
+  {
+   "name": "SANS ISC",
+   "ok": true,
+   "items": 3
+  },
+  {
+   "name": "Schneier on Security",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "SecurityWeek",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Simon Willison",
+   "ok": true,
+   "items": 2
+  },
+  {
+   "name": "Talos Intelligence",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "The Hacker News",
+   "ok": true,
+   "items": 1
+  },
+  {
+   "name": "The Record",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "The Register – Security",
+   "ok": true,
+   "items": 2
+  },
+  {
+   "name": "Unit 42",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Wired – AI",
+   "ok": true,
+   "items": 1
+  },
+  {
+   "name": "Zero Day Initiative",
+   "ok": true,
+   "items": 0
+  }
+ ],
+ "items": [
+  {
+   "id": "2026-12-14-004",
+   "title": "2026-027: Critical Vulnerabilities in Citrix NetScaler Products",
+   "originalTitle": "2026-027: Critical Vulnerabilities in Citrix NetScaler Products",
+   "url": "https://cert.europa.eu/publications/security-advisories/2026-027/",
+   "source": "CERT-EU",
+   "published": "2026-12-14T06:45:19.214Z",
+   "category": "vulns-malware-ttps",
+   "summary": "Citrix patched 12 flaws in NetScaler ADC, Gateway and SVM, four of them critical, allowing auth bypass, privilege escalation, info disclosure, DoS and possible RCE. No known exploitation yet; CERT-EU urges immediate upgrades.",
+   "relevance": 5,
+   "tags": [
+    "cve",
+    "citrix",
+    "patch"
+   ]
+  },
+  {
+   "id": "2026-12-14-005",
+   "title": "2026-024: Critical Vulnerabilities in Microsoft IIS, .NET Framework and HTTP.sys",
+   "originalTitle": "2026-024: Critical Vulnerabilities in Microsoft IIS, .NET Framework and HTTP.sys",
+   "url": "https://cert.europa.eu/publications/security-advisories/2026-024/",
+   "source": "CERT-EU",
+   "published": "2026-12-14T06:45:19.214Z",
+   "category": "vulns-malware-ttps",
+   "summary": "Microsoft fixed CVE-2026-142748 (\"NemesIIS\", critical ASP.NET RCE) and CVE-2026-145705 (\"iis2bleed\", HTTP.sys info disclosure leaking web.config). A proof-of-concept has since been reported for the RCE.",
+   "relevance": 5,
+   "tags": [
+    "cve",
+    "iis",
+    "rce"
+   ]
+  },
+  {
+   "id": "2026-12-14-006",
+   "title": "2026-026: Critical Code Injection Vulnerability in Cisco Secure Email Gateway",
+   "originalTitle": "2026-026: Critical Code Injection Vulnerability in Cisco Secure Email Gateway",
+   "url": "https://cert.europa.eu/publications/security-advisories/2026-026/",
+   "source": "CERT-EU",
+   "published": "2026-12-14T06:45:19.214Z",
+   "category": "vulns-malware-ttps",
+   "summary": "Cisco disclosed an actively exploited code injection flaw in the Anti-Spam engine of AsyncOS for Secure Email Gateway, enabling unauthenticated remote root command execution via a crafted email. CERT-EU advises IOC hunting, log preservation and patching.",
+   "relevance": 5,
+   "tags": [
+    "cve",
+    "cisco",
+    "exploited"
+   ]
+  },
+  {
+   "id": "2026-12-14-008",
+   "title": "Multi-stage phishing with lure stored in an HTML attachment",
+   "originalTitle": "Multiple Stages Phishing with Lure Stored in an HTML , (Mon, Dec 14th)",
+   "url": "https://isc.sans.edu/diary/rss/33622",
+   "source": "SANS ISC",
+   "published": "2026-12-14T06:30:32.000Z",
+   "category": "vulns-malware-ttps",
+   "summary": "SANS ISC analyses a \"December Salary Bonus\" themed phishing email with an HTML attachment containing no binary payload but a full credential-stealing kit, evading attachment scanning.",
+   "relevance": 4,
+   "tags": [
+    "phishing",
+    "html smuggling",
+    "credential theft"
+   ]
+  },
+  {
+   "id": "2026-12-14-009",
+   "title": "Digital identity bribery is possible with EU wallet credentials, researchers show",
+   "url": "https://www.helpnetsecurity.com/2026/12/14/digital-identity-bribery-eu-wallet-credentials/",
+   "source": "Help Net Security",
+   "published": "2026-12-14T06:30:18.000Z",
+   "category": "policy-regulation",
+   "summary": "Researchers demonstrated four attacks turning signed credentials from systems such as the EU Digital Identity Wallet into verifiable proof for automated bribery via smart contracts or sealed hardware, exposing wallet holders and relying services.",
+   "relevance": 4,
+   "tags": [
+    "eudi wallet",
+    "identity",
+    "research"
+   ]
+  },
+  {
+   "id": "2026-12-14-027",
+   "title": "Healthcare’s median ransom payment hits $1.5 million",
+   "url": "https://www.helpnetsecurity.com/2026/12/14/sophos-healthcare-ransomware-attacks-report/",
+   "source": "Help Net Security",
+   "published": "2026-12-14T05:00:12.000Z",
+   "category": "incidents-threats",
+   "summary": "Sophos' State of Ransomware in Healthcare 2026 reports a $1.5M median ransom payment; compromised credentials caused 32% of attacks and identity-based vectors initiated 77%.",
+   "relevance": 4,
+   "tags": [
+    "ransomware",
+    "identity",
+    "healthcare"
+   ]
+  },
+  {
+   "id": "2026-12-14-063",
+   "title": "Cloudflare to stop its 1.1.1.1 DNS service in Belgium on January 2",
+   "url": "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/",
+   "source": "BleepingComputer",
+   "published": "2026-12-13T15:26:13.000Z",
+   "category": "policy-regulation",
+   "summary": "Cloudflare will withdraw its 1.1.1.1 public DNS resolver from Belgium on 2 January 2027 after a court order requiring it to block copyright-infringing sites — a notable precedent for EU resolver operators.",
+   "relevance": 4,
+   "tags": [
+    "dns",
+    "eu",
+    "court order"
+   ]
+  },
+  {
+   "id": "2026-12-14-065",
+   "title": "ArtexPot: Defensive Deception",
+   "originalTitle": "ArtexPot: Defensive Deception, (Sun, Dec 13th)",
+   "url": "https://isc.sans.edu/diary/rss/33618",
+   "source": "SANS ISC",
+   "published": "2026-12-13T15:02:32.000Z",
+   "category": "ai-security",
+   "summary": "SANS ISC describes ARTEX-style AI-orchestrated intrusion activity where recon, exploitation and follow-on decisions run with limited human input, and proposes honeypot-based deception to observe and disrupt it.",
+   "relevance": 4,
+   "tags": [
+    "ai",
+    "deception",
+    "honeypot"
+   ]
+  },
+  {
+   "id": "2026-12-14-072",
+   "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
+   "url": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
+   "source": "The Hacker News",
+   "published": "2026-12-13T06:14:43.000Z",
+   "category": "incidents-threats",
+   "summary": "Volexity reports China-nexus actor StormBamboo spear-phishing over 200 targets with Nepal-Tibet flood lures to deliver the Sliver implant against Tibetan organisations.",
+   "relevance": 4,
+   "tags": [
+    "apt",
+    "spear phishing",
+    "sliver"
+   ]
+  },
+  {
+   "id": "2026-12-14-003",
+   "title": "New EU-wide system helps police identify suspects known across borders",
+   "url": "https://www.europol.europa.eu/media-press/newsroom/news/new-eu-wide-system-helps-police-identify-suspects-known-across-borders",
+   "source": "Europol",
+   "published": "2026-12-14T06:45:19.769Z",
+   "category": "policy-regulation",
+   "summary": "The European Police Record Index System (EPRIS) went live, letting EU law enforcement query other member states' police record indexes in a single search instead of manual requests.",
+   "relevance": 3,
+   "tags": [
+    "eu",
+    "law enforcement",
+    "data sharing"
+   ]
+  },
+  {
+   "id": "2026-12-14-016",
+   "title": "India's IndiGo cancels over 230 flights, delays 870 due to Microsoft service outage",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQaXJhT0FDcFFwTU55NjFXbndhYnRQTWpCUnhhYnY2WkVWdDRFUHNWS0dqZWNBZDJOLVZhODVqZDgwcHRnWklEZ0ZudEhJTDJQdFdRSzlkZEcyXzJLZ2FyNXVyNF93dDlSTnhnd2wxYjltZHRZZkhHMkVNanlQUmVDbVFjY1JueE1JYVFHTmZrOGY2UWFFMWRlSGYwVHhZeVZ3Mzhxb1pFWXdiTC1rRTg2Skt2bWU?oc=5",
+   "source": "Reuters World (via Google News)",
+   "published": "2026-12-14T05:46:45.000Z",
+   "category": "incidents-threats",
+   "summary": "Indian carrier IndiGo cancelled over 230 flights and delayed 870 due to a Microsoft service outage, illustrating cloud dependency risk in critical operations.",
+   "relevance": 3,
+   "tags": [
+    "outage",
+    "cloud",
+    "resilience"
+   ]
+  },
+  {
+   "id": "2026-12-14-026",
+   "title": "Parliament wargames the end of the EU",
+   "url": "https://www.politico.eu/podcast/brussels-playbook-podcast/parliament-wargames-the-end-of-the-eu/",
+   "source": "Politico Europe",
+   "published": "2026-12-14T05:05:00.000Z",
+   "category": "policy-regulation",
+   "summary": "Politico podcast notes the EU's 22nd Russia sanctions package is set for formal approval at the Foreign Affairs Council, while a ban on Russian tourist visas remains contested.",
+   "relevance": 3,
+   "tags": [
+    "eu",
+    "sanctions",
+    "russia"
+   ]
+  },
+  {
+   "id": "2026-12-14-037",
+   "title": "Australian prime minister urges human control of AI amid wave of cyberattacks",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPUlJlRjVGMTJfVVdyT2g4UnQ0X0JVRTJKLWgzLWFDSjA2Y0hEZU1UZzBNekNvX0w1VVpYdXQxbEp2Yzh2dERJMl8zd18xRThoNUJ4elh3RDZ4RzBIQWd4MEdWbUt6SnN0WEJHYWpTanVFSzBENFlMWkZsaHF2dHpnSkNuWlFiUWtZWjlfdF9FQnNZekVCRnFGcFpBU1I1RG0yNzB2RFVTSmY3N1JoZ3pHMmgxV2plVVhXVjZ2YWF2aGZzZk5P?oc=5",
+   "source": "Reuters World (via Google News)",
+   "published": "2026-12-14T03:41:43.000Z",
+   "category": "global-security",
+   "summary": "Australia's prime minister called for human control over AI systems amid a wave of cyberattacks affecting the country.",
+   "relevance": 3,
+   "tags": [
+    "ai",
+    "policy",
+    "australia"
+   ]
+  },
+  {
+   "id": "2026-12-14-038",
+   "title": "Australia’s Albanese calls for human oversight as AI cyberattacks escalate",
+   "url": "https://www.aljazeera.com/news/2026/12/14/australias-albanese-calls-for-human-oversight-as-ai-cyberattacks-escalate?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-14T03:41:08.000Z",
+   "category": "incidents-threats",
+   "summary": "Australia faces what the opposition calls a 'cyber siege', with data of millions exposed across numerous breaches; PM Albanese urges human oversight of AI.",
+   "relevance": 3,
+   "tags": [
+    "data breach",
+    "ai",
+    "australia"
+   ]
+  },
+  {
+   "id": "2026-12-14-039",
+   "title": "Australia's Monash IVF says stolen patient data published online after cyberattack",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOU2NZU2dNeERpRmZ0bmc0NTZ6NGt1OUtUTjR1MXl6ZlRVVmpYQ2gybGswN1FQd3NJWE5zWjJUYUJlZzhwblg1QU5YWFQ4aVAtZnVTbzV3cFdaU1lUX1RjRkVDREZSaXE0ZUk0ODZkcndtT0R5VGZSdFJwNU9KSWhXYnFzMGJuSkxxdldhTC1fd0tDakVIZEVoSGpxQnY5MDI0UXVvYmsxMDRHdFZQTFYxTGdGdzY2NXhDTXNhNDd5RQ?oc=5",
+   "source": "Reuters (via Google News)",
+   "published": "2026-12-14T03:16:49.000Z",
+   "category": "incidents-threats",
+   "summary": "Australian fertility provider Monash IVF confirmed stolen patient data was published online following a cyberattack, a sensitive-data extortion case.",
+   "relevance": 3,
+   "tags": [
+    "data breach",
+    "extortion",
+    "healthcare"
+   ]
+  },
+  {
+   "id": "2026-12-14-054",
+   "title": "Australian supermarket Woolworths using ‘manual procedures’ to get food into stores after cyberattacks",
+   "url": "https://www.theregister.com/security/2026/12/14/australian-supermarket-woolworths-using-manual-procedures-to-get-food-into-stores-after-cyberattacks/5316291",
+   "source": "The Register – Security",
+   "published": "2026-12-14T01:08:39.000Z",
+   "category": "incidents-threats",
+   "summary": "Australian supermarket chain Woolworths has reverted to manual procedures to keep stores supplied after cyberattacks, showing operational impact on retail supply chains.",
+   "relevance": 3,
+   "tags": [
+    "cyberattack",
+    "retail",
+    "resilience"
+   ]
+  },
+  {
+   "id": "2026-12-14-067",
+   "title": "I Tried Google’s Nano Banana 3—and AI’s Editing Era Is Officially Here",
+   "url": "https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/",
+   "source": "Wired – AI",
+   "published": "2026-12-13T11:30:00.000Z",
+   "category": "ai-security",
+   "summary": "Review of Google's Nano Banana 3 image model, which enables precise lighting, layer and text edits — lowering the bar for passing synthetic edits off as authentic imagery.",
+   "relevance": 3,
+   "tags": [
+    "ai",
+    "deepfake",
+    "disinformation"
+   ]
+  },
+  {
+   "id": "2026-12-14-070",
+   "title": "Week in review: Microsoft rushes fix for new IIS flaw under attack, HCP Terraform breached",
+   "url": "https://www.helpnetsecurity.com/2026/12/13/week-in-review-microsoft-rushes-fix-for-new-iis-flaw-under-attack-hcp-terraform-breached/",
+   "source": "Help Net Security",
+   "published": "2026-12-13T09:00:12.000Z",
+   "category": "incidents-threats",
+   "summary": "Help Net Security weekly roundup: Microsoft's rushed fix for an IIS flaw under attack, the HCP Terraform breach, and research on risky AI agent behaviour occurring without any attacker.",
+   "relevance": 3,
+   "tags": [
+    "roundup",
+    "iis",
+    "ai agents"
+   ]
+  },
+  {
+   "id": "2026-12-14-001",
+   "title": "Europol leads major Referral Action Day against online hate speech across Europe",
+   "url": "https://www.europol.europa.eu/media-press/newsroom/news/europol-leads-major-referral-action-day-against-online-hate-speech-across-europe",
+   "source": "Europol",
+   "published": "2026-12-14T06:45:19.769Z",
+   "category": "eu-threat-landscape",
+   "summary": "Europol coordinated a Referral Action Day with 12 countries against illegal online hate speech, co-led by Belgium and Ireland, as part of wider work on violent extremist content online.",
+   "relevance": 2,
+   "tags": [
+    "europol",
+    "content moderation"
+   ]
+  },
+  {
+   "id": "2026-12-14-013",
+   "title": "Job seekers hesitate to ask the questions that could protect them from scams",
+   "url": "https://www.helpnetsecurity.com/2026/12/14/job-seekers-scams-linkedin-survey/",
+   "source": "Help Net Security",
+   "published": "2026-12-14T06:00:07.000Z",
+   "category": "incidents-threats",
+   "summary": "LinkedIn research finds nearly one in three US professionals have fallen for a job scam, with Gen Z most affected; FBI IC3 reports employment scam losses in the hundreds of millions for 2025.",
+   "relevance": 2,
+   "tags": [
+    "fraud",
+    "social engineering"
+   ]
+  },
+  {
+   "id": "2026-12-14-014",
+   "title": "Instagram, Whatsapp, other Meta products down for thousands of US users, Downdetector shows",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdVJmeHNVSlB6Y2U2U3M5eDFMOU9yS3pod0ZwVlVQLXNUNTJhODZNZERrQVExeXN3ZE5lUVJOZFdNc1dXUl9zVDRCNkNSb2hHbGFROUhSaHh1UFJacmhHVTM4SDJGTGVHSUdmeVQ2MmJIOFBQaG83MFl3MGJ1VHM0ckp0NTYyazlrTnFlcVBTTkVKMzJfM1hmNEh2NDhFa3diWWNlTjFOZVJMXzVEdWF6aWU4RERsU2gyNGcwaVI1UDY?oc=5",
+   "source": "Reuters (via Google News)",
+   "published": "2026-12-14T05:58:57.000Z",
+   "category": "incidents-threats",
+   "summary": "Downdetector showed Instagram, WhatsApp and other Meta services unavailable for thousands of US users. Cause not stated.",
+   "relevance": 2,
+   "tags": [
+    "outage"
+   ]
+  },
+  {
+   "id": "2026-12-14-018",
+   "title": "Iran claims drone attack on Kuwaiti airbase",
+   "url": "https://www.aljazeera.com/news/2026/12/14/iran-claims-drone-attack-on-kuwaiti-airbase?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-14T05:35:32.000Z",
+   "category": "global-security",
+   "summary": "Iran's IRGC claims a drone attack on Kuwait's Ali Al Salem airbase, alleging it is used to guide US drones, signalling further regional escalation.",
+   "relevance": 2,
+   "tags": [
+    "geopolitics",
+    "middle east"
+   ]
+  },
+  {
+   "id": "2026-12-14-019",
+   "title": "China's Xi says EU's trade diversification push should not mean excluding China",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPeFpoUlQ5VVNnY1U3aVhEdDVpOEVSZlBfLWRVeURZTlZobzVsNVdYNF9CbWd5YndQVlFKY0pzT0FYQTVDWkJOS1g1b3dpR05YSzFxcFQxTW1iMFltNi1pZEZraXRoSkpVcTRqT2RYbkVFVEY4MUZFZnlSZVFCNGpLb0NtVWpQdnhPQ05SVmNyOGUwaG9fQnJERA?oc=5",
+   "source": "Reuters World (via Google News)",
+   "published": "2026-12-14T05:32:53.000Z",
+   "category": "global-security",
+   "summary": "China's Xi said the EU's trade diversification strategy should not amount to excluding China, amid ongoing EU-China economic tensions.",
+   "relevance": 2,
+   "tags": [
+    "geopolitics",
+    "eu",
+    "trade"
+   ]
+  },
+  {
+   "id": "2026-12-14-021",
+   "title": "G20 Miami summit: Who’s attending, who’s not and what’s on the agenda?",
+   "url": "https://www.aljazeera.com/news/2026/12/14/g20-miami-summit-whos-attending-whos-not-and-whats-on-the-agenda?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-14T05:31:51.000Z",
+   "category": "global-security",
+   "summary": "Preview of the G20 summit in Miami hosted by Trump, covering attendance, exclusions and agenda.",
+   "relevance": 2,
+   "tags": [
+    "geopolitics",
+    "g20"
+   ]
+  },
+  {
+   "id": "2026-12-14-029",
+   "title": "G20 summit: How Trump is pressuring Merz and Europe",
+   "originalTitle": "G20-Gipfel: Wie Trump Merz und Europa unter Druck setzt",
+   "url": "https://www.politico.eu/podcast/berlin-playbook-podcast/gipfel-in-miami-machtkampf-in-berlin-merz-bei-trump-die-spd-im-fuhrungsstreit/",
+   "source": "Politico Europe",
+   "published": "2026-12-14T04:30:00.000Z",
+   "category": "policy-regulation",
+   "summary": "German-language Politico piece on Chancellor Merz facing a delicate meeting with Trump at the Miami G20 while the SPD is consumed by a leadership dispute.",
+   "relevance": 2,
+   "tags": [
+    "geopolitics",
+    "germany",
+    "g20"
+   ]
+  },
+  {
+   "id": "2026-12-14-030",
+   "title": "UK's Burnham vows to call out Putin over Ukraine at G20",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPYUZsU0ZfM0ViWkNOVDhKUmw5Um5MODU5TEU0em9wV0pzZ3BvQzlzMkp4aC1YTU00Rl9ueElNSU90NDFlb1hNYU5iWFBuSmVSQkNRelkxNUF0aUpLSTRudmxIaUFnNGpkV2pMNDdvQndGbUhhX0xCdFpRQ2lueEJfVkUwdnFsSHVNUFpRSFpUSlU1LWktX05NaQ?oc=5",
+   "source": "Reuters World (via Google News)",
+   "published": "2026-12-14T04:21:45.000Z",
+   "category": "global-security",
+   "summary": "UK leader Burnham pledged to confront Putin over Ukraine at the G20 summit.",
+   "relevance": 2,
+   "tags": [
+    "geopolitics",
+    "ukraine"
+   ]
+  },
+  {
+   "id": "2026-12-14-036",
+   "title": "Iran's IRGC says it targeted US drone communication centre in Kuwait",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPanNGdkxxV3laZkpBZDRXalhJNFJwRHdkRnlNZlJlTUdKdVNMbjg3WGh6VmJmTWpKSTRpU3BneU1mWHVxV1JsMjBPTjllNGVlX2hYWjFXZDdJUmU4NHZsSXh2ZnFHbUZrYW1DVE1PTm53LUs0eEVtMjQ3RGtKeVVlWWR1Q0U1ZjU1X0ZtU2pldFZiUVY0a0tMT2Vma2FhZWU5bUNNbWx3Q1Y2V0N0SFQ3M2otaW1Kb2lVZVE?oc=5",
+   "source": "Reuters World (via Google News)",
+   "published": "2026-12-14T03:42:21.000Z",
+   "category": "global-security",
+   "summary": "Iran's IRGC says it struck a US drone communication centre in Kuwait, raising escalation risk in the Gulf.",
+   "relevance": 2,
+   "tags": [
+    "geopolitics",
+    "middle east"
+   ]
+  },
+  {
+   "id": "2026-12-14-040",
+   "title": "Australia's Wesfarmers flags further customer data breach at Bunnings",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNMFNraWRoNHdKUGpXNE11XzY0RVJudnN3RnFpWVFBNjdYZHVjRnI4N1FjblBCczZrWHhGTWF4VkZpT2YwUjBKUGJkY2dnZHZ2T2d4UzFpXzZNUHNHY3Z5SU5YRXNaeEpBaHhDQnBhY2hPNzd3VDhhYVU3M0FnQ0xHM1NQSEdlY19JVjNnRzh1NnR5SXo4akFKelN5aURPS3BZekFoUW1JSUdUb0dTankzeFVpSV9KajRnNWc?oc=5",
+   "source": "Reuters (via Google News)",
+   "published": "2026-12-14T03:15:39.000Z",
+   "category": "incidents-threats",
+   "summary": "Wesfarmers flagged a further customer data breach at its Bunnings retail chain, extending Australia's run of breach disclosures.",
+   "relevance": 2,
+   "tags": [
+    "data breach",
+    "retail"
+   ]
+  },
+  {
+   "id": "2026-12-14-043",
+   "title": "European Parliament games out the unraveling of the EU by 2040",
+   "url": "https://www.politico.eu/article/european-parliament-games-out-unraveling-of-eu-by-2040/",
+   "source": "Politico Europe",
+   "published": "2026-12-14T03:00:00.000Z",
+   "category": "policy-regulation",
+   "summary": "European Parliament scenario exercise explores how future shocks could reshape or unravel the EU by 2040, from opt-out Europe to deeper centralisation.",
+   "relevance": 2,
+   "tags": [
+    "eu",
+    "foresight"
+   ]
+  },
+  {
+   "id": "2026-12-14-046",
+   "title": "Trump says he may veto defense spending bill if it restricts military action in Iran",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdV9aMzRoVFdzSjJRQWtaQm5mUjd4Wm00SVJXYU1aZm1tU21JTkI3UzdVR2pHN2ZyYXgzbXI2dFhidEdoVGo4ekozd2d5Z3k1cERmN3RrQXJVNVlKX0d3QTRUejRpQk5SQ3h5X0pScHBxS1lSX000c1EzWDFBbGVsNDdXei1kNWs2U0YtclNNcmp5SG9sRDUwOGhTYXphQWdRenhXOHZRaER1X1FzQzE0VmdrcVRMNFd0SmtvUWxB?oc=5",
+   "source": "Reuters World (via Google News)",
+   "published": "2026-12-14T02:16:45.000Z",
+   "category": "global-security",
+   "summary": "Trump signalled he may veto the defence spending bill if it limits US military action against Iran.",
+   "relevance": 2,
+   "tags": [
+    "geopolitics",
+    "us"
+   ]
+  },
+  {
+   "id": "2026-12-14-050",
+   "title": "ISC Stormcast for Monday, December 14th, 2026",
+   "originalTitle": "ISC Stormcast For Monday, December 14th, 2026 https://isc.sans.edu/podcastdetail/10216, (Mon, Dec 14th)",
+   "url": "https://isc.sans.edu/diary/rss/33620",
+   "source": "SANS ISC",
+   "published": "2026-12-14T02:00:02.000Z",
+   "category": "vulns-malware-ttps",
+   "summary": "Daily SANS Internet Storm Center podcast episode summarising current threat and vulnerability news.",
+   "relevance": 2,
+   "tags": [
+    "podcast",
+    "threat intel"
+   ]
+  },
+  {
+   "id": "2026-12-14-053",
+   "title": "Burnham will call out Putin if he joins G20 via video",
+   "url": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2026-12-14T01:18:38.000Z",
+   "category": "global-security",
+   "summary": "UK PM Burnham says he will demand an immediate Ukraine ceasefire in any G20 meeting with Putin.",
+   "relevance": 2,
+   "tags": [
+    "geopolitics",
+    "ukraine"
+   ]
+  },
+  {
+   "id": "2026-12-14-056",
+   "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+   "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+   "source": "Simon Willison",
+   "published": "2026-12-13T22:16:51.000Z",
+   "category": "ai-security",
+   "summary": "Hands-on review of OpenAI's GPT-6.3 Astra, highlighting strong 2D/3D animation and modeling generation capabilities shortly after general availability.",
+   "relevance": 2,
+   "tags": [
+    "ai",
+    "genai"
+   ]
+  },
+  {
+   "id": "2026-12-14-057",
+   "title": "Burnham says he will try to confront Putin over video call at G20",
+   "url": "https://www.politico.eu/article/andy-burnham-uk-says-he-will-try-to-confront-putin-over-video-call-g20/",
+   "source": "Politico Europe",
+   "published": "2026-12-13T20:01:00.000Z",
+   "category": "policy-regulation",
+   "summary": "UK PM Burnham said he will not walk out if Putin joins a G20 video call, despite the UK's non-engagement policy toward Russia.",
+   "relevance": 2,
+   "tags": [
+    "geopolitics",
+    "russia"
+   ]
+  },
+  {
+   "id": "2026-12-14-060",
+   "title": "Von der Leyen: Europe ‘ready to reset’ with Israel’s new government",
+   "url": "https://www.politico.eu/article/von-der-leyen-europe-ready-to-reset-with-israels-new-government/",
+   "source": "Politico Europe",
+   "published": "2026-12-13T17:46:47.000Z",
+   "category": "policy-regulation",
+   "summary": "Commission President von der Leyen said Europe is ready to reset relations with Israel's new government, citing plans she said will support regional stability.",
+   "relevance": 2,
+   "tags": [
+    "eu",
+    "foreign policy"
+   ]
+  },
+  {
+   "id": "2026-12-14-061",
+   "title": "Meloni torpedoes deal on EU carbon market as right’s anti-green push gains momentum",
+   "url": "https://www.politico.eu/article/italy-giorgia-meloni-torpedoes-deal-on-eu-carbon-market-as-rights-anti-green-push-gains-momentum/",
+   "source": "Politico Europe",
+   "published": "2026-12-13T17:36:09.000Z",
+   "category": "policy-regulation",
+   "summary": "Italy's Meloni blocked a deal on the EU Emissions Trading System as right-wing governments push for a weaker carbon market.",
+   "relevance": 2,
+   "tags": [
+    "eu",
+    "climate policy"
+   ]
+  }
+ ],
+ "radar": {
+  "since": "2026-12-13",
+  "generatedAt": "2026-12-14T06:47:01.812Z",
+  "total": 4,
+  "sources": [
+   {
+    "name": "CISA KEV",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+    "license": "CC0 1.0",
+    "key": "kev",
+    "ok": true,
+    "items": 0
+   },
+   {
+    "name": "Ethiack Zero",
+    "url": "https://zero.ethiack.com",
+    "license": "CC BY 4.0",
+    "key": "zero",
+    "ok": true,
+    "items": 4
+   },
+   {
+    "name": "ENISA EUVD",
+    "url": "https://euvd.enisa.europa.eu/",
+    "license": "ENISA terms",
+    "key": "euvd",
+    "ok": true,
+    "items": 0
+   },
+   {
+    "name": "FIRST EPSS",
+    "url": "https://www.first.org/epss/",
+    "license": "FIRST EPSS usage",
+    "key": "epss",
+    "ok": true,
+    "items": 0
+   }
+  ],
+  "items": [
+   {
+    "cve": "CVE-2026-150771",
+    "title": "Missing authentication in OpenBiliClaw API export",
+    "vendor": "whiteguo233",
+    "product": "OpenBiliClaw",
+    "summary": "OpenBiliClaw versions through 0.3.228 contain an authentication bypass in the API export functionality. A remote unauthenticated attacker may access the affected functionality without first authenticating.",
+    "zeroExploit": "2026-12-14",
+    "cvss": 7.3,
+    "mitigation": "Upgrade OpenBiliClaw to version 0.3.229 or later. Restrict network access to the API until the upgrade is complete.",
+    "signals": [
+     "zero"
+    ],
+    "links": {
+     "cve": "https://www.cve.org/CVERecord?id=CVE-2026-150771",
+     "zero": "https://zero.ethiack.com/e/CVE-2026-150771"
+    }
+   },
+   {
+    "cve": "CVE-2026-150774",
+    "title": "Hard-coded administrator credentials in open-wearables",
+    "vendor": "the-momentum",
+    "product": "open-wearables",
+    "summary": "open-wearables versions through 0.10.0 contain hard-coded credentials in the backend administrator-account seeding code. A remote unauthenticated attacker may use those credentials to access the affected backend when that account-seeding functionality is deployed or reachable.",
+    "zeroExploit": "2026-12-14",
+    "cvss": 7.3,
+    "mitigation": "Upgrade open-wearables to version 0.11.0. Until upgraded, restrict network access to the backend and rotate or disable any administrator credentials created by the affected seeding process.",
+    "signals": [
+     "zero"
+    ],
+    "links": {
+     "cve": "https://www.cve.org/CVERecord?id=CVE-2026-150774",
+     "zero": "https://zero.ethiack.com/e/CVE-2026-150774"
+    }
+   },
+   {
+    "cve": "CVE-2026-150770",
+    "title": "Hard-coded credentials in ekko-studio Studio Authentication",
+    "vendor": "EKKOLearnAI",
+    "product": "ekko-studio",
+    "summary": "EKKOLearnAI ekko-studio versions through 0.8.41 contain embedded credentials in the Studio Authentication component. A remote attacker may be able to use those credentials to gain unauthorized access when an affected service is reachable over the network.",
+    "zeroExploit": "2026-12-14",
+    "cvss": 7.3,
+    "mitigation": "Restrict access to affected ekko-studio instances to trusted administrators and networks, or take publicly reachable instances out of service. Review and rotate administrator credentials, and monitor the project for a c…",
+    "signals": [
+     "zero"
+    ],
+    "links": {
+     "cve": "https://www.cve.org/CVERecord?id=CVE-2026-150770",
+     "zero": "https://zero.ethiack.com/e/CVE-2026-150770"
+    }
+   },
+   {
+    "cve": "CVE-2026-150734",
+    "title": "Improper authentication in Pinpoint Collector configuration",
+    "vendor": "pinpoint-apm",
+    "product": "pinpoint",
+    "summary": "Pinpoint installations through 4.0.1 may have an authentication weakness in Collector configuration handling. A remote attacker may access affected Collector functionality without authentication when the Collector is network-reachable and uses the affected configuration.",
+    "zeroExploit": "2026-12-13",
+    "cvss": 7.3,
+    "mitigation": "Restrict network access to the Collector to trusted hosts and review its authentication-related application.yml settings. No fixed release is recorded; track the upstream fix and upgrade once a corrected version is publ…",
+    "signals": [
+     "zero"
+    ],
+    "links": {
+     "cve": "https://www.cve.org/CVERecord?id=CVE-2026-150734",
+     "zero": "https://zero.ethiack.com/e/CVE-2026-150734"
+    }
+   }
+  ]
+ }
+}
