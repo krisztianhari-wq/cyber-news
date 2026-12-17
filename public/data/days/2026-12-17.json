@@ -1,0 +1,1140 @@
+{
+ "date": "2026-12-17",
+ "generatedAt": "2026-12-17T06:47:19.054Z",
+ "model": "claude-opus-5",
+ "editorial": "done",
+ "itemCount": 44,
+ "feeds": [
+  {
+   "name": "Al Jazeera",
+   "ok": true,
+   "items": 12
+  },
+  {
+   "name": "AP News (via Google News)",
+   "ok": true,
+   "items": 12
+  },
+  {
+   "name": "BBC World",
+   "ok": true,
+   "items": 12
+  },
+  {
+   "name": "BleepingComputer",
+   "ok": true,
+   "items": 12
+  },
+  {
+   "name": "BSI Germany",
+   "ok": false,
+   "error": "HTTP 403"
+  },
+  {
+   "name": "CERT-EU",
+   "ok": true,
+   "items": 3
+  },
+  {
+   "name": "CERT-FR",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "CERT.at",
+   "ok": true,
+   "items": 1
+  },
+  {
+   "name": "CISA Advisories",
+   "ok": true,
+   "items": 1
+  },
+  {
+   "name": "CyberScoop",
+   "ok": true,
+   "items": 5
+  },
+  {
+   "name": "Dark Reading",
+   "ok": true,
+   "items": 6
+  },
+  {
+   "name": "Defense One",
+   "ok": true,
+   "items": 3
+  },
+  {
+   "name": "DW World",
+   "ok": true,
+   "items": 7
+  },
+  {
+   "name": "EDPB",
+   "ok": true,
+   "items": 1
+  },
+  {
+   "name": "ENISA",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "ESET WeLiveSecurity",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "EU Commission – Digital",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Euractiv (via Google News)",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Euronews – Europe",
+   "ok": false,
+   "error": "HTTP 406"
+  },
+  {
+   "name": "Europol",
+   "ok": true,
+   "items": 3
+  },
+  {
+   "name": "Google Threat Intelligence",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Help Net Security",
+   "ok": true,
+   "items": 10
+  },
+  {
+   "name": "IAPP",
+   "ok": true,
+   "items": 2
+  },
+  {
+   "name": "Krebs on Security",
+   "ok": true,
+   "items": 1
+  },
+  {
+   "name": "Microsoft Security Blog",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "NCSC UK",
+   "ok": true,
+   "items": 1
+  },
+  {
+   "name": "NKI Hungary",
+   "ok": false,
+   "error": "fetch failed"
+  },
+  {
+   "name": "NPR World",
+   "ok": true,
+   "items": 5
+  },
+  {
+   "name": "OpenAI News",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Politico Europe",
+   "ok": true,
+   "items": 10
+  },
+  {
+   "name": "Rapid7 Blog",
+   "ok": true,
+   "items": 2
+  },
+  {
+   "name": "Reuters (via Google News)",
+   "ok": true,
+   "items": 12
+  },
+  {
+   "name": "Reuters World (via Google News)",
+   "ok": true,
+   "items": 12
+  },
+  {
+   "name": "SANS ISC",
+   "ok": true,
+   "items": 3
+  },
+  {
+   "name": "Schneier on Security",
+   "ok": true,
+   "items": 1
+  },
+  {
+   "name": "SecurityWeek",
+   "ok": true,
+   "items": 10
+  },
+  {
+   "name": "Simon Willison",
+   "ok": true,
+   "items": 5
+  },
+  {
+   "name": "Talos Intelligence",
+   "ok": true,
+   "items": 1
+  },
+  {
+   "name": "The Hacker News",
+   "ok": true,
+   "items": 12
+  },
+  {
+   "name": "The Record",
+   "ok": true,
+   "items": 5
+  },
+  {
+   "name": "The Register – Security",
+   "ok": true,
+   "items": 8
+  },
+  {
+   "name": "Unit 42",
+   "ok": true,
+   "items": 1
+  },
+  {
+   "name": "Wired – AI",
+   "ok": true,
+   "items": 3
+  },
+  {
+   "name": "Zero Day Initiative",
+   "ok": true,
+   "items": 1
+  }
+ ],
+ "items": [
+  {
+   "id": "2026-12-17-003",
+   "title": "2026-027: Critical Vulnerabilities in Citrix NetScaler Products",
+   "url": "https://cert.europa.eu/publications/security-advisories/2026-027/",
+   "source": "CERT-EU",
+   "published": "2026-12-17T06:45:20.522Z",
+   "category": "vulns-malware-ttps",
+   "summary": "Citrix patched 12 flaws in NetScaler ADC, Gateway and SVM, four critical, allowing auth bypass, privilege escalation, info disclosure, DoS and possible RCE. No known exploitation yet; CERT-EU urges immediate upgrades.",
+   "relevance": 5,
+   "tags": [
+    "citrix",
+    "cve",
+    "patch"
+   ]
+  },
+  {
+   "id": "2026-12-17-004",
+   "title": "2026-024: Critical Vulnerabilities in Microsoft IIS, .NET Framework and HTTP.sys",
+   "url": "https://cert.europa.eu/publications/security-advisories/2026-024/",
+   "source": "CERT-EU",
+   "published": "2026-12-17T06:45:20.522Z",
+   "category": "vulns-malware-ttps",
+   "summary": "Microsoft fixed CVE-2026-142748 (NemesIIS) RCE in ASP.NET/.NET Framework and CVE-2026-145705 (iis2bleed) info disclosure in HTTP.sys. A PoC has since appeared, raising exploitation risk for internet-facing IIS servers.",
+   "relevance": 5,
+   "tags": [
+    "cve",
+    "iis",
+    "microsoft"
+   ]
+  },
+  {
+   "id": "2026-12-17-005",
+   "title": "2026-026: Critical Code Injection Vulnerability in Cisco Secure Email Gateway",
+   "url": "https://cert.europa.eu/publications/security-advisories/2026-026/",
+   "source": "CERT-EU",
+   "published": "2026-12-17T06:45:20.522Z",
+   "category": "vulns-malware-ttps",
+   "summary": "Cisco disclosed a code injection flaw in the Anti-Spam engine of AsyncOS for Secure Email Gateway allowing unauthenticated root command execution via a crafted email. Cisco PSIRT confirms active exploitation.",
+   "relevance": 5,
+   "tags": [
+    "cisco",
+    "email",
+    "exploited"
+   ]
+  },
+  {
+   "id": "2026-12-17-008",
+   "title": "Ransomware group ‘Akira’ targeted in global operation",
+   "url": "https://www.europol.europa.eu/media-press/newsroom/news/ransomware-group-akira-targeted-in-global-operation",
+   "source": "Europol",
+   "published": "2026-12-17T06:45:20.298Z",
+   "category": "eu-threat-landscape",
+   "summary": "A coordinated law enforcement action across 12 countries, led with Europol/Eurojust support, targeted the Akira ransomware group linked to thousands of attacks on corporates, healthcare, education and government.",
+   "relevance": 5,
+   "tags": [
+    "ransomware",
+    "akira",
+    "takedown"
+   ]
+  },
+  {
+   "id": "2026-12-17-024",
+   "title": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
+   "source": "The Hacker News",
+   "published": "2026-12-17T05:16:22.000Z",
+   "category": "vulns-malware-ttps",
+   "summary": "Fortinet FortiWeb path traversal flaw CVE-2026-142383 (CVSS 9.8) is under active exploitation; attackers bypass authentication and plant admin backdoors that persist after patching.",
+   "relevance": 5,
+   "tags": [
+    "fortinet",
+    "exploited",
+    "backdoor"
+   ]
+  },
+  {
+   "id": "2026-12-17-058",
+   "title": "US Justice Department confirms cyberattack amid AI hacking wave",
+   "url": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
+   "source": "BleepingComputer",
+   "published": "2026-12-17T01:34:34.000Z",
+   "category": "incidents-threats",
+   "summary": "The US Department of Justice confirmed a breach of its emergency communications system, attributed to an AI-powered attack exploiting the critical NemesIIS IIS/.NET vulnerability.",
+   "relevance": 5,
+   "tags": [
+    "breach",
+    "nemesiis",
+    "ai"
+   ]
+  },
+  {
+   "id": "2026-12-17-074",
+   "title": "Daily summary - 16.12.2026 (CERT.at)",
+   "originalTitle": "Tageszusammenfassung - 16.12.2026",
+   "url": "https://www.cert.at/de/tagesberichte/2026/12/tagesberichte-16122026",
+   "source": "CERT.at",
+   "published": "2026-12-16T17:34:38.000Z",
+   "category": "eu-threat-landscape",
+   "summary": "CERT.at reports ESET found a worm spreading via the NemesIIS flaw on vulnerable IIS servers, and that Austria's state protection service was hit by AI-generated attacks targeting Microsoft technology flaws in early December.",
+   "relevance": 5,
+   "tags": [
+    "nemesiis",
+    "worm",
+    "austria"
+   ]
+  },
+  {
+   "id": "2026-12-17-075",
+   "title": "CVE-2026-131524, Critical RCE Vulnerability in Cisco ASA and FTD",
+   "url": "https://www.rapid7.com/blog/post/etr-cve-2026-131524-critical-rce-vulnerability-in-cisco-asa-and-ftd",
+   "source": "Rapid7 Blog",
+   "published": "2026-12-16T17:31:30.000Z",
+   "category": "vulns-malware-ttps",
+   "summary": "Cisco confirmed active exploitation of CVE-2026-131524, a CVSS 10.0 heap overflow in the VPN web server of Secure Firewall ASA and FTD allowing unauthenticated remote code execution via crafted HTTP requests.",
+   "relevance": 5,
+   "tags": [
+    "cisco",
+    "rce",
+    "exploited"
+   ]
+  },
+  {
+   "id": "2026-12-17-010",
+   "title": "What you type can leak when AI agents train on your device",
+   "url": "https://www.helpnetsecurity.com/2026/12/17/ai-agent-privacy-device/",
+   "source": "Help Net Security",
+   "published": "2026-12-17T06:30:47.000Z",
+   "category": "ai-security",
+   "summary": "University of Helsinki research shows on-device AI agents trained with federated learning can memorise typed user secrets, leaking sensitive input despite raw data never leaving the device.",
+   "relevance": 4,
+   "tags": [
+    "ai",
+    "privacy",
+    "research"
+   ]
+  },
+  {
+   "id": "2026-12-17-022",
+   "title": "Security advisories aren’t always the starting gun for exploitation",
+   "url": "https://www.helpnetsecurity.com/2026/12/17/fastly-vulnerability-exploitation-attempts-report/",
+   "source": "Help Net Security",
+   "published": "2026-12-17T05:30:41.000Z",
+   "category": "vulns-malware-ttps",
+   "summary": "Fastly's 2026 Threat Insights Report finds exploitation attempts can start within hours of disclosure, including probing 40 minutes after Atlassian technical details were published, and sometimes before vendor advisories.",
+   "relevance": 4,
+   "tags": [
+    "exploitation",
+    "report",
+    "patching"
+   ]
+  },
+  {
+   "id": "2026-12-17-041",
+   "title": "Redis recovering after attackers creamed creds, boosted backups",
+   "url": "https://www.theregister.com/security/2026/12/17/redis-recovering-after-attackers-creamed-creds-boosted-backups/5317186",
+   "source": "The Register – Security",
+   "published": "2026-12-17T03:56:04.000Z",
+   "category": "incidents-threats",
+   "summary": "Redis is recovering from an intrusion in which attackers stole credentials and accessed backups; the company says there is no evidence it escalated into a supply chain attack.",
+   "relevance": 4,
+   "tags": [
+    "breach",
+    "credentials",
+    "supplychain"
+   ]
+  },
+  {
+   "id": "2026-12-17-062",
+   "title": "The Future of OAuth Threats",
+   "url": "https://unit42.paloaltonetworks.com/future-of-oauth-threats/",
+   "source": "Unit 42",
+   "published": "2026-12-16T23:00:45.000Z",
+   "category": "vulns-malware-ttps",
+   "summary": "Unit 42 argues static OAuth tokens leave AI agents open to prompt-injection hijacking and proposes verifying execution intent in agentic workflows.",
+   "relevance": 4,
+   "tags": [
+    "oauth",
+    "promptinjection",
+    "ai"
+   ]
+  },
+  {
+   "id": "2026-12-17-073",
+   "title": "The Apple Security Update Review for December 2026",
+   "url": "https://www.thezdi.com/blog/2026/12/15/the-apple-security-update-review-for-december-2026",
+   "source": "Zero Day Initiative",
+   "published": "2026-12-16T17:43:38.000Z",
+   "category": "vulns-malware-ttps",
+   "summary": "Apple's December 2026 release fixes 347 unique CVEs across iOS, iPadOS, macOS, tvOS, watchOS, visionOS, Safari and Xcode; ZDI reviews severity as Apple publishes no ratings.",
+   "relevance": 4,
+   "tags": [
+    "apple",
+    "patch",
+    "cve"
+   ]
+  },
+  {
+   "id": "2026-12-17-081",
+   "title": "CISA Adds 22 Known Exploited Vulnerabilities to Catalog",
+   "url": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog",
+   "source": "CISA Advisories",
+   "published": "2026-12-16T12:00:00.000Z",
+   "category": "vulns-malware-ttps",
+   "summary": "CISA added 22 vulnerabilities to the KEV catalogue based on evidence of active exploitation, spanning Zyxel firewalls, Apple products, Apache Tomcat, Chromium, Liferay and Argo CD.",
+   "relevance": 4,
+   "tags": [
+    "kev",
+    "exploited",
+    "patching"
+   ]
+  },
+  {
+   "id": "2026-12-17-006",
+   "title": "Beyond money laundering: Europol exposes the financial architecture of organised crime",
+   "url": "https://www.europol.europa.eu/media-press/newsroom/news/beyond-money-laundering-europol-exposes-financial-architecture-of-organised-crime",
+   "source": "Europol",
+   "published": "2026-12-17T06:45:20.298Z",
+   "category": "eu-threat-landscape",
+   "summary": "Europol published its European Financial and Economic Crime Threat Assessment 2026, detailing how criminal networks exploit complex financial structures across the EU.",
+   "relevance": 3,
+   "tags": [
+    "europol",
+    "fraud",
+    "report"
+   ]
+  },
+  {
+   "id": "2026-12-17-014",
+   "title": "The real challenge isn’t the deadline, it’s knowing your exposure",
+   "url": "https://www.helpnetsecurity.com/2026/12/17/rapidfort-kev-exposure-management/",
+   "source": "Help Net Security",
+   "published": "2026-12-17T06:00:44.000Z",
+   "category": "vulns-malware-ttps",
+   "summary": "Commentary on CISA's KEV catalogue growing past 1,800 entries: the hard part is not the deadline but determining whether a vulnerable component is actually present, running and reachable.",
+   "relevance": 3,
+   "tags": [
+    "kev",
+    "vulnmgmt",
+    "exposure"
+   ]
+  },
+  {
+   "id": "2026-12-17-015",
+   "title": "UAE, Saudi Institutions Targeted by Hackers for Hire",
+   "url": "https://www.darkreading.com/cyberattacks-data-breaches/uae-saudi-institutions-hackers-hire",
+   "source": "Dark Reading",
+   "published": "2026-12-17T06:00:00.000Z",
+   "category": "incidents-threats",
+   "summary": "An unattributed hack-for-hire group is targeting UAE and Saudi institutions to collect intelligence on Gulf policy and investment strategy.",
+   "relevance": 3,
+   "tags": [
+    "espionage",
+    "hackforhire",
+    "apt"
+   ]
+  },
+  {
+   "id": "2026-12-17-023",
+   "title": "Australian grocery chain Woolworths won't reopen online shopping until 2027 after cyberattacks",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOUUU5N0ZtVmQ4b3JlNmFfdHlZcGxCeVQzNG4zWWdUMUxfNm9LOTFZZ1pxeHlfWWdlZlhaNk5TZlNSNmp6aExBZzA2aTBHVGJBS0FIaFBlUm5mVU9MbGM4NmFFOXEydUxJSXFFTnBNcXVkRWx5bXdncGhUYlZtQnZMRnRGX01DYlpkM050bzlZdVFLR2JaeTJRTXhzX0lHbEhyYXFGYUl1cDBESjBMa0F5em4xSWhDUEZRZWYtN3VoUHJkaHRBZ2c?oc=5",
+   "source": "AP News (via Google News)",
+   "published": "2026-12-17T05:17:00.000Z",
+   "category": "incidents-threats",
+   "summary": "Australian grocery chain Woolworths will keep online shopping offline until 2027 following cyberattacks, illustrating long recovery timelines for retail operations.",
+   "relevance": 3,
+   "tags": [
+    "retail",
+    "outage",
+    "incident"
+   ]
+  },
+  {
+   "id": "2026-12-17-035",
+   "title": "Google’s new test for AI agents: Don’t take their word for it",
+   "url": "https://www.helpnetsecurity.com/2026/12/17/google-ai-agent-testing/",
+   "source": "Help Net Security",
+   "published": "2026-12-17T04:40:24.000Z",
+   "category": "ai-security",
+   "summary": "Google's Gemini platform adds a public preview feature to run AI agents in isolated environments and verify both their process and resulting artefacts rather than trusting self-reported output.",
+   "relevance": 3,
+   "tags": [
+    "ai",
+    "agents",
+    "assurance"
+   ]
+  },
+  {
+   "id": "2026-12-17-038",
+   "title": "Anthropic halts work with AI data startup Mercor after cyberattack, Forbes reports",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNeUkzREEwLTZtc1RQSHZ4YkwyZktpWG5VWUdLUkNNSUJLQTFEZ1M0ellSYUNGaWppT0VvOG5aNk9heklkYnI0bTgyS3ItUEY1LUdtTnc4MjJMS210a2dzSDFPVDQ0RzdWbWRlV1RfbFF2RmRHQndBZjNaTk1idUxjRmN2UHBYampfb3NHX0FQRFBNQVBVYUI1RFo4aXJ5QW5mZU82N3NyNktVUHdvbmwxU1AwUGJLRkg0cFprXw?oc=5",
+   "source": "Reuters (via Google News)",
+   "published": "2026-12-17T04:18:08.000Z",
+   "category": "incidents-threats",
+   "summary": "Anthropic reportedly suspended work with AI data startup Mercor after a cyberattack, highlighting third-party risk in AI supply chains.",
+   "relevance": 3,
+   "tags": [
+    "supplychain",
+    "ai",
+    "breach"
+   ]
+  },
+  {
+   "id": "2026-12-17-045",
+   "title": "India and EU sign trade deal covering 2 billion people",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/india-and-eu-sign-trade-deal-covering-2-billion-people?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-17T03:35:09.000Z",
+   "category": "global-security",
+   "summary": "India and the EU signed a free trade agreement covering a market of two billion people.",
+   "relevance": 3,
+   "tags": [
+    "eu",
+    "trade"
+   ]
+  },
+  {
+   "id": "2026-12-17-056",
+   "title": "EU’s summit-lite leaves all the tough stuff for next year",
+   "url": "https://www.politico.eu/article/eu-summit-tough-stuff-next-year/",
+   "source": "Politico Europe",
+   "published": "2026-12-17T01:47:00.000Z",
+   "category": "policy-regulation",
+   "summary": "The shortened EU summit deferred Ukraine funding and the seven-year budget to 2027, while signalling progress on Kyiv's membership talks.",
+   "relevance": 3,
+   "tags": [
+    "eu",
+    "budget",
+    "ukraine"
+   ]
+  },
+  {
+   "id": "2026-12-17-063",
+   "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
+   "url": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
+   "source": "BleepingComputer",
+   "published": "2026-12-16T22:32:21.000Z",
+   "category": "incidents-threats",
+   "summary": "Swiss watchmaker OMEGA disclosed a breach in which attackers exploited a third-party component flaw to access customer personal data.",
+   "relevance": 3,
+   "tags": [
+    "breach",
+    "thirdparty",
+    "gdpr"
+   ]
+  },
+  {
+   "id": "2026-12-17-064",
+   "title": "Insurance Sector's Cybersecurity Challenges Spiral Amid Spate of Attacks",
+   "url": "https://www.darkreading.com/cyber-risk/insurance-sector-cybersecurity-challenges-attacks",
+   "source": "Dark Reading",
+   "published": "2026-12-16T22:23:17.000Z",
+   "category": "incidents-threats",
+   "summary": "Dark Reading reports a wave of attacks on insurers including Allstate and MetLife, with AI-enabled actors targeting large sensitive data stores and interconnected business ecosystems.",
+   "relevance": 3,
+   "tags": [
+    "insurance",
+    "ai",
+    "breach"
+   ]
+  },
+  {
+   "id": "2026-12-17-068",
+   "title": "Europe gets second chance to head off US chip curbs",
+   "url": "https://www.politico.eu/article/europe-gets-second-chance-to-head-off-us-chip-curbs/",
+   "source": "Politico Europe",
+   "published": "2026-12-16T20:56:11.000Z",
+   "category": "policy-regulation",
+   "summary": "Europe has won a reprieve on the US MATCH Act chip export restrictions but may lack the leverage in Washington to stop it, with implications for EU tech supply chains.",
+   "relevance": 3,
+   "tags": [
+    "chips",
+    "export",
+    "eu"
+   ]
+  },
+  {
+   "id": "2026-12-17-079",
+   "title": "Test AI Systems from msfconsole: Metasploit Meets NVIDIA garak",
+   "url": "https://www.rapid7.com/blog/post/ai-test-systems-from-metasploit-msfconsole-nvidia-garak",
+   "source": "Rapid7 Blog",
+   "published": "2026-12-16T14:00:00.000Z",
+   "category": "ai-security",
+   "summary": "Rapid7 released a Metasploit plugin integrating NVIDIA garak, letting testers probe discovered LLM endpoints and store results alongside other findings.",
+   "relevance": 3,
+   "tags": [
+    "ai",
+    "pentest",
+    "tooling"
+   ]
+  },
+  {
+   "id": "2026-12-17-082",
+   "title": "EDPB adopts opinion on processing of personal data about criminal offences and approves French DPA “GDPR processor” certification criteria as European data protection seal",
+   "url": "https://www.edpb.europa.eu/news/edpb-adopts-opinion-on-processing-of-personal-data-about-criminal-offences-and-approves-french_en",
+   "source": "EDPB",
+   "published": "2026-12-16T12:00:00.000Z",
+   "category": "policy-regulation",
+   "summary": "The EDPB adopted an Art.10 GDPR opinion on processing data about suspected criminal offences not yet subject to proceedings, and approved French DPA processor certification criteria as a European data protection seal.",
+   "relevance": 3,
+   "tags": [
+    "gdpr",
+    "edpb",
+    "privacy"
+   ]
+  },
+  {
+   "id": "2026-12-17-083",
+   "title": "Supporting the UK through the migration to post-quantum cryptography",
+   "url": "https://www.ncsc.gov.uk/blogs/supporting-the-uk-through-the-migration-to-post-quantum-cryptography",
+   "source": "NCSC UK",
+   "published": "2026-12-16T12:00:00.000Z",
+   "category": "policy-regulation",
+   "summary": "The NCSC UK set out how it will support organisations in renewing focus on post-quantum cryptography migration.",
+   "relevance": 3,
+   "tags": [
+    "pqc",
+    "crypto",
+    "ncsc"
+   ]
+  },
+  {
+   "id": "2026-12-17-001",
+   "title": "Election effects: How the 2026 midterms changed the US state attorneys general landscape",
+   "url": "https://iapp.org/news/a/election-effects-how-the-2026-midterms-changed-the-us-state-attorneys-general-landscape",
+   "source": "IAPP",
+   "published": "2026-12-17T06:45:20.532Z",
+   "category": "policy-regulation",
+   "summary": "IAPP analysis of how the 2026 US midterm elections reshaped the state attorneys general landscape, which drives US privacy enforcement.",
+   "relevance": 2,
+   "tags": [
+    "privacy",
+    "us",
+    "enforcement"
+   ]
+  },
+  {
+   "id": "2026-12-17-002",
+   "title": "Global trends in guidance for AI in the legal profession",
+   "url": "https://iapp.org/news/a/global-trends-in-guidance-for-ai-in-the-legal-profession",
+   "source": "IAPP",
+   "published": "2026-12-17T06:45:20.532Z",
+   "category": "policy-regulation",
+   "summary": "IAPP overview of emerging global guidance on the use of AI in the legal profession.",
+   "relevance": 2,
+   "tags": [
+    "ai",
+    "governance",
+    "legal"
+   ]
+  },
+  {
+   "id": "2026-12-17-011",
+   "title": "US Senate passes Chinese car ban through at least 2042",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSmhUZGZpa0ZtZDF5QkNKY04yTW1EWUxPRWVhMGdfYzVZOVMwQ195eU0za2poOVRRSXFSWUg3QmNwd004RkdkZl95dnlsUS14dkRBUVlWN0Y3V2ZvdnZIcGdlZ2ROVzhQTmtXRWhpUkZKWElNNXZzMjQwWjZxLVNjOEw4TmUzSDZaVllESFlJN3V2eDZyRHlkZg?oc=5",
+   "source": "Reuters World (via Google News)",
+   "published": "2026-12-17T06:13:47.000Z",
+   "category": "global-security",
+   "summary": "The US Senate passed a ban on Chinese cars running through at least 2042, deepening tech and supply-chain decoupling.",
+   "relevance": 2,
+   "tags": [
+    "supplychain",
+    "china",
+    "trade"
+   ]
+  },
+  {
+   "id": "2026-12-17-020",
+   "title": "Irregular Bags $200 Million at $1.5 Billion Valuation",
+   "url": "https://www.securityweek.com/irregular-bags-200-million-at-1-5-billion-valuation/",
+   "source": "SecurityWeek",
+   "published": "2026-12-17T05:31:30.000Z",
+   "category": "ai-security",
+   "summary": "AI security firm Irregular raised $200 million at a $1.5 billion valuation to expand research, engineering and compute capacity.",
+   "relevance": 2,
+   "tags": [
+    "ai",
+    "funding"
+   ]
+  },
+  {
+   "id": "2026-12-17-030",
+   "title": "California police recover $200m in stolen Nvidia chips in freeway chase",
+   "url": "https://www.aljazeera.com/news/2026/12/17/california-police-recover-200m-in-stolen-nvidia-chips-in-freeway-chase?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-17T05:01:19.000Z",
+   "category": "global-security",
+   "summary": "California police recovered $200m of stolen Nvidia chips after a freeway chase and are probing links to other thefts.",
+   "relevance": 2,
+   "tags": [
+    "supplychain",
+    "theft",
+    "hardware"
+   ]
+  },
+  {
+   "id": "2026-12-17-031",
+   "title": "You may be paying for a small business’s last hack",
+   "url": "https://www.helpnetsecurity.com/2026/12/17/itrc-small-business-cyberattacks/",
+   "source": "Help Net Security",
+   "published": "2026-12-17T05:00:26.000Z",
+   "category": "incidents-threats",
+   "summary": "ITRC survey of 556 US small business leaders finds 44% of breached firms raised prices to cover incident costs, a de facto 'cyber tax' passed to customers.",
+   "relevance": 2,
+   "tags": [
+    "sme",
+    "breachcost",
+    "survey"
+   ]
+  },
+  {
+   "id": "2026-12-17-034",
+   "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
+   "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2026-12-17T04:43:02.000Z",
+   "category": "global-security",
+   "summary": "Four Nepalese UN peacekeepers were killed by Israeli artillery fire in the Golan Heights; Israel says the hit was inadvertent.",
+   "relevance": 2,
+   "tags": [
+    "conflict"
+   ]
+  },
+  {
+   "id": "2026-12-17-037",
+   "title": "What is ‘AI for All’, South Korea’s free alternative to ChatGPT?",
+   "url": "https://www.aljazeera.com/news/2026/12/17/what-is-ai-for-all-south-koreas-free-alternative-to-chatgpt?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-17T04:29:46.000Z",
+   "category": "ai-security",
+   "summary": "South Korea is offering its population free national AI agents able to place calls and book tickets, a large-scale public AI deployment.",
+   "relevance": 2,
+   "tags": [
+    "ai",
+    "government"
+   ]
+  },
+  {
+   "id": "2026-12-17-044",
+   "title": "Security Council continues to be in deadlock over next UN chief",
+   "url": "https://www.dw.com/en/security-council-continues-to-be-in-deadlock-over-next-un-chief/a-80246496?maca=en-rss-en-world-4025-rdf",
+   "source": "DW World",
+   "published": "2026-12-17T03:41:00.000Z",
+   "category": "global-security",
+   "summary": "The UN Security Council again failed to agree on a successor to Secretary-General Guterres, who leaves in two weeks.",
+   "relevance": 2,
+   "tags": [
+    "un",
+    "geopolitics"
+   ]
+  },
+  {
+   "id": "2026-12-17-046",
+   "title": "House approves short-term extension of divisive national security surveillance measure",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQSFlqYTY4OTl1YmVJZkV3VGVHaEprWE1TNXVCUnFCOXd0YmlmOTRPZl91bGtldEZCV2YxZXNXQWRGeFk1QTVHSkZ1bll3bFdGSXEwU0Zjd3Izd0FxeWVPenZVNEFHVGEycUJYQVR4Tk0zX3BUZS1nY2hCaTVDZ0RLQ1RmcG16N2J3bTJzUXhTQQ?oc=5",
+   "source": "AP News (via Google News)",
+   "published": "2026-12-17T03:33:00.000Z",
+   "category": "policy-regulation",
+   "summary": "The US House approved a short-term extension of a contested national security surveillance authority.",
+   "relevance": 2,
+   "tags": [
+    "surveillance",
+    "us",
+    "policy"
+   ]
+  },
+  {
+   "id": "2026-12-17-049",
+   "title": "Poland’s veto war: Tusk makes high-risk gambit to bypass president",
+   "url": "https://www.politico.eu/article/poland-veto-war-tusk-makes-high-risk-gambit-to-bypass-president/",
+   "source": "Politico Europe",
+   "published": "2026-12-17T03:00:00.000Z",
+   "category": "policy-regulation",
+   "summary": "Polish PM Tusk is attempting to bypass presidential vetoes via a disputed court to push reforms before next year's election, raising rule-of-law questions.",
+   "relevance": 2,
+   "tags": [
+    "poland",
+    "ruleoflaw"
+   ]
+  },
+  {
+   "id": "2026-12-17-054",
+   "title": "More than 20 injured as Russian strikes batter southeastern Ukraine",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPV2xiNGpCVzFYZmZ4X1ZQZ012cjZpeXoxbVJqTWdPRHVTMlVaY0lkaG9tWGdQNXR2NUtfTzJXRmpoTTVoMEZNVTFaLXFZaDhNNS1yVVZjV044M2pUVUdOYkh4LW5aN1hXQWNlZmFKVGlIbDdpSE5kME54MEdpT3RtYlhqc1VpYzFVOUN0aWpzUkVxQjNJMGstZzFvcE9YRFVUUnVITjU5V09qZG1nOGFvNlZwQQ?oc=5",
+   "source": "Reuters World (via Google News)",
+   "published": "2026-12-17T02:41:08.000Z",
+   "category": "global-security",
+   "summary": "Russian strikes on southeastern Ukraine injured more than 20 people, continuing attacks on civilian areas.",
+   "relevance": 2,
+   "tags": [
+    "ukraine",
+    "conflict"
+   ]
+  },
+  {
+   "id": "2026-12-17-066",
+   "title": "EU leaders talk India and Ukraine as they swerve tough budget questions",
+   "url": "https://www.politico.eu/article/eu-leaders-summit-india-ukraine-swerve-tough-budget-questions/",
+   "source": "Politico Europe",
+   "published": "2026-12-16T22:08:16.000Z",
+   "category": "policy-regulation",
+   "summary": "EU leaders signed the India trade deal and discussed support for Ukraine while avoiding difficult budget decisions.",
+   "relevance": 2,
+   "tags": [
+    "eu",
+    "trade"
+   ]
+  },
+  {
+   "id": "2026-12-17-069",
+   "title": "My AI Agents Are Starting to Anticipate My Needs, and I’m Scared",
+   "url": "https://www.wired.com/story/my-ai-agents-are-anticipating-my-needs-help/",
+   "source": "Wired – AI",
+   "published": "2026-12-16T20:45:00.000Z",
+   "category": "ai-security",
+   "summary": "Wired opinion piece on increasingly proactive AI agents and the race to control them.",
+   "relevance": 2,
+   "tags": [
+    "ai",
+    "agents"
+   ]
+  },
+  {
+   "id": "2026-12-17-072",
+   "title": "Kaja Kallas’ Israel reset",
+   "url": "https://www.politico.eu/article/kaja-kallas-israel-reset/",
+   "source": "Politico Europe",
+   "published": "2026-12-16T17:44:03.000Z",
+   "category": "global-security",
+   "summary": "EU foreign policy chief Kaja Kallas' Middle East trip signals a recalibration of EU-Israel relations.",
+   "relevance": 2,
+   "tags": [
+    "eu",
+    "diplomacy"
+   ]
+  },
+  {
+   "id": "2026-12-17-080",
+   "title": "Hacking the Law",
+   "url": "https://www.schneier.com/blog/archives/2026/12/hacking-the-law.html",
+   "source": "Schneier on Security",
+   "published": "2026-12-16T12:02:57.000Z",
+   "category": "ai-security",
+   "summary": "Schneier discusses AI-assisted discovery of loopholes in US and 202 countries' tax law, with candidate findings verified by human experts.",
+   "relevance": 2,
+   "tags": [
+    "ai",
+    "research"
+   ]
+  }
+ ],
+ "radar": {
+  "since": "2026-12-16",
+  "generatedAt": "2026-12-17T06:47:19.053Z",
+  "total": 24,
+  "sources": [
+   {
+    "name": "CISA KEV",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+    "license": "CC0 1.0",
+    "key": "kev",
+    "ok": true,
+    "items": 22
+   },
+   {
+    "name": "Ethiack Zero",
+    "url": "https://zero.ethiack.com",
+    "license": "CC BY 4.0",
+    "key": "zero",
+    "ok": true,
+    "items": 2
+   },
+   {
+    "name": "ENISA EUVD",
+    "url": "https://euvd.enisa.europa.eu/",
+    "license": "ENISA terms",
+    "key": "euvd",
+    "ok": true,
+    "items": 3
+   },
+   {
+    "name": "FIRST EPSS",
+    "url": "https://www.first.org/epss/",
+    "license": "FIRST EPSS usage",
+    "key": "epss",
+    "ok": true,
+    "items": 22
+   }
+  ],
+  "items": [
+   {
+    "cve": "CVE-2026-145705",
+    "title": "Microsoft Windows Out-of-bounds Read Vulnerability",
+    "vendor": "Microsoft",
+    "product": "Windows",
+    "summary": "Microsoft Windows contains an out-of-bounds read vulnerability in HTTP.sys that allows an unauthenticated remote attacker to disclose sensitive memory by sending crafted HTTP requests.",
+    "kevAdded": "2026-12-16",
+    "ransomware": false,
+    "euvdId": "EUVD-2026-148868",
+    "euvdExploited": "2026-12-16",
+    "cvss": 7.5,
+    "epss": 0.76908,
+    "epssPct": 0.99562,
+    "signals": [
+     "kev",
+     "euvd"
+    ],
+    "links": {
+     "cve": "https://www.cve.org/CVERecord?id=CVE-2026-145705",
+     "euvd": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-148868"
+    }
+   },
+   {
+    "cve": "CVE-2026-142383",
+    "title": "Fortinet FortiWeb Path Traversal Vulnerability",
+    "vendor": "Fortinet",
+    "product": "FortiWeb",
+    "summary": "Fortinet FortiWeb contains a path traversal vulnerability in the GUI that may allow an unauthenticated remote attacker to bypass authentication and execute requests as an administrator.",
+    "kevAdded": "2026-12-16",
+    "ransomware": false,
+    "euvdId": "EUVD-2026-152097",
+    "euvdExploited": "2026-12-16",
+    "cvss": 9.8,
+    "epss": 0.02469,
+    "epssPct": 0.85287,
+    "signals": [
+     "kev",
+     "euvd"
+    ],
+    "links": {
+     "cve": "https://www.cve.org/CVERecord?id=CVE-2026-142383",
+     "euvd": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-152097"
+    }
+   },
+   {
+    "cve": "CVE-2026-120017",
+    "title": "SAP NetWeaver AS ABAP and ABAP Platform Improper Verification of Cryptographic Signature Vulnerability",
+    "vendor": "SAP",
+    "product": "NetWeaver AS ABAP and ABAP Platform",
+    "summary": "SAP NetWeaver AS ABAP and ABAP Platform contain an improper verification of cryptographic signature vulnerability that, under certain configurations, could allow an unauthenticated attacker to bypass authentication and impersonate users, including privileged accounts. Successful exploitation could result in full syste…",
+    "kevAdded": "2026-12-16",
+    "ransomware": false,
+    "euvdId": "EUVD-2026-120700",
+    "euvdExploited": "2026-12-16",
+    "cvss": 10,
+    "epss": 0.0044,
+    "epssPct": 0.39881,
+    "signals": [
+     "kev",
+     "euvd"
+    ],
+    "links": {
+     "cve": "https://www.cve.org/CVERecord?id=CVE-2026-120017",
+     "euvd": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-120700"
+    }
+   },
+   {
+    "cve": "CVE-2025-29927",
+    "title": "Vercel Next.js Improper Authorization Vulnerability",
+    "vendor": "Vercel",
+    "product": "Next.js",
+    "summary": "\"Vercel Next.js contains an improper authorization vulnerability that could allow an attacker to bypass authorization checks when an application relies on Next.js middleware to enforce them. This could allow unauthorized access to protected application resources.",
+    "kevAdded": "2026-12-16",
+    "ransomware": false,
+    "epss": 0.99225,
+    "epssPct": 0.99937,
+    "signals": [
+     "kev"
+    ],
+    "links": {
+     "cve": "https://www.cve.org/CVERecord?id=CVE-2025-29927"
+    }
+   },
+   {
+    "cve": "CVE-2025-4123",
+    "title": "Grafana Cross-Site Scripting and Open Redirect Vulnerability",
+    "vendor": "Grafana",
+    "product": "Grafana",
+    "summary": "Grafana contains a cross-site scripting involving client-side path traversal and an open redirect vulnerability where an attacker could redirect a user to a site hosting a malicious frontend plugin, resulting in arbitrary JavaScript execution in the user’s browser. If the Grafana Image Renderer plugin is installed, th…",
+    "kevAdded": "2026-12-16",
+    "ransomware": false,
+    "epss": 0.97396,
+    "epssPct": 0.99898,
+    "signals": [
+     "kev"
+    ],
+    "links": {
+     "cve": "https://www.cve.org/CVERecord?id=CVE-2025-4123"
+    }
+   },
+   {
+    "cve": "CVE-2022-0342",
+    "title": "Zyxel Multiple Firewalls Improper Authentication Vulnerability",
+    "vendor": "Zyxel",
+    "product": "Multiple Firewalls",
+    "summary": "Zyxel USG/ZyWALL, USG FLEX, ATP, VPN, and NSG series firewalls contain an improper authentication vulnerability in the CGI program due to a lack of a proper access control mechanism. An unauthenticated remote attacker could exploit this vulnerability to bypass web authentication and obtain administrative access to an…",
+    "kevAdded": "2026-12-16",
+    "ransomware": false,
+    "epss": 0.94874,
+    "epssPct": 0.99861,
+    "signals": [
+     "kev"
+    ],
+    "links": {
+     "cve": "https://www.cve.org/CVERecord?id=CVE-2022-0342"
+    }
+   },
+   {
+    "cve": "CVE-2023-45648",
+    "title": "Apache Tomcat Improper Input Validation Vulnerability",
+    "vendor": "Apache",
+    "product": "Tomcat",
+    "summary": "Apache Tomcat contains an improper input validation vulnerability in the parsing of HTTP trailer headers. An unauthenticated remote attacker can submit a specially crafted invalid trailer header that may cause Tomcat to treat a single request as multiple requests, potentially enabling HTTP request smuggling when Tomca…",
+    "kevAdded": "2026-12-16",
+    "ransomware": false,
+    "epss": 0.05883,
+    "epssPct": 0.93535,
+    "signals": [
+     "kev"
+    ],
+    "links": {
+     "cve": "https://www.cve.org/CVERecord?id=CVE-2023-45648"
+    }
+   },
+   {
+    "cve": "CVE-2025-4388",
+    "title": "Liferay Portal and DXP Cross-Site Scripting Vulnerability",
+    "vendor": "Liferay",
+    "product": "Portal and DXP",
+    "summary": "Liferay Portal and Liferay DXP contain a reflected cross-site scripting vulnerability in the Marketplace App Manager component that could allow an unauthenticated remote attacker to inject JavaScript that executes in a user’s browser.",
+    "kevAdded": "2026-12-16",
+    "ransomware": false,
+    "epss": 0.03895,
+    "epssPct": 0.90748,
+    "signals": [
+     "kev"
+    ],
+    "links": {
+     "cve": "https://www.cve.org/CVERecord?id=CVE-2025-4388"
+    }
+   },
+   {
+    "cve": "CVE-2024-38474",
+    "title": "Apache HTTP Server Improper Encoding or Escaping of Output Vulnerability",
+    "vendor": "Apache",
+    "product": "HTTP Server",
+    "summary": "Apache HTTP Server contains an improper encoding or escaping of output vulnerability in mod_rewrite that could allow an attacker to execute scripts in directories permitted by the server configuration but not directly reachable by a URL, or disclose the source of scripts intended to execute as CGI. Exploitability depe…",
+    "kevAdded": "2026-12-16",
+    "ransomware": false,
+    "epss": 0.02456,
+    "epssPct": 0.85204,
+    "signals": [
+     "kev"
+    ],
+    "links": {
+     "cve": "https://www.cve.org/CVERecord?id=CVE-2024-38474"
+    }
+   },
+   {
+    "cve": "CVE-2024-37152",
+    "title": "Argo Project Argo CD Improper Authentication Vulnerability",
+    "vendor": "Argo Project",
+    "product": "Argo CD",
+    "summary": "Argo CD contains an improper authentication vulnerability that could allow an unauthenticated attacker to access settings through the /api/v1/settings endpoint. The affected response hides other sensitive settings but exposes the passwordPattern setting.",
+    "kevAdded": "2026-12-16",
+    "ransomware": false,
+    "epss": 0.02348,
+    "epssPct": 0.84501,
+    "signals": [
+     "kev"
+    ],
+    "links": {
+     "cve": "https://www.cve.org/CVERecord?id=CVE-2024-37152"
+    }
+   },
+   {
+    "cve": "CVE-2025-54249",
+    "title": "Adobe Experience Manager Server-Side Request Forgery Vulnerability",
+    "vendor": "Adobe",
+    "product": "Experience Manager",
+    "summary": "Adobe Experience Manager contains a server-side request forgery vulnerability that could allow a low-privileged attacker to manipulate server-side requests, bypass security controls, and obtain unauthorized read access",
+    "kevAdded": "2026-12-16",
+    "ransomware": false,
+    "epss": 0.02248,
+    "epssPct": 0.83772,
+    "signals": [
+     "kev"
+    ],
+    "links": {
+     "cve": "https://www.cve.org/CVERecord?id=CVE-2025-54249"
+    }
+   },
+   {
+    "cve": "CVE-2022-32793",
+    "title": "Apple Multiple Products Out-of-Bounds Write Vulnerability",
+    "vendor": "Apple",
+    "product": "Multiple Products",
+    "summary": "Apple iOS, iPadOS, macOS, tvOS, and watchOS contain an out-of-bounds write vulnerability in the GPU Drivers component that may allow an application to disclose kernel memory.",
+    "kevAdded": "2026-12-16",
+    "ransomware": false,
+    "epss": 0.0119,
+    "epssPct": 0.69458,
+    "signals": [
+     "kev"
+    ],
+    "links": {
+     "cve": "https://www.cve.org/CVERecord?id=CVE-2022-32793"
+    }
+   }
+  ]
+ }
+}
