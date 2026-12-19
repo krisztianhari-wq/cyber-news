@@ -1,0 +1,1138 @@
+{
+ "date": "2026-12-19",
+ "generatedAt": "2026-12-19T06:47:22.458Z",
+ "model": "claude-opus-5",
+ "editorial": "done",
+ "itemCount": 46,
+ "feeds": [
+  {
+   "name": "Al Jazeera",
+   "ok": true,
+   "items": 12
+  },
+  {
+   "name": "AP News (via Google News)",
+   "ok": true,
+   "items": 12
+  },
+  {
+   "name": "BBC World",
+   "ok": true,
+   "items": 12
+  },
+  {
+   "name": "BleepingComputer",
+   "ok": true,
+   "items": 9
+  },
+  {
+   "name": "BSI Germany",
+   "ok": false,
+   "error": "HTTP 403"
+  },
+  {
+   "name": "CERT-EU",
+   "ok": false,
+   "error": "HTTP 502"
+  },
+  {
+   "name": "CERT-FR",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "CERT.at",
+   "ok": true,
+   "items": 1
+  },
+  {
+   "name": "CISA Advisories",
+   "ok": true,
+   "items": 1
+  },
+  {
+   "name": "CyberScoop",
+   "ok": true,
+   "items": 1
+  },
+  {
+   "name": "Dark Reading",
+   "ok": true,
+   "items": 4
+  },
+  {
+   "name": "Defense One",
+   "ok": true,
+   "items": 2
+  },
+  {
+   "name": "DW World",
+   "ok": true,
+   "items": 7
+  },
+  {
+   "name": "EDPB",
+   "ok": true,
+   "items": 1
+  },
+  {
+   "name": "ENISA",
+   "ok": true,
+   "items": 1
+  },
+  {
+   "name": "ESET WeLiveSecurity",
+   "ok": false,
+   "error": "fetch failed"
+  },
+  {
+   "name": "EU Commission – Digital",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Euractiv (via Google News)",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Euronews – Europe",
+   "ok": false,
+   "error": "HTTP 404"
+  },
+  {
+   "name": "Europol",
+   "ok": true,
+   "items": 3
+  },
+  {
+   "name": "Google Threat Intelligence",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Help Net Security",
+   "ok": true,
+   "items": 10
+  },
+  {
+   "name": "IAPP",
+   "ok": true,
+   "items": 1
+  },
+  {
+   "name": "Krebs on Security",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Microsoft Security Blog",
+   "ok": true,
+   "items": 2
+  },
+  {
+   "name": "NCSC UK",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "NKI Hungary",
+   "ok": false,
+   "error": "fetch failed"
+  },
+  {
+   "name": "NPR World",
+   "ok": true,
+   "items": 5
+  },
+  {
+   "name": "OpenAI News",
+   "ok": true,
+   "items": 3
+  },
+  {
+   "name": "Politico Europe",
+   "ok": true,
+   "items": 10
+  },
+  {
+   "name": "Rapid7 Blog",
+   "ok": true,
+   "items": 1
+  },
+  {
+   "name": "Reuters (via Google News)",
+   "ok": true,
+   "items": 12
+  },
+  {
+   "name": "Reuters World (via Google News)",
+   "ok": true,
+   "items": 12
+  },
+  {
+   "name": "SANS ISC",
+   "ok": true,
+   "items": 2
+  },
+  {
+   "name": "Schneier on Security",
+   "ok": true,
+   "items": 2
+  },
+  {
+   "name": "SecurityWeek",
+   "ok": true,
+   "items": 8
+  },
+  {
+   "name": "Simon Willison",
+   "ok": true,
+   "items": 7
+  },
+  {
+   "name": "Talos Intelligence",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "The Hacker News",
+   "ok": true,
+   "items": 12
+  },
+  {
+   "name": "The Record",
+   "ok": true,
+   "items": 5
+  },
+  {
+   "name": "The Register – Security",
+   "ok": true,
+   "items": 6
+  },
+  {
+   "name": "Unit 42",
+   "ok": true,
+   "items": 1
+  },
+  {
+   "name": "Wired – AI",
+   "ok": true,
+   "items": 4
+  },
+  {
+   "name": "Zero Day Initiative",
+   "ok": true,
+   "items": 0
+  }
+ ],
+ "items": [
+  {
+   "id": "2026-12-19-005",
+   "title": "Joint statement on the increased level of cyber threat activities across the Union",
+   "url": "https://www.enisa.europa.eu/news/joint-statement-on-the-increased-level-of-cyber-threat-activities-across-the-union",
+   "source": "ENISA",
+   "published": "2026-12-19T06:45:19.230Z",
+   "category": "policy-regulation",
+   "summary": "ENISA and partners issued a joint statement warning about an increased level of cyber threat activity across the European Union.",
+   "relevance": 5,
+   "tags": [
+    "enisa",
+    "eu",
+    "threat-level"
+   ]
+  },
+  {
+   "id": "2026-12-19-045",
+   "title": "Hackers Hit 2 Polish Energy Companies, Cause Disruption",
+   "url": "https://www.darkreading.com/cyberattacks-data-breaches/hackers-hit-2-polish-energy-companies-disruption",
+   "source": "Dark Reading",
+   "published": "2026-12-18T21:36:22.000Z",
+   "category": "eu-threat-landscape",
+   "summary": "Dark Reading analyses attacks that disrupted two Polish energy companies, with governments warning that critical infrastructure attacks will become more frequent.",
+   "relevance": 5,
+   "tags": [
+    "critical-infrastructure",
+    "poland",
+    "energy"
+   ]
+  },
+  {
+   "id": "2026-12-19-050",
+   "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
+   "url": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
+   "source": "BleepingComputer",
+   "published": "2026-12-18T20:12:09.000Z",
+   "category": "eu-threat-landscape",
+   "summary": "Polish energy majors Orlen and Tauron were hit by cyberattacks that disrupted operations including fuel station sales and may have compromised data.",
+   "relevance": 5,
+   "tags": [
+    "critical-infrastructure",
+    "poland",
+    "energy"
+   ]
+  },
+  {
+   "id": "2026-12-19-055",
+   "title": "Max-Severity Cisco, Barracuda Edge Device Flaws Under Attack",
+   "url": "https://www.darkreading.com/perimeter/max-severity-cisco-barracuda-edge-device-flaws-under-attack",
+   "source": "Dark Reading",
+   "published": "2026-12-18T18:38:26.000Z",
+   "category": "vulns-malware-ttps",
+   "summary": "Maximum-severity flaws in Cisco and Barracuda edge devices are being actively exploited and have been added to CISA's KEV catalog; patching or replacement is urged.",
+   "relevance": 5,
+   "tags": [
+    "cve",
+    "edge-devices",
+    "kev"
+   ]
+  },
+  {
+   "id": "2026-12-19-059",
+   "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
+   "source": "The Hacker News",
+   "published": "2026-12-18T17:44:35.000Z",
+   "category": "vulns-malware-ttps",
+   "summary": "Mitel confirmed active exploitation of eight MiCollab and MiVoice Business SVI vulnerabilities, including a critical command injection (CVE-2026-146888, CVSS 9.0). Highly relevant for telecom/UC estates.",
+   "relevance": 5,
+   "tags": [
+    "cve",
+    "mitel",
+    "exploitation"
+   ]
+  },
+  {
+   "id": "2026-12-19-077",
+   "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
+   "url": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog",
+   "source": "CISA Advisories",
+   "published": "2026-12-18T12:00:00.000Z",
+   "category": "vulns-malware-ttps",
+   "summary": "CISA added 10 actively exploited vulnerabilities to its KEV catalog, including five Mitel MiCollab/MiVoice flaws and Acronis Backup issues. Patch prioritisation required.",
+   "relevance": 5,
+   "tags": [
+    "kev",
+    "cve",
+    "patching"
+   ]
+  },
+  {
+   "id": "2026-12-19-052",
+   "title": "Side-channel attack could leak 1Password vault data to any site",
+   "url": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
+   "source": "BleepingComputer",
+   "published": "2026-12-18T19:54:51.000Z",
+   "category": "vulns-malware-ttps",
+   "summary": "A side-channel flaw in the 1Password browser extension's default configuration could leak names, email addresses and credit card data to any visited website while the vault is unlocked.",
+   "relevance": 4,
+   "tags": [
+    "vulnerability",
+    "password-manager",
+    "browser"
+   ]
+  },
+  {
+   "id": "2026-12-19-058",
+   "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
+   "url": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
+   "source": "The Hacker News",
+   "published": "2026-12-18T17:45:31.000Z",
+   "category": "vulns-malware-ttps",
+   "summary": "Elastic Security Labs documented SUOMIRAT, a new Rust-based backdoor with worming capability delivered via ClickFix lures on compromised WordPress sites and the KongTuke TDS.",
+   "relevance": 4,
+   "tags": [
+    "malware",
+    "clickfix",
+    "backdoor"
+   ]
+  },
+  {
+   "id": "2026-12-19-061",
+   "title": "EU lawmakers call on Commission to act after spyware targets 2 POLITICO journalists",
+   "url": "https://www.politico.eu/article/lawmakers-european-commission-spyware-politico-journalists/",
+   "source": "Politico Europe",
+   "published": "2026-12-18T17:39:54.000Z",
+   "category": "policy-regulation",
+   "summary": "MEPs urged the European Commission to act after spyware was found targeting two POLITICO journalists, calling it an attack on press freedom.",
+   "relevance": 4,
+   "tags": [
+    "spyware",
+    "eu",
+    "surveillance"
+   ]
+  },
+  {
+   "id": "2026-12-19-064",
+   "title": "Microsoft speeds up post-quantum encryption overhaul after NSA warning on AI threats",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOcFBRLVIyUTU5LVM5blZGWDUxNWpyUHFSQ3p0bmlMV2FWSFM2aDE4ZUlncjczRDM3dHN5TVhhREtDdnhlWm1vQ3ljcDdpVy1YNkdoWlIwTklReEV4RWx5U1hpclZQOGVTVVZhMTQ4RUoybHhTc2puTEhsZGc0TXdUNjdqYlY0djVnN08zTlJ3enhVV1dZdEt1UW9nendnbGtSSjRtbXZHSkpCR0V3M3gwT2dFOG9pWGlzakp5Yg?oc=5",
+   "source": "Reuters (via Google News)",
+   "published": "2026-12-18T17:10:31.000Z",
+   "category": "vulns-malware-ttps",
+   "summary": "Microsoft is accelerating its post-quantum encryption migration following an NSA warning about AI-related threats to cryptography.",
+   "relevance": 4,
+   "tags": [
+    "post-quantum",
+    "cryptography"
+   ]
+  },
+  {
+   "id": "2026-12-19-065",
+   "title": "Daily summary - 18 December 2026",
+   "originalTitle": "Tageszusammenfassung - 18.12.2026",
+   "url": "https://www.cert.at/de/tagesberichte/2026/12/tagesberichte-18122026",
+   "source": "CERT.at",
+   "published": "2026-12-18T17:01:45.000Z",
+   "category": "eu-threat-landscape",
+   "summary": "CERT.at's daily report highlights a Booking.com third-party breach exposing ID verification data and 1Password linking its November breach to a fake job interview.",
+   "relevance": 4,
+   "tags": [
+    "cert",
+    "data-breach",
+    "social-engineering"
+   ]
+  },
+  {
+   "id": "2026-12-19-072",
+   "title": "The Com’s Identity-Centric Extortion Operations Are Using Cloud-Enabled Lateral Movement",
+   "url": "https://unit42.paloaltonetworks.com/identity-extortion-cloud-lateral-movement/",
+   "source": "Unit 42",
+   "published": "2026-12-18T15:00:21.000Z",
+   "category": "vulns-malware-ttps",
+   "summary": "Unit 42 details how 'The Com'-affiliated extortion actors hijack enterprise identities for lateral movement across cloud environments, with detection guidance.",
+   "relevance": 4,
+   "tags": [
+    "identity",
+    "cloud",
+    "extortion"
+   ]
+  },
+  {
+   "id": "2026-12-19-002",
+   "title": "Beyond money laundering: Europol exposes the financial architecture of organised crime",
+   "url": "https://www.europol.europa.eu/media-press/newsroom/news/beyond-money-laundering-europol-exposes-financial-architecture-of-organised-crime",
+   "source": "Europol",
+   "published": "2026-12-19T06:45:20.309Z",
+   "category": "eu-threat-landscape",
+   "summary": "Europol published its European Financial and Economic Crime Threat Assessment 2026, describing how criminal networks exploit complex financial structures to sustain operations in the EU.",
+   "relevance": 3,
+   "tags": [
+    "europol",
+    "financial-crime",
+    "report"
+   ]
+  },
+  {
+   "id": "2026-12-19-011",
+   "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
+   "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2026-12-19T05:13:33.000Z",
+   "category": "global-security",
+   "summary": "Russia says Ukraine struck the bridge linking Russia to Crimea, briefly suspending train services; damage extent unclear.",
+   "relevance": 3,
+   "tags": [
+    "ukraine",
+    "russia",
+    "critical-infrastructure"
+   ]
+  },
+  {
+   "id": "2026-12-19-038",
+   "title": "Russia accuses Ukraine of Black Sea escalation",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOcjN1OGlNQktwY3hxZGJDUnJMX18taDU1ZVRIcHBoTjFDMDFVM1BCMlJTQk55QXktdzAtNmJCaGlKQTNlczlFR3lfS3NONnRUOHRiMXJfV1VqNjZlcEQwQWNlX000UGFJTy1VclQ1YXRVVnlUWUNRMm5MM3pXV1hxdWd3Z094VER0WUZMZlJn?oc=5",
+   "source": "Reuters World (via Google News)",
+   "published": "2026-12-19T00:33:43.000Z",
+   "category": "global-security",
+   "summary": "Russia accused Ukraine of escalating hostilities in the Black Sea, raising risk for regional shipping and undersea infrastructure.",
+   "relevance": 3,
+   "tags": [
+    "russia",
+    "ukraine",
+    "maritime"
+   ]
+  },
+  {
+   "id": "2026-12-19-041",
+   "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
+   "url": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
+   "source": "BleepingComputer",
+   "published": "2026-12-18T22:41:27.000Z",
+   "category": "incidents-threats",
+   "summary": "Quest Diagnostics confirmed that a breach disclosed in October exposed personal and medical data of roughly 2.45 million individuals.",
+   "relevance": 3,
+   "tags": [
+    "data-breach",
+    "healthcare"
+   ]
+  },
+  {
+   "id": "2026-12-19-042",
+   "title": "Customer data in 2 state health exchanges was exposed after cyberattack hit tech vendor",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTjBDQXNSaFJ3UXp2M0hibFNWaUJpenJ3aTR4dVdIcEtfMDl0QzJzb3ZHUFVveFFFVzhIbUlpWTU5ZWhsMHBPZ1FKVlpBdWZXeUQ4QlpiUmNXUUtBVXd4RFB4U0F5QUN6MGNaX3FrQTllSUlPUDBuNHpEYXhDQVozU01ndDVRRGZNUFdLVnJ4OWlRdjN5NjJQZ2d2QmoxUEhpM1k0RW9DaDhRSWtYTWptSmlnNXJMZw?oc=5",
+   "source": "AP News (via Google News)",
+   "published": "2026-12-18T22:04:00.000Z",
+   "category": "incidents-threats",
+   "summary": "A cyberattack on a technology vendor exposed customer data in two US state health insurance exchanges, another third-party supply-chain incident.",
+   "relevance": 3,
+   "tags": [
+    "third-party",
+    "data-breach"
+   ]
+  },
+  {
+   "id": "2026-12-19-047",
+   "title": "OpenAI says its researchers often can't tell what their AI tools decided, even on key choices",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPbFlZNE00UFc2SjI1TzlYTjkwMTVFeGJaSlcxZS1NcVNKQllmdDd5UUtOTkxuZk5JX1QwWi1PQ1lodkdwRHdxenhja05NaG5fRVFGSXlCZnk0dC1mZjQ3MWVFMHpucVYyVFZMVDBUdHBENGxuLW83Sjc1UDBGRWNUbnN0Qk1mdUxiXzh4amFFdFRFQXNxRkNtam5QakJNVlZMdThnMFRGTTR0R3dDaHROcU5WMTRCM3lGRDNna19QOUVBRjZqNHc?oc=5",
+   "source": "Reuters (via Google News)",
+   "published": "2026-12-18T21:13:51.000Z",
+   "category": "ai-security",
+   "summary": "Reuters reports OpenAI acknowledging that its researchers often cannot determine how their AI tools reached key decisions, highlighting explainability gaps relevant to AI governance.",
+   "relevance": 3,
+   "tags": [
+    "ai",
+    "governance",
+    "explainability"
+   ]
+  },
+  {
+   "id": "2026-12-19-048",
+   "title": "FreshBooks takes accounting platform offline after security threat",
+   "url": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
+   "source": "BleepingComputer",
+   "published": "2026-12-18T21:11:31.000Z",
+   "category": "incidents-threats",
+   "summary": "FreshBooks took its cloud accounting platform offline for over 24 hours after detecting a security threat, locking customers out of their accounts.",
+   "relevance": 3,
+   "tags": [
+    "saas",
+    "outage",
+    "incident"
+   ]
+  },
+  {
+   "id": "2026-12-19-056",
+   "title": "Italy passes social media bill for young teens, joining wave of countries banning access",
+   "url": "https://therecord.media/italy-social-media-ban-children",
+   "source": "The Record",
+   "published": "2026-12-18T18:32:00.000Z",
+   "category": "policy-regulation",
+   "summary": "Italy passed a bill restricting social media access for children aged 13 and under, joining Turkey, Australia, Indonesia and Malaysia in enacting such bans.",
+   "relevance": 3,
+   "tags": [
+    "regulation",
+    "age-verification",
+    "eu"
+   ]
+  },
+  {
+   "id": "2026-12-19-060",
+   "title": "EU can’t be ‘kept in the dark’ about AI risks, new finance watchdog boss warns",
+   "url": "https://www.politico.eu/article/eu-ai-risks-new-finance-watchdog-boss-warning/",
+   "source": "Politico Europe",
+   "published": "2026-12-18T17:42:50.000Z",
+   "category": "policy-regulation",
+   "summary": "The new head of the EU finance watchdog warned that regulators cannot be kept in the dark about AI risks and said claims of full preparedness would be an overstatement.",
+   "relevance": 3,
+   "tags": [
+    "ai",
+    "eu",
+    "regulation"
+   ]
+  },
+  {
+   "id": "2026-12-19-066",
+   "title": "Accelerating the transition to stronger cryptography",
+   "url": "https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/",
+   "source": "Microsoft Security Blog",
+   "published": "2026-12-18T17:00:00.000Z",
+   "category": "vulns-malware-ttps",
+   "summary": "Microsoft outlines the industry-wide transition to post-quantum cryptography and what organisations should prepare for.",
+   "relevance": 3,
+   "tags": [
+    "post-quantum",
+    "cryptography"
+   ]
+  },
+  {
+   "id": "2026-12-19-067",
+   "title": "MDASH helps teams strengthen cryptography in source code",
+   "url": "https://www.microsoft.com/en-us/security/blog/2026/12/18/mdash-helps-teams-strengthen-cryptography-in-source-code/",
+   "source": "Microsoft Security Blog",
+   "published": "2026-12-18T17:00:00.000Z",
+   "category": "vulns-malware-ttps",
+   "summary": "Microsoft introduces cryptographic detection in MDASH to help teams inventory crypto use in source code and plan the post-quantum transition.",
+   "relevance": 3,
+   "tags": [
+    "post-quantum",
+    "appsec",
+    "tooling"
+   ]
+  },
+  {
+   "id": "2026-12-19-069",
+   "title": "A Kill Switch for AI Chips Is a Security Nightmare",
+   "url": "https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/",
+   "source": "Wired – AI",
+   "published": "2026-12-18T16:00:00.000Z",
+   "category": "ai-security",
+   "summary": "WIRED reports on a proposed US mandate to remotely disable AI chips entering blacklisted territories; security experts and Nvidia warn it would create a dangerous attack surface.",
+   "relevance": 3,
+   "tags": [
+    "ai",
+    "hardware",
+    "export-controls"
+   ]
+  },
+  {
+   "id": "2026-12-19-075",
+   "title": "AI Used to Recover Shredded Documents",
+   "url": "https://www.schneier.com/blog/archives/2026/12/ai-used-to-recover-shredded-documents.html",
+   "source": "Schneier on Security",
+   "published": "2026-12-18T12:01:55.000Z",
+   "category": "ai-security",
+   "summary": "Schneier highlights widely available AI tooling that reconstructed cross-cut shredded documents from overhead scans in about 20 minutes, challenging assumptions about physical document destruction.",
+   "relevance": 3,
+   "tags": [
+    "ai",
+    "data-destruction"
+   ]
+  },
+  {
+   "id": "2026-12-19-079",
+   "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+   "url": "https://openai.com/index/human-oversight-of-ai-research",
+   "source": "OpenAI News",
+   "published": "2026-12-18T11:30:00.000Z",
+   "category": "ai-security",
+   "summary": "OpenAI published research measuring human oversight of agent-mediated AI research, tracking which experiment-design decisions Codex makes and how often researchers notice.",
+   "relevance": 3,
+   "tags": [
+    "ai",
+    "agents",
+    "oversight"
+   ]
+  },
+  {
+   "id": "2026-12-19-090",
+   "title": "Proactive Leadership Communication as Part of Incident Management, (Fri, Dec 18th)",
+   "url": "https://isc.sans.edu/diary/rss/33636",
+   "source": "SANS ISC",
+   "published": "2026-12-18T01:04:20.000Z",
+   "category": "vulns-malware-ttps",
+   "summary": "SANS ISC diary on proactive leadership communication during incident management, recommending getting ahead of executive 'are we vulnerable?' questions when a major flaw hits the news.",
+   "relevance": 3,
+   "tags": [
+    "incident-response",
+    "governance"
+   ]
+  },
+  {
+   "id": "2026-12-19-001",
+   "title": "How Europe tracks down its wanted fugitives",
+   "url": "https://www.europol.europa.eu/media-press/newsroom/news/how-europe-tracks-down-its-wanted-fugitives",
+   "source": "Europol",
+   "published": "2026-12-19T06:45:20.309Z",
+   "category": "eu-threat-landscape",
+   "summary": "Europol reports that the ENFAST network arrested 30 fugitives wanted for serious crimes between September and November 2026 in a coordinated action involving six European countries.",
+   "relevance": 2,
+   "tags": [
+    "europol",
+    "law-enforcement"
+   ]
+  },
+  {
+   "id": "2026-12-19-004",
+   "title": "Notes from the IAPP Canada: New Lawful Access Act sparks concerns over rejected safeguards",
+   "url": "https://iapp.org/news/a/notes-from-the-iapp-canada-new-lawful-access-act-sparks-concerns-over-rejected-safeguards",
+   "source": "IAPP",
+   "published": "2026-12-19T06:45:20.254Z",
+   "category": "policy-regulation",
+   "summary": "IAPP reports that Canada's new Lawful Access Act raises privacy concerns after proposed safeguards were rejected during the legislative process.",
+   "relevance": 2,
+   "tags": [
+    "privacy",
+    "lawful-access"
+   ]
+  },
+  {
+   "id": "2026-12-19-012",
+   "title": "Trump presses South Korea on trade gap, troop costs at summit",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWmJ2V1Nsel9BWjA2cVo5VmliaXVQcHltejFsUFpNVWtrRndsY1BFcWJlOGsxUnJ2VWZmSjR5RUVzakhVanhGR19tU2RQLXU3a3dxZnlFRGRmZFFDcmlPUW52UmxZYkhRNXQ2c0tVWTc5UWp0OE04Ukhtaml3a21RZU11Z2FGU1JxU3JwYi1mMTlXZ1J1UXNtMVB1RmRtTUhtR3RyWm9Bb3I1U3F5cmpGVDRPb3dqWV9s?oc=5",
+   "source": "Reuters World (via Google News)",
+   "published": "2026-12-19T05:12:23.000Z",
+   "category": "global-security",
+   "summary": "At a summit, President Trump pressed South Korea on the bilateral trade gap and the cost of US troop deployments.",
+   "relevance": 2,
+   "tags": [
+    "geopolitics",
+    "trade"
+   ]
+  },
+  {
+   "id": "2026-12-19-020",
+   "title": "Luigi Mangione gets more than 35 years in prison in the killing of UnitedHealthcare's Brian Thompson",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNV9lX3NQZFhmcF9RY1Exa1JTNGNManZvZ1FzTG9QYllNb09LZmFONDNTSnJNcEVTZ0pWY29sekFObF9oUHZtaU5FVTJmZkVKRXVFMlFsUFdIdXFmYVhCQnRCajM4eEkwS2pXNVRxMmF0cUJCb2doblNiQ01oUHJYLU1EbUpoQkU2ZXh1ZEZVN2ZkVVd0ZktPT1llX2xINXM3bm9WSENkalJzdw?oc=5",
+   "source": "AP News (via Google News)",
+   "published": "2026-12-19T03:46:00.000Z",
+   "category": "global-security",
+   "summary": "Luigi Mangione was sentenced to more than 35 years for killing UnitedHealthcare CEO Brian Thompson, a case relevant to executive protection discussions.",
+   "relevance": 2,
+   "tags": [
+    "executive-protection",
+    "legal"
+   ]
+  },
+  {
+   "id": "2026-12-19-022",
+   "title": "UN to appoint caretaker leader after failing to pick new secretary-general",
+   "url": "https://www.aljazeera.com/news/2026/12/19/un-to-appoint-caretaker-leader-after-failing-to-pick-new-secretary-general?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-19T03:28:14.000Z",
+   "category": "global-security",
+   "summary": "Diplomats say Catherine Pollard is being put forward as interim UN chief after member states failed to select a new secretary-general before Guterres's term ends.",
+   "relevance": 2,
+   "tags": [
+    "un",
+    "geopolitics"
+   ]
+  },
+  {
+   "id": "2026-12-19-024",
+   "title": "Japan approves major defence spending boost in response to 'strong sense of crisis'",
+   "url": "https://www.bbc.co.uk/news/articles/c804w4evprzko?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2026-12-19T03:10:23.000Z",
+   "category": "global-security",
+   "summary": "Japan approved a major defence spending increase, naming China its greatest strategic challenge; Beijing accused Tokyo of threatening regional peace.",
+   "relevance": 2,
+   "tags": [
+    "defence",
+    "geopolitics"
+   ]
+  },
+  {
+   "id": "2026-12-19-026",
+   "title": "Japan warns of possible major earthquake after magnitude 7.4 quake off Hokkaido",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZUJLRUJBMGhwZjBOWmFLZTQ5dWt6aUs1alRLMWprcmw1ekJjd2pEMGZaYkZvUkNVRG5XVTE3VnZPRV8tUWRCY2pndmpoY2ZUMkVod0g2dUFycHAxYzdyNlNHSi1lMU1mWXVTYWRGcks1OHEwZ2ctbTJlNG42OWlEZUZMTTBvU2RzZTdweElrdm5GUQ?oc=5",
+   "source": "AP News (via Google News)",
+   "published": "2026-12-19T02:59:00.000Z",
+   "category": "global-security",
+   "summary": "Japan warned of a possible larger earthquake after a magnitude 7.4 quake struck off Hokkaido; relevant for business continuity planning in the region.",
+   "relevance": 2,
+   "tags": [
+    "disaster",
+    "continuity"
+   ]
+  },
+  {
+   "id": "2026-12-19-029",
+   "title": "FAA imposes ground stop at Los Angeles airport over radar outage",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObnNoTTIwRVhPZjQyOHlRblFrejU1M2dQem92VGg4NkhlLWZlQk5HXzhtQ0JJMWFtdHRKS2U3V3BZemRNNWNpbU5YTC1sWFV2Z3A3aTNyemhOYVYwLTFtWGU0SUtoc1lab1BzUldMQ1U0eVhsNC15ZzlJWlZTdHE5cVZ4U21Udkh6eGRhazhOS3FiZGpNY1RRdDY3Q3VOejBQYXVucHoyZlREZw?oc=5",
+   "source": "Reuters World (via Google News)",
+   "published": "2026-12-19T02:34:43.000Z",
+   "category": "global-security",
+   "summary": "The FAA ordered a ground stop at Los Angeles airport following a radar outage, underlining the operational impact of critical system failures.",
+   "relevance": 2,
+   "tags": [
+    "aviation",
+    "outage"
+   ]
+  },
+  {
+   "id": "2026-12-19-030",
+   "title": "Second Google engineer resigns publicly amid AI concerns",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSEV6S1R2Z2RSN2lOME56c3pYVUtNZ1o3VE5JRHYyV0JickZiYlN2a1kyOGV0ZFVNVDVnT0VRc21OY3ZieXlTd1d3dW1WUXNXLXJxazNXMXZJbkZOLXd5ajljS24yOVlyTmZKc1c5NW5WR3kzVmdnQkthTktIQVZzeHZYVHhRY1FBd3dBMHdldVNqQzhhcTRuVHowRjJvbWh6ak54cE9oY0ktOENy?oc=5",
+   "source": "AP News (via Google News)",
+   "published": "2026-12-19T01:56:00.000Z",
+   "category": "ai-security",
+   "summary": "A second Google engineer publicly resigned citing concerns about the company's AI work, signalling continued internal dissent over AI safety.",
+   "relevance": 2,
+   "tags": [
+    "ai",
+    "governance"
+   ]
+  },
+  {
+   "id": "2026-12-19-036",
+   "title": "Trump says Bessent, Lutnick 'straightened out' China chip export dispute",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQT19zenVkeE9YMUZDWk1oXy1VVWphQTAwYmd4Q0tJblpFUm1JellkNE9mX3FjenNsZ1haajRCUDRFbENNWXptbVpPcHVVa0hISmxlN2dGZzdZM0NpQ3JhOTNVWGI1U3NfYkZmZDVZV09INWJiOWJlUUZpWVQ4bV9KNGx0RTFGUlo5a0VRaUEzanp5YVd4UTdaRVFWSHJlTlB4REg5UE9INk1JOHZuOHJaZWFJd0o?oc=5",
+   "source": "Reuters World (via Google News)",
+   "published": "2026-12-19T00:34:13.000Z",
+   "category": "global-security",
+   "summary": "President Trump said US officials have resolved the chip export dispute with China, a development relevant to semiconductor supply chains.",
+   "relevance": 2,
+   "tags": [
+    "export-controls",
+    "semiconductors"
+   ]
+  },
+  {
+   "id": "2026-12-19-037",
+   "title": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
+   "url": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2026-12-19T00:33:50.000Z",
+   "category": "incidents-threats",
+   "summary": "Unsealed court records in a shooting at Rihanna's LA home allege the suspect used ChatGPT to help plan the attack, another data point on AI misuse in violent crime.",
+   "relevance": 2,
+   "tags": [
+    "ai",
+    "misuse"
+   ]
+  },
+  {
+   "id": "2026-12-19-040",
+   "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+   "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2026-12-18T23:54:54.000Z",
+   "category": "global-security",
+   "summary": "Coverage of the sentencing of Luigi Mangione to over 35 years for the targeted killing of a healthcare CEO.",
+   "relevance": 2,
+   "tags": [
+    "executive-protection",
+    "legal"
+   ]
+  },
+  {
+   "id": "2026-12-19-044",
+   "title": "AMP says third-party breach exposed data of nearly 4,950 individuals",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWDBIdGpzeW9qNGdVZjhiS1E2UHgwMVlqQkpiQUdvNHBqX0tqWHJjd0FqcnN3Qk5KZ1czZHNCS3Z2cDRVaWlOSUhkUTcyd3ZEYzEtNkZtUERKQzZGYm1MRE1jSURQSktRajJOcVJwSl9jaEtuM3BBektnWTNWdUtaOVNtZzZwTzZnNjEzMHJtYl9KV1lHOHZqN0FSRy1HSDlLYkt6S3FnckstUGVRSU1TbFRTc3kySkI4?oc=5",
+   "source": "Reuters (via Google News)",
+   "published": "2026-12-18T21:41:28.000Z",
+   "category": "incidents-threats",
+   "summary": "Australian financial firm AMP disclosed that a third-party breach exposed data of nearly 4,950 individuals.",
+   "relevance": 2,
+   "tags": [
+    "third-party",
+    "data-breach"
+   ]
+  },
+  {
+   "id": "2026-12-19-049",
+   "title": "France passes 2027 budget, but specter of financial crisis remains",
+   "url": "https://www.politico.eu/article/france-passes-2027-budget-but-specter-of-financial-crisis-remains/",
+   "source": "Politico Europe",
+   "published": "2026-12-18T20:29:27.000Z",
+   "category": "policy-regulation",
+   "summary": "France passed its 2027 budget, easing immediate fiscal pressure but leaving the risk of a financial crisis ahead of the presidential election.",
+   "relevance": 2,
+   "tags": [
+    "eu",
+    "economy"
+   ]
+  },
+  {
+   "id": "2026-12-19-057",
+   "title": "Five charged with selling US security clearances to fed jobseekers for as much as $3,500 a pop",
+   "url": "https://www.theregister.com/security/2026/12/18/five-charged-with-selling-us-security-clearances-to-fed-jobseekers-for-as-much-as-3500-a-pop/5317773",
+   "source": "The Register – Security",
+   "published": "2026-12-18T18:06:04.000Z",
+   "category": "incidents-threats",
+   "summary": "Five people were charged with selling US security clearances to federal jobseekers for up to $3,500; around 240 buyers allegedly used them for government work, including at the Pentagon.",
+   "relevance": 2,
+   "tags": [
+    "insider-threat",
+    "fraud"
+   ]
+  },
+  {
+   "id": "2026-12-19-074",
+   "title": "German states approve step toward possible ban of far-right AfD",
+   "url": "https://www.politico.eu/article/german-states-approve-step-toward-a-possible-ban-of-far-right-afd-intensifying-long-running-debate/",
+   "source": "Politico Europe",
+   "published": "2026-12-18T12:25:32.000Z",
+   "category": "policy-regulation",
+   "summary": "German federal states approved a step toward examining a possible ban of the far-right AfD party, a move contested even among its opponents.",
+   "relevance": 2,
+   "tags": [
+    "germany",
+    "politics"
+   ]
+  },
+  {
+   "id": "2026-12-19-078",
+   "title": "End of year message from EDPB Chair Anu Talus",
+   "url": "https://www.edpb.europa.eu/news/end-of-year-message-from-edpb-chair-anu-talus_en",
+   "source": "EDPB",
+   "published": "2026-12-18T12:00:00.000Z",
+   "category": "policy-regulation",
+   "summary": "EDPB Chair Anu Talus's year-end message stresses the link between competitiveness, innovation and fundamental rights, and continued work on GDPR enforcement.",
+   "relevance": 2,
+   "tags": [
+    "gdpr",
+    "edpb",
+    "privacy"
+   ]
+  },
+  {
+   "id": "2026-12-19-085",
+   "title": "Introducing GPT-Live-1.2 with full-duplex video",
+   "url": "https://openai.com/index/introducing-gpt-live-1-2",
+   "source": "OpenAI News",
+   "published": "2026-12-18T08:00:00.000Z",
+   "category": "ai-security",
+   "summary": "OpenAI launched GPT-Live-1.2 with full-duplex video in ChatGPT and the API, enabling real-time visual and audio interaction; relevant to deepfake and data-exposure risk assessments.",
+   "relevance": 2,
+   "tags": [
+    "ai",
+    "genai"
+   ]
+  },
+  {
+   "id": "2026-12-19-087",
+   "title": "EU’s palm oil suppliers face human rights and deforestation complaints as new rules loom",
+   "url": "https://www.politico.eu/article/eu-palm-oil-human-rights-deforestation-complaints-new-rules/",
+   "source": "Politico Europe",
+   "published": "2026-12-18T05:00:00.000Z",
+   "category": "policy-regulation",
+   "summary": "Politico reports that EU palm oil suppliers face human rights and deforestation complaints as new EU due diligence rules take effect.",
+   "relevance": 2,
+   "tags": [
+    "eu",
+    "supply-chain",
+    "compliance"
+   ]
+  }
+ ],
+ "radar": {
+  "since": "2026-12-18",
+  "generatedAt": "2026-12-19T06:47:22.458Z",
+  "total": 15,
+  "sources": [
+   {
+    "name": "CISA KEV",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+    "license": "CC0 1.0",
+    "key": "kev",
+    "ok": true,
+    "items": 10
+   },
+   {
+    "name": "Ethiack Zero",
+    "url": "https://zero.ethiack.com",
+    "license": "CC BY 4.0",
+    "key": "zero",
+    "ok": true,
+    "items": 6
+   },
+   {
+    "name": "ENISA EUVD",
+    "url": "https://euvd.enisa.europa.eu/",
+    "license": "ENISA terms",
+    "key": "euvd",
+    "ok": true,
+    "items": 2
+   },
+   {
+    "name": "FIRST EPSS",
+    "url": "https://www.first.org/epss/",
+    "license": "FIRST EPSS usage",
+    "key": "epss",
+    "ok": true,
+    "items": 2
+   }
+  ],
+  "items": [
+   {
+    "cve": "CVE-2026-152079",
+    "title": "Acronis Backup OS Command Injection Vulnerability",
+    "vendor": "Acronis",
+    "product": "Acronis Backup",
+    "summary": "Acronis Backup plugin for cPanel & WHM contains an OS command injection vulnerability that allows for local privilege escalation.",
+    "kevAdded": "2026-12-18",
+    "ransomware": false,
+    "euvdId": "EUVD-2026-159858",
+    "euvdExploited": "2026-12-18",
+    "cvss": 8.8,
+    "epss": 0.00818,
+    "epssPct": 0.59009,
+    "signals": [
+     "kev",
+     "euvd"
+    ],
+    "links": {
+     "cve": "https://www.cve.org/CVERecord?id=CVE-2026-152079",
+     "euvd": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-159858"
+    }
+   },
+   {
+    "cve": "CVE-2026-152070",
+    "title": "Acronis Backup Improper Authorization Vulnerability",
+    "vendor": "Acronis",
+    "product": "Acronis Backup",
+    "summary": "Acronis Backup plugin for cPanel & WHM contains an improper authorization vulnerability in the system log collectioon that allows for local privilege escalation.",
+    "kevAdded": "2026-12-18",
+    "ransomware": false,
+    "euvdId": "EUVD-2026-159863",
+    "euvdExploited": "2026-12-18",
+    "cvss": 8.8,
+    "epss": 0.0014,
+    "epssPct": 0.03416,
+    "signals": [
+     "kev",
+     "euvd"
+    ],
+    "links": {
+     "cve": "https://www.cve.org/CVERecord?id=CVE-2026-152070",
+     "euvd": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-159863"
+    }
+   },
+   {
+    "cve": "CVE-2026-146888",
+    "title": "Mitel MiCollab OS Command Injection Vulnerability",
+    "vendor": "Mitel",
+    "product": "MiCollab",
+    "summary": "Mitel MiCollab contains an OS command injection vulnerability that could allow an unauthenticated remote attacker to execute arbitrary commands on the affected system due to insufficient validation of attacker-controlled input.",
+    "kevAdded": "2026-12-18",
+    "ransomware": false,
+    "signals": [
+     "kev"
+    ],
+    "links": {
+     "cve": "https://www.cve.org/CVERecord?id=CVE-2026-146888"
+    }
+   },
+   {
+    "cve": "CVE-2026-146879",
+    "title": "Mitel MiCollab Use of Hard-coded Credentials Vulnerability",
+    "vendor": "Mitel",
+    "product": "MiCollab",
+    "summary": "Mitel MiCollab contains a use of hard-coded credentials vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated remote attacker to gain unauthorized access to conferencing functionality due to embedded service account credentials. Successful exploitation could allow a…",
+    "kevAdded": "2026-12-18",
+    "ransomware": false,
+    "signals": [
+     "kev"
+    ],
+    "links": {
+     "cve": "https://www.cve.org/CVERecord?id=CVE-2026-146879"
+    }
+   },
+   {
+    "cve": "CVE-2026-146868",
+    "title": "Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability",
+    "vendor": "Mitel",
+    "product": "MiCollab and MiVoice",
+    "summary": "Mitel MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) contain an unrestricted upload of file with dangerous type vulnerability in the MiCollab Client Service component that could allow an authenticated remote attacker to upload a specially crafted file due to insufficient validation of uploaded cont…",
+    "kevAdded": "2026-12-18",
+    "ransomware": false,
+    "signals": [
+     "kev"
+    ],
+    "links": {
+     "cve": "https://www.cve.org/CVERecord?id=CVE-2026-146868"
+    }
+   },
+   {
+    "cve": "CVE-2026-146859",
+    "title": "Mitel MiCollab OS Command Injection Vulnerability",
+    "vendor": "Mitel",
+    "product": "MiCollab",
+    "summary": "Mitel MiCollab contains an OS command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated remote attacker with administrative privileges to execute arbitrary commands within the context of the system due to improper handling of user-controlled input. Succe…",
+    "kevAdded": "2026-12-18",
+    "ransomware": false,
+    "signals": [
+     "kev"
+    ],
+    "links": {
+     "cve": "https://www.cve.org/CVERecord?id=CVE-2026-146859"
+    }
+   },
+   {
+    "cve": "CVE-2026-146857",
+    "title": "Mitel MiCollab SQL Injection Vulnerability",
+    "vendor": "Mitel",
+    "product": "MiCollab",
+    "summary": "Mitel MiCollab contains a SQL injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated remote attacker with administrative privileges to conduct a SQL injection attack due to insufficient input validation. Successful exploitation could allow an attacker to exec…",
+    "kevAdded": "2026-12-18",
+    "ransomware": false,
+    "signals": [
+     "kev"
+    ],
+    "links": {
+     "cve": "https://www.cve.org/CVERecord?id=CVE-2026-146857"
+    }
+   },
+   {
+    "cve": "CVE-2026-155117",
+    "title": "Mitel MiCollab Untrusted Search Path Vulnerability",
+    "vendor": "Mitel",
+    "product": "MiCollab",
+    "summary": "Mitel MiCollab contains an untrusted search path vulnerability in the NuPoint Unified Messaging (NPM) component that could allow an authenticated local attacker to execute arbitrary commands with elevated privileges due to improper validation of externally supplied configuration files.",
+    "kevAdded": "2026-12-18",
+    "ransomware": false,
+    "signals": [
+     "kev"
+    ],
+    "links": {
+     "cve": "https://www.cve.org/CVERecord?id=CVE-2026-155117"
+    }
+   },
+   {
+    "cve": "CVE-2026-155111",
+    "title": "Mitel MiCollab Initialization of a Resource with an Insecure Default Vulnerability",
+    "vendor": "Mitel",
+    "product": "MiCollab",
+    "summary": "Mitel MiCollab contains an initialization of a resource with an insecure default vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated attacker to execute pre-staged malicious content due to an insecure web server configuration. Successful exploitation could allow a…",
+    "kevAdded": "2026-12-18",
+    "ransomware": false,
+    "signals": [
+     "kev"
+    ],
+    "links": {
+     "cve": "https://www.cve.org/CVERecord?id=CVE-2026-155111"
+    }
+   },
+   {
+    "cve": "CVE-2026-155112",
+    "title": "Mitel MiCollab OS Command Injection Vulnerability",
+    "vendor": "Mitel",
+    "product": "MiCollab",
+    "summary": "Mitel MiCollab contains an OS command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated attacker to execute arbitrary commands within the context of the system due to insufficient parameter sanitization. Successful exploitation could allow the attacker t…",
+    "kevAdded": "2026-12-18",
+    "ransomware": false,
+    "signals": [
+     "kev"
+    ],
+    "links": {
+     "cve": "https://www.cve.org/CVERecord?id=CVE-2026-155112"
+    }
+   },
+   {
+    "cve": "CVE-2026-152126",
+    "title": "Unauthenticated S3 object access in ryot",
+    "vendor": "IgnisDa",
+    "product": "ryot",
+    "summary": "Ryot versions through 10.5.0 allow unauthenticated access to GraphQL operations that manage S3-compatible stored objects. A remote client may obtain temporary object-transfer links or delete stored objects when the deployment has configured object storage.",
+    "zeroExploit": "2026-12-19",
+    "cvss": 7.5,
+    "mitigation": "Upgrade ryot to version 10.5.1 or later. Until upgraded, restrict unauthenticated access to the GraphQL endpoint and limit the storage credentials' permissions.",
+    "signals": [
+     "zero"
+    ],
+    "links": {
+     "cve": "https://www.cve.org/CVERecord?id=CVE-2026-152126",
+     "zero": "https://zero.ethiack.com/e/CVE-2026-152126"
+    }
+   },
+   {
+    "cve": "CVE-2026-155382",
+    "title": "Path traversal in Tapflow relay static-file handler",
+    "vendor": "jo-duchan",
+    "product": "tapflow",
+    "summary": "Tapflow relay instances through version 0.26.1 are affected by a path traversal issue in static file handling. An unauthenticated attacker able to connect to the relay may access files readable by the service process, potentially including stored data or signing material that could support account impersonation.",
+    "zeroExploit": "2026-12-19",
+    "cvss": 9.8,
+    "mitigation": "Upgrade tapflow to version 0.27.0 or later. Until upgraded, restrict network access to the relay to trusted users and systems.",
+    "signals": [
+     "zero"
+    ],
+    "links": {
+     "cve": "https://www.cve.org/CVERecord?id=CVE-2026-155382",
+     "zero": "https://zero.ethiack.com/e/CVE-2026-155382"
+    }
+   }
+  ]
+ }
+}
