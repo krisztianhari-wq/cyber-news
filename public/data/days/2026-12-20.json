@@ -1,0 +1,665 @@
+{
+ "date": "2026-12-20",
+ "generatedAt": "2026-12-20T06:46:40.493Z",
+ "model": "claude-opus-5",
+ "editorial": "done",
+ "itemCount": 26,
+ "feeds": [
+  {
+   "name": "Al Jazeera",
+   "ok": true,
+   "items": 12
+  },
+  {
+   "name": "AP News (via Google News)",
+   "ok": true,
+   "items": 12
+  },
+  {
+   "name": "BBC World",
+   "ok": true,
+   "items": 12
+  },
+  {
+   "name": "BleepingComputer",
+   "ok": true,
+   "items": 2
+  },
+  {
+   "name": "BSI Germany",
+   "ok": false,
+   "error": "HTTP 403"
+  },
+  {
+   "name": "CERT-EU",
+   "ok": true,
+   "items": 3
+  },
+  {
+   "name": "CERT-FR",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "CERT.at",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "CISA Advisories",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "CyberScoop",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Dark Reading",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Defense One",
+   "ok": true,
+   "items": 2
+  },
+  {
+   "name": "DW World",
+   "ok": true,
+   "items": 4
+  },
+  {
+   "name": "EDPB",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "ENISA",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "ESET WeLiveSecurity",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "EU Commission – Digital",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Euractiv (via Google News)",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Euronews – Europe",
+   "ok": false,
+   "error": "HTTP 404"
+  },
+  {
+   "name": "Europol",
+   "ok": true,
+   "items": 3
+  },
+  {
+   "name": "Google Threat Intelligence",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Help Net Security",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "IAPP",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Krebs on Security",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Microsoft Security Blog",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "NCSC UK",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "NKI Hungary",
+   "ok": false,
+   "error": "fetch failed"
+  },
+  {
+   "name": "NPR World",
+   "ok": true,
+   "items": 3
+  },
+  {
+   "name": "OpenAI News",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Politico Europe",
+   "ok": true,
+   "items": 2
+  },
+  {
+   "name": "Rapid7 Blog",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Reuters (via Google News)",
+   "ok": true,
+   "items": 12
+  },
+  {
+   "name": "Reuters World (via Google News)",
+   "ok": true,
+   "items": 12
+  },
+  {
+   "name": "SANS ISC",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Schneier on Security",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "SecurityWeek",
+   "ok": true,
+   "items": 2
+  },
+  {
+   "name": "Simon Willison",
+   "ok": true,
+   "items": 2
+  },
+  {
+   "name": "Talos Intelligence",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "The Hacker News",
+   "ok": true,
+   "items": 3
+  },
+  {
+   "name": "The Record",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "The Register – Security",
+   "ok": true,
+   "items": 1
+  },
+  {
+   "name": "Unit 42",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Wired – AI",
+   "ok": true,
+   "items": 2
+  },
+  {
+   "name": "Zero Day Initiative",
+   "ok": false,
+   "error": "fetch failed"
+  }
+ ],
+ "items": [
+  {
+   "id": "2026-12-20-004",
+   "title": "2026-029: Critical Vulnerability in Keycloak",
+   "url": "https://cert.europa.eu/publications/security-advisories/2026-029/",
+   "source": "CERT-EU",
+   "published": "2026-12-20T06:45:19.740Z",
+   "category": "vulns-malware-ttps",
+   "summary": "Red Hat disclosed a critical authentication bypass in Keycloak deployments using external identity brokering, allowing impersonation of local users including realm admins. CERT-EU urges immediate patching.",
+   "relevance": 5,
+   "tags": [
+    "cve",
+    "keycloak",
+    "iam"
+   ]
+  },
+  {
+   "id": "2026-12-20-005",
+   "title": "2026-028: Critical Vulnerability in Cisco ASA and FTD",
+   "url": "https://cert.europa.eu/publications/security-advisories/2026-028/",
+   "source": "CERT-EU",
+   "published": "2026-12-20T06:45:19.740Z",
+   "category": "vulns-malware-ttps",
+   "summary": "Cisco advisory covers a critical unauthenticated RCE in ASA and FTD software; PSIRT observed active exploitation in November 2026. Fixes shipped with the September 2026 hardening advisory releases.",
+   "relevance": 5,
+   "tags": [
+    "cve",
+    "cisco",
+    "exploited"
+   ]
+  },
+  {
+   "id": "2026-12-20-006",
+   "title": "2026-027: Critical Vulnerabilities in Citrix NetScaler Products",
+   "url": "https://cert.europa.eu/publications/security-advisories/2026-027/",
+   "source": "CERT-EU",
+   "published": "2026-12-20T06:45:19.740Z",
+   "category": "vulns-malware-ttps",
+   "summary": "Citrix patched 12 flaws in NetScaler ADC, Gateway and SVM, four of them critical, enabling auth bypass, privilege escalation, data access, DoS and possible RCE. No exploitation reported yet.",
+   "relevance": 5,
+   "tags": [
+    "cve",
+    "citrix",
+    "patch"
+   ]
+  },
+  {
+   "id": "2026-12-20-055",
+   "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
+   "url": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
+   "source": "The Hacker News",
+   "published": "2026-12-19T07:23:54.000Z",
+   "category": "vulns-malware-ttps",
+   "summary": "Google Project Zero's Jann Horn demonstrated that a critical Linux kernel TCP flaw can be triggered over a single ordinary TCP connection, without Multipath TCP. A kernel fix has been available since October.",
+   "relevance": 5,
+   "tags": [
+    "linux",
+    "cve",
+    "kernel"
+   ]
+  },
+  {
+   "id": "2026-12-20-040",
+   "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
+   "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
+   "source": "BleepingComputer",
+   "published": "2026-12-19T15:26:32.000Z",
+   "category": "vulns-malware-ttps",
+   "summary": "Threat actors post tailored fake fixes in GitHub issues, including on OpenAI Codex and Anthropic Claude Code repos, luring developers into running PowerShell commands that install malware.",
+   "relevance": 4,
+   "tags": [
+    "supply-chain",
+    "malware",
+    "github"
+   ]
+  },
+  {
+   "id": "2026-12-20-045",
+   "title": "Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks",
+   "url": "https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/",
+   "source": "SecurityWeek",
+   "published": "2026-12-19T12:58:06.000Z",
+   "category": "vulns-malware-ttps",
+   "summary": "Acronis warns that two high-severity local privilege escalation flaws in its cPanel backup plugin have been exploited in limited, targeted attacks.",
+   "relevance": 4,
+   "tags": [
+    "cve",
+    "exploited",
+    "hosting"
+   ]
+  },
+  {
+   "id": "2026-12-20-048",
+   "title": "Never-before-seen cyberweapon used in US water system attacks",
+   "url": "https://www.theregister.com/security/2026/12/19/never-before-seen-cyberweapon-used-in-us-water-system-attacks/5317848",
+   "source": "The Register – Security",
+   "published": "2026-12-19T10:39:00.000Z",
+   "category": "vulns-malware-ttps",
+   "summary": "Researchers report a previously unseen ICS malware strain, Turntag, used in attacks on US water systems; it is the tenth known ICS-specific malware family.",
+   "relevance": 4,
+   "tags": [
+    "ics",
+    "malware",
+    "ot"
+   ]
+  },
+  {
+   "id": "2026-12-20-050",
+   "title": "Three ships hit by drones off Romania’s Black Sea coast",
+   "url": "https://www.politico.eu/article/three-ships-hit-by-drones-black-sea-coast-romania/",
+   "source": "Politico Europe",
+   "published": "2026-12-19T10:05:15.000Z",
+   "category": "eu-threat-landscape",
+   "summary": "Three ships were struck by drones off Romania's Black Sea coast, prompting a security briefing with Romanian President Nicuşor Dan.",
+   "relevance": 4,
+   "tags": [
+    "drones",
+    "critical-infrastructure",
+    "romania"
+   ]
+  },
+  {
+   "id": "2026-12-20-057",
+   "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
+   "source": "The Hacker News",
+   "published": "2026-12-19T06:49:06.000Z",
+   "category": "vulns-malware-ttps",
+   "summary": "CISA added two high-severity Acronis Backup plugin for cPanel/WHM flaws to its KEV catalog after reports of active exploitation against Linux hosting servers.",
+   "relevance": 4,
+   "tags": [
+    "kev",
+    "exploited",
+    "hosting"
+   ]
+  },
+  {
+   "id": "2026-12-20-002",
+   "title": "Beyond money laundering: Europol exposes the financial architecture of organised crime",
+   "url": "https://www.europol.europa.eu/media-press/newsroom/news/beyond-money-laundering-europol-exposes-financial-architecture-of-organised-crime",
+   "source": "Europol",
+   "published": "2026-12-20T06:45:19.994Z",
+   "category": "eu-threat-landscape",
+   "summary": "Europol published its European Financial and Economic Crime Threat Assessment 2026, describing how criminal networks exploit complex financial structures to sustain operations in the EU.",
+   "relevance": 3,
+   "tags": [
+    "europol",
+    "financial-crime",
+    "report"
+   ]
+  },
+  {
+   "id": "2026-12-20-011",
+   "title": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
+   "url": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2026-12-20T05:26:43.000Z",
+   "category": "incidents-threats",
+   "summary": "Australia's Department of Home Affairs was hit in an ongoing wave of cyberattacks affecting multiple organisations in the country in recent weeks.",
+   "relevance": 3,
+   "tags": [
+    "government",
+    "cyberattack"
+   ]
+  },
+  {
+   "id": "2026-12-20-019",
+   "title": "Australia’s Department of Home Affairs hit by cyberattack",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/australias-department-of-home-affairs-hit-by-cyberattack?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-20T03:55:02.000Z",
+   "category": "incidents-threats",
+   "summary": "Australia's Department of Home Affairs confirmed a cyberattack affecting its online services, amid a broader wave of incidents in the country.",
+   "relevance": 3,
+   "tags": [
+    "government",
+    "cyberattack"
+   ]
+  },
+  {
+   "id": "2026-12-20-027",
+   "title": "Serbia seeks international help to investigate factory explosion",
+   "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2026-12-20T02:00:53.000Z",
+   "category": "eu-threat-landscape",
+   "summary": "Serbia asked for international assistance investigating a factory explosion that killed 16; US officials are alleged to blame Russian intelligence operatives.",
+   "relevance": 3,
+   "tags": [
+    "sabotage",
+    "russia",
+    "europe"
+   ]
+  },
+  {
+   "id": "2026-12-20-029",
+   "title": "Australia’s Home Affairs hit by cyber attack on online services",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVjZaSExtZXlnZ3RMaGZGX3ZpMTF3b1V4TGNveE90MG5VcjRGc2FCLUVOSVVwcDg4UWpySkhIemZmNXFhSW1SNm5KUFBSZFMzbXpObmpES281MTluMUtwNlpFcThhSnYwUmVqdm1Wa3FHQjJTeWlwT01FNEZJRTUwdExHMFBaVEpyODcyQ1ZkVnkzd0pJdk55WWZjeVBaWEY2M3Bv?oc=5",
+   "source": "Reuters World (via Google News)",
+   "published": "2026-12-20T01:39:44.000Z",
+   "category": "incidents-threats",
+   "summary": "Reuters reports a cyberattack on online services of Australia's Home Affairs department.",
+   "relevance": 3,
+   "tags": [
+    "government",
+    "cyberattack"
+   ]
+  },
+  {
+   "id": "2026-12-20-041",
+   "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
+   "url": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
+   "source": "BleepingComputer",
+   "published": "2026-12-19T15:17:34.000Z",
+   "category": "incidents-threats",
+   "summary": "Konami disclosed a breach of its Konami Style online store affecting up to 2.24 million accounts, with data dating back to 2003.",
+   "relevance": 3,
+   "tags": [
+    "data-breach",
+    "retail"
+   ]
+  },
+  {
+   "id": "2026-12-20-044",
+   "title": "Celebrities Aren’t the Worst Part of the Border Control Data Exposures",
+   "url": "https://www.wired.com/story/kernel-panic-border-control-data-exposures-fallout/",
+   "source": "Wired – AI",
+   "published": "2026-12-19T13:00:00.000Z",
+   "category": "policy-regulation",
+   "summary": "Following WIRED's reporting on widespread border control travel-data exposures, several countries opened investigations, though affected individuals remain unnotified about privacy risks.",
+   "relevance": 3,
+   "tags": [
+    "data-protection",
+    "privacy"
+   ]
+  },
+  {
+   "id": "2026-12-20-046",
+   "title": "Russian Jailed in US for Role in ICS Hacking Spree",
+   "url": "https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/",
+   "source": "SecurityWeek",
+   "published": "2026-12-19T12:24:27.000Z",
+   "category": "incidents-threats",
+   "summary": "Artem Revenskii was jailed in the US for working with Russian state-sponsored group Sector16 on operations targeting ICS and SCADA systems.",
+   "relevance": 3,
+   "tags": [
+    "ics",
+    "russia",
+    "law-enforcement"
+   ]
+  },
+  {
+   "id": "2026-12-20-056",
+   "title": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA",
+   "url": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
+   "source": "The Hacker News",
+   "published": "2026-12-19T06:57:04.000Z",
+   "category": "incidents-threats",
+   "summary": "Five fake Meta Muse apps on Apple's App Store hijacked Facebook accounts despite 2FA; the item also notes Meta's new optional Interests feature for its Muse AI agent.",
+   "relevance": 3,
+   "tags": [
+    "mobile",
+    "account-takeover",
+    "ai"
+   ]
+  },
+  {
+   "id": "2026-12-20-001",
+   "title": "How Europe tracks down its wanted fugitives",
+   "url": "https://www.europol.europa.eu/media-press/newsroom/news/how-europe-tracks-down-its-wanted-fugitives",
+   "source": "Europol",
+   "published": "2026-12-20T06:45:19.994Z",
+   "category": "eu-threat-landscape",
+   "summary": "Europol-coordinated ENFAST operation led to 30 fugitive arrests across Europe between September and November 2026, with investigators from six countries working together in Spain.",
+   "relevance": 2,
+   "tags": [
+    "europol",
+    "law-enforcement"
+   ]
+  },
+  {
+   "id": "2026-12-20-034",
+   "title": "Yemen's Houthis threaten Saudi ports after Ras Isa operation",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZU1FZEtDTUFXOXFQR0JmN2d2aFpITTBtLTNrWTVQQ01ncld2WlhCSTF1NU91cGFGb3QyQnFlb0tIdzREY0lkSFVfNjlOdVFsOEtGQS13T1RJVEsxNEE1ekMyYl9uT2dmN1pwMFJiRlF0Q2k0V1prNHpVR0hhM1VGUUlRNnhwNG05Q2JiWWJtRXk5X2sxdzZGQVBPMXFDNS1hM1BoUl9BalM0ZkNQT29XOFJGZw?oc=5",
+   "source": "Reuters World (via Google News)",
+   "published": "2026-12-19T22:28:08.000Z",
+   "category": "global-security",
+   "summary": "Yemen's Houthis threatened Saudi ports following the Ras Isa operation, raising regional maritime risk.",
+   "relevance": 2,
+   "tags": [
+    "geopolitics",
+    "maritime"
+   ]
+  },
+  {
+   "id": "2026-12-20-036",
+   "title": "Quoting Maciej Cegłowski",
+   "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
+   "source": "Simon Willison",
+   "published": "2026-12-19T21:53:24.000Z",
+   "category": "ai-security",
+   "summary": "Commentary quoting Maciej Cegłowski on the divide between practitioners who use AI coding assistants and those who view AI as overhyped.",
+   "relevance": 2,
+   "tags": [
+    "ai",
+    "opinion"
+   ]
+  },
+  {
+   "id": "2026-12-20-037",
+   "title": "Second Google engineer resigns publicly amid AI concerns",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSEV6S1R2Z2RSN2lOME56c3pYVUtNZ1o3VE5JRHYyV0JickZiYlN2a1kyOGV0ZFVNVDVnT0VRc21OY3ZieXlTd1d3dW1WUXNXLXJxazNXMXZJbkZOLXd5ajljS24yOVlyTmZKc1c5NW5WR3kzVmdnQkthTktIQVZzeHZYVHhRY1FBd3dBMHdldVNqQzhhcTRuVHowRjJvbWh6ak54cE9oY0ktOENy?oc=5",
+   "source": "AP News (via Google News)",
+   "published": "2026-12-19T19:26:00.000Z",
+   "category": "ai-security",
+   "summary": "A second Google engineer publicly resigned citing concerns over the company's AI direction.",
+   "relevance": 2,
+   "tags": [
+    "ai",
+    "governance"
+   ]
+  },
+  {
+   "id": "2026-12-20-043",
+   "title": "Yemen's Houthis say they hit power stations in Saudi Arabia's Jazan region",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQQmdDTllhcWMwanVZY2xmUlF1OC1Nbm41WS05QTc3NVIzOTBXam5WbzNpanBwbElScHpySXZDNFB5R243QnduNTRXUzVBUm5DWUhLRjIwYTVwUXFZNy1TZS1POU43Y0Rfd1FoSjQzUmFUUjlZN3piU0dmY0JUYi1IWUZjdlVyWjV0d3NHWVQ2eUN6a3VfTHhxNUU4bTFNbFN2VTVqUjBJMk5aZkdCRENtVzdhdGRvUThfTFY4RE9saVh6VTFIZFBUSldtZ3o?oc=5",
+   "source": "Reuters (via Google News)",
+   "published": "2026-12-19T14:17:35.000Z",
+   "category": "global-security",
+   "summary": "Houthis claim strikes on power stations in Saudi Arabia's Jazan region, signalling escalation against critical energy infrastructure.",
+   "relevance": 2,
+   "tags": [
+    "critical-infrastructure",
+    "geopolitics"
+   ]
+  },
+  {
+   "id": "2026-12-20-051",
+   "title": "Australian retailers Kmart, Aldi disclose cyberattacks",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdW9WQWFjUHE3dzcwcWJiNWItX1puT24wUHF4bjRuT2MwcjFnQzgxOVV6SERSVlR3bXFhZjhoOUo0bFF1dkx4SWJzVl9EWk52U1BxeThtcGdnb3F4MHJUdGs5UDVaRHh5SFN4TjJfWldDX2ZWUkdheE1VcHNMMnFYc0ozVTVGWmhCYVd4cXRyb3dQTldLLVJ4SC13WnpjM1F0OTFja3UwaFdDZ0NHc0l4YlhickNydEs4UGxPTTZn?oc=5",
+   "source": "Reuters (via Google News)",
+   "published": "2026-12-19T10:02:30.000Z",
+   "category": "incidents-threats",
+   "summary": "Australian retailers Kmart and Aldi disclosed cyberattacks, adding to the country's recent wave of incidents.",
+   "relevance": 2,
+   "tags": [
+    "retail",
+    "cyberattack"
+   ]
+  },
+  {
+   "id": "2026-12-20-053",
+   "title": "US Treasury lifts sanctions on six companies and nine tankers",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZjN5eEhHWkxiOHB1aUtBbDJ6Z1hmTS1SdTY1T1FVRU0wTVd3Mjk3S2tJemN1X0l0SmI4b2Joalc1Nkw0MG1DVEktcGNUMG8xT0M4dDF4ckpQcmtjd3FVNFZ2aFd6dUNHTmFObXk3SnRmVHUzSFEwWVBNaG5xMUFrdXZYSlVPeUVTMnp5dnlOSEMwY3QtbDNwZnpkOEtYRUxsZnRwWjdpNzB3VDNoZ1E?oc=5",
+   "source": "Reuters (via Google News)",
+   "published": "2026-12-19T09:17:43.000Z",
+   "category": "global-security",
+   "summary": "The US Treasury lifted sanctions on six companies and nine tankers.",
+   "relevance": 2,
+   "tags": [
+    "sanctions"
+   ]
+  },
+  {
+   "id": "2026-12-20-054",
+   "title": "India watchdog proposes social media curbs, not ban, for children",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOVhjdWJKaUJ1SEJhcmhtd3hya2xFU0NkZ2RCVTU2bnBKY1lkM1l0akVWejJyRGExdGtoekowWFVMbXFldGRqc0h4cEd0SkUtMV9OTGZoM2ZtVDEydUE3b1hEd2hETzBISUowcXdTRlJ6cUhSVlFFcWdxODlFMXZ6T3gzTE5Bc0ktd0Z1V1l6V3hqRjFlSTd1RWNPNldxR2RDbE1seGdxWkNSOEE?oc=5",
+   "source": "Reuters (via Google News)",
+   "published": "2026-12-19T08:27:52.000Z",
+   "category": "policy-regulation",
+   "summary": "India's regulator proposed restrictions rather than a ban on children's social media use.",
+   "relevance": 2,
+   "tags": [
+    "regulation",
+    "social-media"
+   ]
+  }
+ ],
+ "radar": {
+  "since": "2026-12-19",
+  "generatedAt": "2026-12-20T06:46:40.492Z",
+  "total": 1,
+  "sources": [
+   {
+    "name": "CISA KEV",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+    "license": "CC0 1.0",
+    "key": "kev",
+    "ok": true,
+    "items": 0
+   },
+   {
+    "name": "Ethiack Zero",
+    "url": "https://zero.ethiack.com",
+    "license": "CC BY 4.0",
+    "key": "zero",
+    "ok": true,
+    "items": 3
+   },
+   {
+    "name": "ENISA EUVD",
+    "url": "https://euvd.enisa.europa.eu/",
+    "license": "ENISA terms",
+    "key": "euvd",
+    "ok": true,
+    "items": 0
+   },
+   {
+    "name": "FIRST EPSS",
+    "url": "https://www.first.org/epss/",
+    "license": "FIRST EPSS usage",
+    "key": "epss",
+    "ok": true,
+    "items": 0
+   }
+  ],
+  "items": [
+   {
+    "cve": "CVE-2026-156015",
+    "title": "Unauthenticated database disclosure in Wallos on Apache",
+    "vendor": "ellite",
+    "product": "Wallos",
+    "summary": "Wallos releases earlier than 5.11.3 may expose their SQLite database when hosted with Apache. An unauthenticated remote party could obtain sensitive application data from the exposed file; Apache deployments with the database directory reachable through the web server are affected.",
+    "zeroExploit": "2026-12-19",
+    "cvss": 9.3,
+    "mitigation": "Upgrade Wallos to version 5.11.3 or later. Until upgrading, configure Apache to deny web access to the database directory and confirm the database file is not beneath a publicly served path.",
+    "signals": [
+     "zero"
+    ],
+    "links": {
+     "cve": "https://www.cve.org/CVERecord?id=CVE-2026-156015",
+     "zero": "https://zero.ethiack.com/e/CVE-2026-156015"
+    }
+   }
+  ]
+ }
+}
