@@ -1,0 +1,709 @@
+{
+ "date": "2026-12-26",
+ "generatedAt": "2026-12-26T06:46:34.214Z",
+ "model": "claude-opus-5",
+ "editorial": "done",
+ "itemCount": 25,
+ "feeds": [
+  {
+   "name": "Al Jazeera",
+   "ok": true,
+   "items": 12
+  },
+  {
+   "name": "AP News (via Google News)",
+   "ok": true,
+   "items": 8
+  },
+  {
+   "name": "BBC World",
+   "ok": true,
+   "items": 11
+  },
+  {
+   "name": "BleepingComputer",
+   "ok": true,
+   "items": 1
+  },
+  {
+   "name": "BSI Germany",
+   "ok": false,
+   "error": "HTTP 403"
+  },
+  {
+   "name": "CERT-EU",
+   "ok": true,
+   "items": 3
+  },
+  {
+   "name": "CERT-FR",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "CERT.at",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "CISA Advisories",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "CyberScoop",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Dark Reading",
+   "ok": true,
+   "items": 1
+  },
+  {
+   "name": "Defense One",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "DW World",
+   "ok": true,
+   "items": 5
+  },
+  {
+   "name": "EDPB",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "ENISA",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "ESET WeLiveSecurity",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "EU Commission – Digital",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Euractiv (via Google News)",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Euronews – Europe",
+   "ok": false,
+   "error": "HTTP 406"
+  },
+  {
+   "name": "Europol",
+   "ok": true,
+   "items": 3
+  },
+  {
+   "name": "Google Threat Intelligence",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Help Net Security",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "IAPP",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Krebs on Security",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Microsoft Security Blog",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "NCSC UK",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "NKI Hungary",
+   "ok": false,
+   "error": "fetch failed"
+  },
+  {
+   "name": "NPR World",
+   "ok": true,
+   "items": 3
+  },
+  {
+   "name": "OpenAI News",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Politico Europe",
+   "ok": false,
+   "error": "HTTP 403"
+  },
+  {
+   "name": "Rapid7 Blog",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Reuters (via Google News)",
+   "ok": true,
+   "items": 12
+  },
+  {
+   "name": "Reuters World (via Google News)",
+   "ok": true,
+   "items": 12
+  },
+  {
+   "name": "SANS ISC",
+   "ok": true,
+   "items": 1
+  },
+  {
+   "name": "Schneier on Security",
+   "ok": true,
+   "items": 1
+  },
+  {
+   "name": "SecurityWeek",
+   "ok": true,
+   "items": 1
+  },
+  {
+   "name": "Simon Willison",
+   "ok": true,
+   "items": 3
+  },
+  {
+   "name": "Talos Intelligence",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "The Hacker News",
+   "ok": true,
+   "items": 9
+  },
+  {
+   "name": "The Record",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "The Register – Security",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Unit 42",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Wired – AI",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Zero Day Initiative",
+   "ok": true,
+   "items": 0
+  }
+ ],
+ "items": [
+  {
+   "id": "2026-12-26-005",
+   "title": "2026-029: Critical Vulnerability in Keycloak",
+   "originalTitle": "2026-029: Critical Vulnerability in Keycloak",
+   "url": "https://cert.europa.eu/publications/security-advisories/2026-029/",
+   "source": "CERT-EU",
+   "published": "2026-12-26T06:45:15.396Z",
+   "category": "vulns-malware-ttps",
+   "summary": "Red Hat disclosed a critical authentication bypass in Keycloak deployments using external identity brokering, allowing impersonation of local users including realm administrators. CERT-EU urges immediate patching.",
+   "relevance": 5,
+   "tags": [
+    "cve",
+    "iam",
+    "cert-eu"
+   ]
+  },
+  {
+   "id": "2026-12-26-006",
+   "title": "2026-028: Critical Vulnerability in Cisco ASA and FTD",
+   "originalTitle": "2026-028: Critical Vulnerability in Cisco ASA and FTD",
+   "url": "https://cert.europa.eu/publications/security-advisories/2026-028/",
+   "source": "CERT-EU",
+   "published": "2026-12-26T06:45:15.396Z",
+   "category": "vulns-malware-ttps",
+   "summary": "Cisco advisory covers a critical flaw in ASA and FTD software allowing unauthenticated remote code execution; Cisco PSIRT observed active exploitation in November 2026. Fixes were included in earlier hardening releases.",
+   "relevance": 5,
+   "tags": [
+    "cve",
+    "cisco",
+    "exploited"
+   ]
+  },
+  {
+   "id": "2026-12-26-007",
+   "title": "2026-027: Critical Vulnerabilities in Citrix NetScaler Products",
+   "originalTitle": "2026-027: Critical Vulnerabilities in Citrix NetScaler Products",
+   "url": "https://cert.europa.eu/publications/security-advisories/2026-027/",
+   "source": "CERT-EU",
+   "published": "2026-12-26T06:45:15.396Z",
+   "category": "vulns-malware-ttps",
+   "summary": "Citrix patched 12 flaws in NetScaler ADC, Gateway and SVM, four of them critical, enabling authentication bypass, privilege escalation, data exposure, DoS and possible RCE. No known exploitation yet; upgrade promptly.",
+   "relevance": 5,
+   "tags": [
+    "cve",
+    "citrix",
+    "patch"
+   ]
+  },
+  {
+   "id": "2026-12-26-048",
+   "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
+   "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
+   "source": "BleepingComputer",
+   "published": "2026-12-25T15:21:32.000Z",
+   "category": "vulns-malware-ttps",
+   "summary": "Google researchers found a backdoor planted a year ago in Debian's Anacron packages, affecting Debian, Ubuntu and Kali Linux, that allows low-privileged users to escalate to root.",
+   "relevance": 5,
+   "tags": [
+    "supply-chain",
+    "linux",
+    "privesc"
+   ]
+  },
+  {
+   "id": "2026-12-26-036",
+   "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
+   "url": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
+   "source": "The Hacker News",
+   "published": "2026-12-25T22:10:54.000Z",
+   "category": "incidents-threats",
+   "summary": "INTERPOL's five-month Operation HAECHI-VII (July-November 2026) identified 5,760 suspects and seized about $142 million tied to cyber-enabled fraud including vishing and romance scams.",
+   "relevance": 4,
+   "tags": [
+    "fraud",
+    "law-enforcement",
+    "vishing"
+   ]
+  },
+  {
+   "id": "2026-12-26-044",
+   "title": "Hackers stole payment data in cyber incident at Italy's Nexi, company blog says",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPTXI4TzgycDdSQnppVFkzYmpBaTlfSnB1a1d2cGF4WnZZa0xFVWtWRzlsT1JJUlV4bEg3Y0puTHF3Vk9BSTVjUmp5R2x6SDJfbnZxcHI1bTJnQlZTRFRHQjczUElzd2lBTkJvUVByVmI5UlRjMjVmbURxV2VoSWNCWVpaWDV6cXBnWXJQUGhfcS1URmVHT0w2amtpcWNSNG1pUkE2SFRvZ3R2QzJOQl82TnBzSUkyVzRlVTdqeGlDQmN2dw?oc=5",
+   "source": "Reuters (via Google News)",
+   "published": "2026-12-25T16:35:43.000Z",
+   "category": "eu-threat-landscape",
+   "summary": "Italian payments provider Nexi disclosed a cyber incident in which attackers stole payment data, according to the company's blog. Significant for European financial services supply chains.",
+   "relevance": 4,
+   "tags": [
+    "data-breach",
+    "fintech",
+    "eu"
+   ]
+  },
+  {
+   "id": "2026-12-26-046",
+   "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
+   "url": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
+   "source": "The Hacker News",
+   "published": "2026-12-25T15:53:47.000Z",
+   "category": "vulns-malware-ttps",
+   "summary": "Adminer 6.3.4 fixes a pre-auth RCE (CVSS 9.8) reachable via the PostgreSQL connection code on the login page, but the official Docker image reportedly still ships a vulnerable version.",
+   "relevance": 4,
+   "tags": [
+    "cve",
+    "rce",
+    "supply-chain"
+   ]
+  },
+  {
+   "id": "2026-12-26-052",
+   "title": "In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw",
+   "url": "https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/",
+   "source": "SecurityWeek",
+   "published": "2026-12-25T12:33:46.000Z",
+   "category": "incidents-threats",
+   "summary": "SecurityWeek roundup covering RSA quantum research, hacked Polish energy firms, an unpatched Windows SMB flaw, a USPS cyber incident, Chinese espionage against The Intercept and the MOTT.ADB Android botnet.",
+   "relevance": 4,
+   "tags": [
+    "roundup",
+    "smb",
+    "critical-infrastructure"
+   ]
+  },
+  {
+   "id": "2026-12-26-057",
+   "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
+   "url": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
+   "source": "The Hacker News",
+   "published": "2026-12-25T10:01:01.000Z",
+   "category": "vulns-malware-ttps",
+   "summary": "North Korea-linked Lazarus Group deployed a fully rewritten BLINDINGCAN backdoor against a target in Japan in November 2026, now using X25519, ChaCha20 and LZMA, plus tooling to decrypt Chrome and Edge passwords.",
+   "relevance": 4,
+   "tags": [
+    "apt",
+    "lazarus",
+    "backdoor"
+   ]
+  },
+  {
+   "id": "2026-12-26-058",
+   "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
+   "url": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
+   "source": "The Hacker News",
+   "published": "2026-12-25T09:15:38.000Z",
+   "category": "vulns-malware-ttps",
+   "summary": "A researcher disclosed three ways to bypass client certificate authentication in the wolfSSL TLS library, used in servers and embedded devices; all are patched but no CVEs were assigned for tracking.",
+   "relevance": 4,
+   "tags": [
+    "tls",
+    "embedded",
+    "authentication"
+   ]
+  },
+  {
+   "id": "2026-12-26-003",
+   "title": "Beyond money laundering: Europol exposes the financial architecture of organised crime",
+   "url": "https://www.europol.europa.eu/media-press/newsroom/news/beyond-money-laundering-europol-exposes-financial-architecture-of-organised-crime",
+   "source": "Europol",
+   "published": "2026-12-26T06:45:16.179Z",
+   "category": "eu-threat-landscape",
+   "summary": "Europol published its European Financial and Economic Crime Threat Assessment 2026, detailing how organised crime groups exploit complex financial structures across the EU, beyond classic money laundering.",
+   "relevance": 3,
+   "tags": [
+    "europol",
+    "fraud",
+    "report"
+   ]
+  },
+  {
+   "id": "2026-12-26-017",
+   "title": "Russia strikes leave much of Kyiv without water after Christmas truce ends, says mayor",
+   "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2026-12-26T04:59:12.000Z",
+   "category": "global-security",
+   "summary": "Russian strikes after the end of a Christmas truce left much of eastern Kyiv without water and injured at least 11 people, according to the mayor.",
+   "relevance": 3,
+   "tags": [
+    "ukraine",
+    "critical-infrastructure"
+   ]
+  },
+  {
+   "id": "2026-12-26-028",
+   "title": "Kyiv attacked by missiles as Christmas ceasefire ends",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/kyiv-attacked-by-missiles-as-christmas-ceasefire-ends?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-26T03:26:31.000Z",
+   "category": "global-security",
+   "summary": "Kyiv came under missile attack immediately after the expiry of a 48-hour Christmas ceasefire between Russia and Ukraine.",
+   "relevance": 3,
+   "tags": [
+    "ukraine",
+    "conflict"
+   ]
+  },
+  {
+   "id": "2026-12-26-042",
+   "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
+   "url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
+   "source": "The Hacker News",
+   "published": "2026-12-25T18:28:52.000Z",
+   "category": "incidents-threats",
+   "summary": "Censys reports a threat actor abused an Indonesian university's OPNsense firewall as attack infrastructure to scan and target more than 351,000 WordPress sites.",
+   "relevance": 3,
+   "tags": [
+    "wordpress",
+    "infrastructure-abuse"
+   ]
+  },
+  {
+   "id": "2026-12-26-043",
+   "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
+   "source": "The Hacker News",
+   "published": "2026-12-25T17:19:21.000Z",
+   "category": "incidents-threats",
+   "summary": "Attackers exploited a deposit processing bug at Coinbase to steal a small amount of the exchange's own corporate funds. Coinbase says the bug is patched, systems were not accessed and customer funds are unaffected.",
+   "relevance": 3,
+   "tags": [
+    "crypto",
+    "logic-flaw"
+   ]
+  },
+  {
+   "id": "2026-12-26-002",
+   "title": "How Europe tracks down its wanted fugitives",
+   "url": "https://www.europol.europa.eu/media-press/newsroom/news/how-europe-tracks-down-its-wanted-fugitives",
+   "source": "Europol",
+   "published": "2026-12-26T06:45:16.179Z",
+   "category": "eu-threat-landscape",
+   "summary": "Europol's ENFAST network arrested 30 fugitives between September and November 2026 in a coordinated action hosted in Spain with investigators from six European countries.",
+   "relevance": 2,
+   "tags": [
+    "europol",
+    "law-enforcement"
+   ]
+  },
+  {
+   "id": "2026-12-26-008",
+   "title": "Government versus Hezbollah: Can Lebanon’s political system change?",
+   "url": "https://www.aljazeera.com/news/2026/12/26/government-versus-hezbollah-can-lebanons-political-system-change?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-26T06:09:11.000Z",
+   "category": "global-security",
+   "summary": "Analysts suggest Lebanon's political system may be entering another transition phase amid tensions between the government and Hezbollah.",
+   "relevance": 2,
+   "tags": [
+    "geopolitics",
+    "middle-east"
+   ]
+  },
+  {
+   "id": "2026-12-26-012",
+   "title": "US warship spotted near Cuba as military tensions escalate",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-clip-us-warship-cuba-military-tensions?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-26T05:16:38.000Z",
+   "category": "global-security",
+   "summary": "A US Navy warship was observed off the Cuban coast amid rising fears of a potential US strike and escalating military tensions.",
+   "relevance": 2,
+   "tags": [
+    "geopolitics",
+    "military"
+   ]
+  },
+  {
+   "id": "2026-12-26-013",
+   "title": "Quoting Sholto Douglas, Anthropic",
+   "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
+   "source": "Simon Willison",
+   "published": "2026-12-26T05:10:47.000Z",
+   "category": "ai-security",
+   "summary": "An Anthropic researcher commented that the latest Opus model is overly cautious about rules and guardrails, causing over-compliance that hampers productivity and sometimes silently alters user data.",
+   "relevance": 2,
+   "tags": [
+    "ai",
+    "llm"
+   ]
+  },
+  {
+   "id": "2026-12-26-016",
+   "title": "EXCLUSIVE: Serbia's presidential frontrunner says blast cause unknown, too soon to blame Russia",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOQWliRVlKcWJ6eElleFZEaEVUeWFUYTkzQV82WXV3MzJhaS12Y1lpWmtXY3JXQl9lQlFRVzNWdlg3cFd3VmhJQkZRUUhYa05pSEI1Qk1fUTdMald0RG1DUjBUaUxGc0pxNFBjSDVwZWxiRWo4WmRuNVUzQUV2UFVHUnVkUXhGa25vZ1J0cDloOFhwbVZILWtKVk5hTUFLcUp0U2lFZjdSMVdJdVlEQzFGMmJmWnBkeE9mM09kOUNrMUlHLW9GaHp3?oc=5",
+   "source": "Reuters World (via Google News)",
+   "published": "2026-12-26T04:59:33.000Z",
+   "category": "global-security",
+   "summary": "Serbia's presidential frontrunner said the cause of a recent blast remains unknown and that it is premature to attribute responsibility to Russia.",
+   "relevance": 2,
+   "tags": [
+    "geopolitics",
+    "balkans"
+   ]
+  },
+  {
+   "id": "2026-12-26-019",
+   "title": "US warship spotted off Cuba as fears of military strike mount",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQlVwTUh2Q0dnOWkzeGJsZUxUV3lKam93UVFMUGpMT1RaMjJSb2xFbjF2NUotS0hiWU5lQ0JieUlGR1dJNXp2bTJ6LWV5SVBXRnBTblhDUXI5cWRjczlLVWpUemFwZ3M4c1dkVDZLNngzQlFaRWtMSDZQaUFYbE1IN1lCYUNBS1ZUTmZlN0d2Yk1qNnJIZjRHamtSMlc1SzdaNkY4d0ljeUcyQQ?oc=5",
+   "source": "Reuters World (via Google News)",
+   "published": "2026-12-26T04:44:53.000Z",
+   "category": "global-security",
+   "summary": "Reuters reports a US warship off Cuba as fears of a military strike grow, echoing wider US-Cuba tensions.",
+   "relevance": 2,
+   "tags": [
+    "geopolitics",
+    "military"
+   ]
+  },
+  {
+   "id": "2026-12-26-021",
+   "title": "South Korea to begin work on nuclear-powered submarine, seeks US fuel",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTHp0ektwNUlOOVVLSlNXYkd0NEVSR1E2VkRNMURHdEwwX0prNnFHbGxGWlh3Zk9IVXlQRU9wUGdJUzkzVEpnVndHQXRadkFHWHRDZlNuRnk5Z0pOR2k1S2d3Qzg3bHJtM3NOWDZsMnlPRE1pQjlydlhZUTlzTTNEZjAtQXFFdTFEbGk0bDNHQ1p6Qk82OE9ZZDdkSS1hY1pudUZ0REdFZGhmOXVaeENKaWZpaENaNjFBenlQVVFQVjl4Qm8?oc=5",
+   "source": "Reuters (via Google News)",
+   "published": "2026-12-26T04:22:00.000Z",
+   "category": "global-security",
+   "summary": "South Korea will start work on a nuclear-powered submarine and is seeking fuel supply from the United States.",
+   "relevance": 2,
+   "tags": [
+    "geopolitics",
+    "defence"
+   ]
+  },
+  {
+   "id": "2026-12-26-032",
+   "title": "Kyiv mayor says city hit by missiles after Christmas ceasefire",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNmxkQ283YkJOMXFLMnpiV0ZEMUZaUXhrUzA4S3NhSkxwbFhJVTBQSXJ1dEZ1dTNDSENPbmgyS3NIZUpMR2cxbmg1UnJSRjN5UWVmQ3JzbElHVHJSX1F6N3RON3RsZTB4M3lrVW5UNWtWRlR6UkxfdGpCY182NUdMT09zOTc5U21UV1pJMzlRWHFqQkJWTXRQUUoxYld2dkE1Mkc2LThHem1VUQ?oc=5",
+   "source": "Reuters World (via Google News)",
+   "published": "2026-12-26T00:58:44.000Z",
+   "category": "global-security",
+   "summary": "Kyiv's mayor confirmed missile impacts on the city after the Christmas ceasefire expired.",
+   "relevance": 2,
+   "tags": [
+    "ukraine",
+    "conflict"
+   ]
+  },
+  {
+   "id": "2026-12-26-034",
+   "title": "Iran-backed Iraq militia says it attacked US base in Kuwait",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNdUdhU2ZWYVBfMmlIZ1NxTGgzMkxSZ0dMVnI3MFpSeVhEVUYtMDVXVlY4SUlKcmVLMVhqSmNOMUlMeVBSMVFtd3B5S0Vad2M5dUIzZXRrZEc1clQxUGdkblJUUTZOV0hNejdHb3RWOU5WX3pBN2Yzb0pzaGdxdVo2b3NWVG9sTVMwOVFKQ0VUV09LVkFzRVh6Q3VnZjFLQlYtZnRnNHp4YnBQOUZtaDFjQWhfODh1ckY4UDJYcE5yUGJIMk1XU1VicHhVNy1HUQ?oc=5",
+   "source": "Reuters World (via Google News)",
+   "published": "2026-12-26T00:34:22.000Z",
+   "category": "global-security",
+   "summary": "An Iran-backed Iraqi militia claimed an attack on a US military base in Kuwait, signalling further regional escalation.",
+   "relevance": 2,
+   "tags": [
+    "middle-east",
+    "conflict"
+   ]
+  },
+  {
+   "id": "2026-12-26-055",
+   "title": "Wireshark's Distribution Feature, (Fri, Dec 25th)",
+   "url": "https://isc.sans.edu/diary/rss/33654",
+   "source": "SANS ISC",
+   "published": "2026-12-25T10:15:10.000Z",
+   "category": "vulns-malware-ttps",
+   "summary": "SANS ISC highlights Wireshark's new distribution statistics feature, useful for traffic analysis during investigations.",
+   "relevance": 2,
+   "tags": [
+    "tooling",
+    "forensics"
+   ]
+  }
+ ],
+ "radar": {
+  "since": "2026-12-25",
+  "generatedAt": "2026-12-26T06:46:34.214Z",
+  "total": 4,
+  "sources": [
+   {
+    "name": "CISA KEV",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+    "license": "CC0 1.0",
+    "key": "kev",
+    "ok": true,
+    "items": 0
+   },
+   {
+    "name": "Ethiack Zero",
+    "url": "https://zero.ethiack.com",
+    "license": "CC BY 4.0",
+    "key": "zero",
+    "ok": true,
+    "items": 4
+   },
+   {
+    "name": "ENISA EUVD",
+    "url": "https://euvd.enisa.europa.eu/",
+    "license": "ENISA terms",
+    "key": "euvd",
+    "ok": true,
+    "items": 0
+   },
+   {
+    "name": "FIRST EPSS",
+    "url": "https://www.first.org/epss/",
+    "license": "FIRST EPSS usage",
+    "key": "epss",
+    "ok": true,
+    "items": 3
+   }
+  ],
+  "items": [
+   {
+    "cve": "CVE-2026-159272",
+    "title": "Hard-coded session cryptographic key in GalleryCMS",
+    "vendor": "bensonarts",
+    "product": "GalleryCMS",
+    "summary": "GalleryCMS 2.0 uses a fixed cryptographic key in its session-authentication configuration. An unauthenticated remote attacker may undermine session protections when an affected deployment is reachable over the network.",
+    "zeroExploit": "2026-12-25",
+    "cvss": 7.3,
+    "mitigation": "Replace the hard-coded session-authentication key with a unique, deployment-specific secret and invalidate existing sessions after rotation. Limit remote access to affected GalleryCMS deployments until vendor remediatio…",
+    "epss": 0.00686,
+    "epssPct": 0.5445,
+    "signals": [
+     "zero"
+    ],
+    "links": {
+     "cve": "https://www.cve.org/CVERecord?id=CVE-2026-159272",
+     "zero": "https://zero.ethiack.com/e/CVE-2026-159272"
+    }
+   },
+   {
+    "cve": "CVE-2026-159350",
+    "title": "Missing authentication in ImageCMS Responsive FileManager",
+    "product": "ImageCMS",
+    "summary": "ImageCMS versions through 4.12.1 include a bundled Responsive FileManager configuration affected by missing authentication. A remote attacker may access affected functionality without authentication when they can reach the vulnerable FileManager endpoint.",
+    "zeroExploit": "2026-12-25",
+    "cvss": 7.3,
+    "mitigation": "Restrict network access to the bundled Responsive FileManager and disable or remove it where it is not required. No fixed ImageCMS version is recorded; monitor the project for an updated release and apply it when availa…",
+    "epss": 0.00686,
+    "epssPct": 0.54451,
+    "signals": [
+     "zero"
+    ],
+    "links": {
+     "cve": "https://www.cve.org/CVERecord?id=CVE-2026-159350",
+     "zero": "https://zero.ethiack.com/e/CVE-2026-159350"
+    }
+   },
+   {
+    "cve": "CVE-2026-159131",
+    "title": "Unauthenticated SSRF in Reva ScienceMesh discovery",
+    "vendor": "opencloud-eu",
+    "product": "reva",
+    "summary": "Reva versions 2.40.0 through 2.46.8 and 2.47.0 through 2.51.x are affected by a server-side request forgery issue in ScienceMesh discovery. An unauthenticated party that can reach the discovery endpoint may cause the server to contact loopback, private, or link-local services and infer information from the results.",
+    "zeroExploit": "2026-12-25",
+    "cvss": 7.2,
+    "mitigation": "Upgrade affected Reva deployments to 2.46.9 or later on the 2.46 release line, or to 2.52.0 or later on the 2.52 release line. Until upgraded, restrict unauthenticated network access to the ScienceMesh discovery endpoin…",
+    "epss": 0.00488,
+    "epssPct": 0.43547,
+    "signals": [
+     "zero"
+    ],
+    "links": {
+     "cve": "https://www.cve.org/CVERecord?id=CVE-2026-159131",
+     "zero": "https://zero.ethiack.com/e/CVE-2026-159131"
+    }
+   },
+   {
+    "cve": "CVE-2026-160120",
+    "title": "Missing authentication in Xiu HTTP management API",
+    "vendor": "harlanc",
+    "product": "xiu",
+    "summary": "Xiu versions before 0.15.0 expose an HTTP management API without authentication. A remote attacker can access management functions, including viewing stream information and disrupting clients; relay actions require RTSP relay to be enabled. Exposure requires the management service to be reachable over the network.",
+    "zeroExploit": "2026-12-26",
+    "cvss": 7.3,
+    "mitigation": "Upgrade Xiu to version 0.15.0 or later. Until upgraded, restrict network access to the HTTP management interface, especially port 8000, to trusted administrators.",
+    "signals": [
+     "zero"
+    ],
+    "links": {
+     "cve": "https://www.cve.org/CVERecord?id=CVE-2026-160120",
+     "zero": "https://zero.ethiack.com/e/CVE-2026-160120"
+    }
+   }
+  ]
+ }
+}
