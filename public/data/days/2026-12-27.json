@@ -1,0 +1,649 @@
+{
+ "date": "2026-12-27",
+ "generatedAt": "2026-12-27T06:46:27.042Z",
+ "model": "claude-opus-5",
+ "editorial": "done",
+ "itemCount": 26,
+ "feeds": [
+  {
+   "name": "Al Jazeera",
+   "ok": true,
+   "items": 12
+  },
+  {
+   "name": "AP News (via Google News)",
+   "ok": true,
+   "items": 2
+  },
+  {
+   "name": "BBC World",
+   "ok": true,
+   "items": 12
+  },
+  {
+   "name": "BleepingComputer",
+   "ok": true,
+   "items": 3
+  },
+  {
+   "name": "BSI Germany",
+   "ok": false,
+   "error": "HTTP 403"
+  },
+  {
+   "name": "CERT-EU",
+   "ok": true,
+   "items": 3
+  },
+  {
+   "name": "CERT-FR",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "CERT.at",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "CISA Advisories",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "CyberScoop",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Dark Reading",
+   "ok": true,
+   "items": 1
+  },
+  {
+   "name": "Defense One",
+   "ok": true,
+   "items": 1
+  },
+  {
+   "name": "DW World",
+   "ok": true,
+   "items": 8
+  },
+  {
+   "name": "EDPB",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "ENISA",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "ESET WeLiveSecurity",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "EU Commission – Digital",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Euractiv (via Google News)",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Euronews – Europe",
+   "ok": false,
+   "error": "HTTP 404"
+  },
+  {
+   "name": "Europol",
+   "ok": true,
+   "items": 3
+  },
+  {
+   "name": "Google Threat Intelligence",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Help Net Security",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "IAPP",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Krebs on Security",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Microsoft Security Blog",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "NCSC UK",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "NKI Hungary",
+   "ok": false,
+   "error": "fetch failed"
+  },
+  {
+   "name": "NPR World",
+   "ok": true,
+   "items": 6
+  },
+  {
+   "name": "OpenAI News",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Politico Europe",
+   "ok": false,
+   "error": "HTTP 403"
+  },
+  {
+   "name": "Rapid7 Blog",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Reuters (via Google News)",
+   "ok": true,
+   "items": 12
+  },
+  {
+   "name": "Reuters World (via Google News)",
+   "ok": true,
+   "items": 12
+  },
+  {
+   "name": "SANS ISC",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Schneier on Security",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "SecurityWeek",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Simon Willison",
+   "ok": true,
+   "items": 1
+  },
+  {
+   "name": "Talos Intelligence",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "The Hacker News",
+   "ok": true,
+   "items": 2
+  },
+  {
+   "name": "The Record",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "The Register – Security",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Unit 42",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Wired – AI",
+   "ok": true,
+   "items": 2
+  },
+  {
+   "name": "Zero Day Initiative",
+   "ok": true,
+   "items": 0
+  }
+ ],
+ "items": [
+  {
+   "id": "2026-12-27-005",
+   "title": "2026-029: Critical Vulnerability in Keycloak",
+   "originalTitle": "2026-029: Critical Vulnerability in Keycloak",
+   "url": "https://cert.europa.eu/publications/security-advisories/2026-029/",
+   "source": "CERT-EU",
+   "published": "2026-12-27T06:45:16.456Z",
+   "category": "vulns-malware-ttps",
+   "summary": "Red Hat disclosed a critical authentication bypass in Keycloak deployments using external identity brokering, allowing impersonation of local users including realm admins. CERT-EU urges immediate patching.",
+   "relevance": 5,
+   "tags": [
+    "cve",
+    "iam",
+    "patch"
+   ]
+  },
+  {
+   "id": "2026-12-27-006",
+   "title": "2026-028: Critical Vulnerability in Cisco ASA and FTD",
+   "originalTitle": "2026-028: Critical Vulnerability in Cisco ASA and FTD",
+   "url": "https://cert.europa.eu/publications/security-advisories/2026-028/",
+   "source": "CERT-EU",
+   "published": "2026-12-27T06:45:16.456Z",
+   "category": "vulns-malware-ttps",
+   "summary": "Cisco disclosed a critical unauthenticated RCE in Secure Firewall ASA and FTD software, with PSIRT aware of active exploitation since November 2026. Fixes are in releases listed in the September hardening advisory.",
+   "relevance": 5,
+   "tags": [
+    "cve",
+    "cisco",
+    "exploited"
+   ]
+  },
+  {
+   "id": "2026-12-27-007",
+   "title": "2026-027: Critical Vulnerabilities in Citrix NetScaler Products",
+   "originalTitle": "2026-027: Critical Vulnerabilities in Citrix NetScaler Products",
+   "url": "https://cert.europa.eu/publications/security-advisories/2026-027/",
+   "source": "CERT-EU",
+   "published": "2026-12-27T06:45:16.456Z",
+   "category": "vulns-malware-ttps",
+   "summary": "Citrix patched 12 flaws in NetScaler ADC, Gateway and SVM, four critical, enabling authentication bypass, privilege escalation, data access, DoS and possible RCE. No known exploitation yet; CERT-EU recommends upgrading.",
+   "relevance": 5,
+   "tags": [
+    "cve",
+    "citrix",
+    "patch"
+   ]
+  },
+  {
+   "id": "2026-12-27-039",
+   "title": "Canada's Rogers says cyber incident hit some internet, TV customers; data accessed",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQaVpQLTc1TWdycWdoWmRhZm9rSVBvYTFaU2hrS1VwRkdUSUZnSnI0UU1vV2ZiS1hXTU54YWJGZFVuTUNlaWlEdXVYSjJ6bXpYUGVVNHM3dUxiVnZsU3o2aGpmZ3VYVzliQ002Z0o1SHNWQ3pwdmcwZENaMU1kaWM1N0lYZE9iTDZqM0xZc1BoX1BVdWx5Nm1fcHdkRUhnRmxPOUdZUG4td1AzS29pemFNQWFoTklpamllQURFMl9nSVBvM0NJSUUtT014Ukg?oc=5",
+   "source": "Reuters (via Google News)",
+   "published": "2026-12-26T18:10:03.000Z",
+   "category": "incidents-threats",
+   "summary": "Canadian telecom operator Rogers disclosed a cyber incident affecting some internet and TV customers, with data accessed. Directly relevant to telecom peers.",
+   "relevance": 5,
+   "tags": [
+    "telecom",
+    "breach",
+    "data"
+   ]
+  },
+  {
+   "id": "2026-12-27-050",
+   "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
+   "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
+   "source": "The Hacker News",
+   "published": "2026-12-26T08:47:44.000Z",
+   "category": "eu-threat-landscape",
+   "summary": "Italian payments group Nexi disclosed unauthorised access detected on 10 December 2026, exposing card data from roughly 42,000 transactions, including some CVVs.",
+   "relevance": 5,
+   "tags": [
+    "breach",
+    "payments",
+    "eu"
+   ]
+  },
+  {
+   "id": "2026-12-27-037",
+   "title": "Poland says Russian drone crashed on its territory",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQXJ1TEZQcmlIQzdIOGc4R1FPN3hJWDRBZ29pYnBNOGFwdUo3ZXl2VThLTG9rZXlyUV90c2lCUGZTckI2eVF2bXZ6V2tyVTA0M3NuMDEwSFU3TmNvcUlhTlR3cnNvX0xvOFlpN3E5NW5aRnFYbWZ0cXR5MEtkVzdBNTNyX3NrSHpCbVd6VkllVVZ1ZXFWWU9CR1BtSGtpd2I4V0xGNkZuOWJHMEhJU0F3?oc=5",
+   "source": "Reuters (via Google News)",
+   "published": "2026-12-26T21:40:08.000Z",
+   "category": "eu-threat-landscape",
+   "summary": "Poland reported that a Russian drone crashed on its territory, continuing a pattern of airspace incidents on NATO's eastern flank.",
+   "relevance": 4,
+   "tags": [
+    "poland",
+    "drone",
+    "hybrid"
+   ]
+  },
+  {
+   "id": "2026-12-27-041",
+   "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
+   "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+   "source": "BleepingComputer",
+   "published": "2026-12-26T16:49:38.000Z",
+   "category": "ai-security",
+   "summary": "Orlando Health confirmed that recent IT disruptions stemmed from an AI-powered ARTEX cyberattack, forcing systems offline at the Florida healthcare system.",
+   "relevance": 4,
+   "tags": [
+    "ai",
+    "healthcare",
+    "incident"
+   ]
+  },
+  {
+   "id": "2026-12-27-042",
+   "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
+   "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
+   "source": "BleepingComputer",
+   "published": "2026-12-26T15:32:34.000Z",
+   "category": "incidents-threats",
+   "summary": "Coinbase confirmed attackers exploited a platform vulnerability on Christmas Day, after reports of more than $86 million in suspicious withdrawals; corporate funds were stolen.",
+   "relevance": 4,
+   "tags": [
+    "crypto",
+    "exploit",
+    "holiday"
+   ]
+  },
+  {
+   "id": "2026-12-27-003",
+   "title": "Beyond money laundering: Europol exposes the financial architecture of organised crime",
+   "url": "https://www.europol.europa.eu/media-press/newsroom/news/beyond-money-laundering-europol-exposes-financial-architecture-of-organised-crime",
+   "source": "Europol",
+   "published": "2026-12-27T06:45:16.646Z",
+   "category": "eu-threat-landscape",
+   "summary": "Europol published its European Financial and Economic Crime Threat Assessment 2026, describing how criminal networks exploit complex financial structures across the EU beyond classic money laundering.",
+   "relevance": 3,
+   "tags": [
+    "europol",
+    "fraud",
+    "report"
+   ]
+  },
+  {
+   "id": "2026-12-27-032",
+   "title": "Coinbase says hackers exploited bug to steal corporate cash",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZG5RcHp2MGN4WWRwUFVHenktWHhSUndiNVlOX3ptZzBHSnhsRENqcEJ3czY5Y0V6MnhrX0dFdEd0dldna0JneDNMdkZLb0JXM08xaWpYZVdBaEpiS1dmSWk1dnctVU5tcU9iRS1WNlB6czV5ZThSLWpPNmVHeldNS1JRVnB5WG9YbGw4Z2djeWhYQjEycUlXdUtHZDl2cHpXUE9CbkxyUUpKdVo2Q2c?oc=5",
+   "source": "Reuters (via Google News)",
+   "published": "2026-12-26T23:24:42.000Z",
+   "category": "incidents-threats",
+   "summary": "Coinbase says attackers exploited a bug to steal corporate funds from the exchange.",
+   "relevance": 3,
+   "tags": [
+    "crypto",
+    "exploit"
+   ]
+  },
+  {
+   "id": "2026-12-27-048",
+   "title": "You’ll Need to Update Your Phone More Often Now",
+   "url": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
+   "source": "Wired – AI",
+   "published": "2026-12-26T10:00:00.000Z",
+   "category": "ai-security",
+   "summary": "Apple, Google and other mobile OS vendors are changing update cadence as AI tools accelerate discovery of software flaws, implying more frequent patching for users and fleets.",
+   "relevance": 3,
+   "tags": [
+    "ai",
+    "patching",
+    "mobile"
+   ]
+  },
+  {
+   "id": "2026-12-27-052",
+   "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
+   "url": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
+   "source": "The Hacker News",
+   "published": "2026-12-26T06:46:11.000Z",
+   "category": "incidents-threats",
+   "summary": "Australian retailer Supré says a WebRTC-based skimmer on its checkout page from 10 November to 24 December 2026 may have stolen card data of more than 32,000 customers.",
+   "relevance": 3,
+   "tags": [
+    "skimming",
+    "retail",
+    "e-commerce"
+   ]
+  },
+  {
+   "id": "2026-12-27-002",
+   "title": "How Europe tracks down its wanted fugitives",
+   "url": "https://www.europol.europa.eu/media-press/newsroom/news/how-europe-tracks-down-its-wanted-fugitives",
+   "source": "Europol",
+   "published": "2026-12-27T06:45:16.646Z",
+   "category": "eu-threat-landscape",
+   "summary": "Europol's ENFAST network reports 30 fugitives arrested between September and November 2026 during a coordinated action hosted in Spain with investigators from six countries.",
+   "relevance": 2,
+   "tags": [
+    "europol",
+    "law-enforcement"
+   ]
+  },
+  {
+   "id": "2026-12-27-009",
+   "title": "Israeli military kills Hezbollah commander, group says",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTVZPdlpqOEhIWTVOcWEtaGw1SmxFSlBjeEtHZFctNUdETGdiVkJMaF9HTWlnMnBPeGNyNWhkWXhBeTVjNFJkdmZXY1hOQ0kxZEdidEJlaGZmWTV2NHlyRjBqWEY5RTAxT3ViNkdyWXA3TEw1M1kyZWprM0pGRnBhTlU3S09RbWpDalVBZW8zR0FKY0sxUC1waU5pOUlPNHg2OV95RUoxNHpUSEFWbHc?oc=5",
+   "source": "Reuters World (via Google News)",
+   "published": "2026-12-27T06:09:21.000Z",
+   "category": "global-security",
+   "summary": "Hezbollah says an Israeli military strike killed one of its commanders.",
+   "relevance": 2,
+   "tags": [
+    "israel",
+    "lebanon"
+   ]
+  },
+  {
+   "id": "2026-12-27-012",
+   "title": "Hezbollah's top military commander killed in Israeli air strike",
+   "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2026-12-27T05:17:18.000Z",
+   "category": "global-security",
+   "summary": "An Israeli air strike killed Hezbollah's top military commander, the most significant such attack since Gadi Eisenkot became prime minister.",
+   "relevance": 2,
+   "tags": [
+    "israel",
+    "lebanon"
+   ]
+  },
+  {
+   "id": "2026-12-27-017",
+   "title": "Serbia heads to presidential polls in shadow of deadly factory blasts",
+   "url": "https://www.aljazeera.com/news/2026/12/27/serbia-heads-to-presidential-polls-in-shadow-of-deadly-factory-blasts?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-27T03:55:34.000Z",
+   "category": "global-security",
+   "summary": "Serbia holds presidential elections after deadly munitions factory explosions disrupted campaigning; a student-backed candidate leads.",
+   "relevance": 2,
+   "tags": [
+    "serbia",
+    "elections"
+   ]
+  },
+  {
+   "id": "2026-12-27-019",
+   "title": "Israeli strike targeting Hezbollah commander threatens “fragile” truce",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/israeli-strike-targeting-hezbollah-commander-threatens-fragile-truce-2?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-27T03:21:40.000Z",
+   "category": "global-security",
+   "summary": "An Israeli strike on a Hezbollah commander risks breaking Lebanon's fragile truce.",
+   "relevance": 2,
+   "tags": [
+    "lebanon",
+    "israel"
+   ]
+  },
+  {
+   "id": "2026-12-27-020",
+   "title": "Targeted Israeli strike kills Hezbollah’s chief of staff near Beirut",
+   "url": "https://www.aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-27T03:11:59.000Z",
+   "category": "global-security",
+   "summary": "Israel says a targeted strike near Beirut killed Hezbollah chief of staff Bilal Abu Issa to remove an immediate threat.",
+   "relevance": 2,
+   "tags": [
+    "lebanon",
+    "israel"
+   ]
+  },
+  {
+   "id": "2026-12-27-023",
+   "title": "Beirut airport suspends flights as Hezbollah stages longest sit-in yet",
+   "url": "https://www.aljazeera.com/news/2026/12/27/beirut-airport-to-suspend-flights-as-hezbollah-stages-longest-sit-in-yet?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-27T01:53:44.000Z",
+   "category": "global-security",
+   "summary": "Beirut airport suspended flights and 36 flights were cancelled as Hezbollah supporters blocked access roads.",
+   "relevance": 2,
+   "tags": [
+    "lebanon",
+    "aviation"
+   ]
+  },
+  {
+   "id": "2026-12-27-026",
+   "title": "SK Hynix starts HBM4E chip production as Samsung rivalry intensifies",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNcDRnUXBKWExrdS1JUGRaTGJrclQyakFiUHFvTVFQYk9XT3Ntd1Q1OGlIR19UcG9xR3B4cHFnMTlhMEdoVGIwdDUyUzcybnVyNG4xT0JKbFdXek5xTkluTVJqeEJuVXRMYXRLYTlzd0NGZkp6bkhZaXBCdGhSN05VamdsWFdyNXNtVTVrUlRMaXdheG1xbHRTVnFyUkM1cDc2TzVidVctN0Q5TWdObDNpS2N2LUhNX3BpOWxDQw?oc=5",
+   "source": "Reuters World (via Google News)",
+   "published": "2026-12-27T00:42:33.000Z",
+   "category": "global-security",
+   "summary": "SK Hynix began HBM4E memory production, intensifying competition with Samsung in AI chip supply.",
+   "relevance": 2,
+   "tags": [
+    "semiconductors",
+    "supply-chain"
+   ]
+  },
+  {
+   "id": "2026-12-27-030",
+   "title": "Iraq puts security forces on highest alert after militia threat",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNLXV0V3huN1N0cWVfNklNNnVPd0hjTWNGdldyd1I5TDQ4aEpqbEJhVGtfRXBRbG5IbHdsaWttQVo0VUpzU0dENUxqSFBMcU1UVTkyOXVJbGptVkdET2RGSXlHMkwySnZSbzNHa2x2MnZ4Q0xDSDZISVE4bzh3QkQwRmpoakMzdUlRcm5kLWl1SGxGSDNYeFNRVUluRHJBVnowajdqLXdHZEZkSUI1X1JVZzhILXBmVy1pb1E?oc=5",
+   "source": "Reuters World (via Google News)",
+   "published": "2026-12-26T23:57:38.000Z",
+   "category": "global-security",
+   "summary": "Iraq placed its security forces on highest alert following a militia threat.",
+   "relevance": 2,
+   "tags": [
+    "iraq",
+    "alert"
+   ]
+  },
+  {
+   "id": "2026-12-27-033",
+   "title": "Serbia to choose a president in vote overshadowed by deadly munitions plant explosion",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNLXF0V0JjYld4V012UU9WWVpILWk4NS05R0FOaWhCaFd5ZmswMGh3amFHWFp5RTBIYWNZWkhVZWtmd3dpeFhvd25qN1VsVWcxa2NBVDBhZ0JJeXFJYjJCNndibE1jVXdwNW02cTNraW4tMUY2ZnZuRTZxN0FwZkgtOENzcFMycUczekRLTjBNcDBIdWUxNDNBNUFkT0oybXlIWEptU1ppMFYzbFh2eUxCSGN5SU94ejFXVVRR?oc=5",
+   "source": "Reuters World (via Google News)",
+   "published": "2026-12-26T23:12:33.000Z",
+   "category": "global-security",
+   "summary": "Serbia votes for a president in an election overshadowed by a deadly munitions plant explosion.",
+   "relevance": 2,
+   "tags": [
+    "serbia",
+    "elections"
+   ]
+  },
+  {
+   "id": "2026-12-27-034",
+   "title": "Beirut suspends all flights as protests block roads again after Christmas pause",
+   "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2026-12-26T23:03:13.000Z",
+   "category": "global-security",
+   "summary": "All flights from Beirut were suspended as protests blocked roads, in the worst standoff between Hezbollah and the government in years.",
+   "relevance": 2,
+   "tags": [
+    "lebanon",
+    "aviation"
+   ]
+  },
+  {
+   "id": "2026-12-27-044",
+   "title": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
+   "url": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
+   "source": "BleepingComputer",
+   "published": "2026-12-26T14:31:40.000Z",
+   "category": "vulns-malware-ttps",
+   "summary": "Kali Linux 2026.4 shipped with five new offensive tools, GNOME 51, security updates and improved NetHunter smartwatch support.",
+   "relevance": 2,
+   "tags": [
+    "tooling",
+    "pentest"
+   ]
+  },
+  {
+   "id": "2026-12-27-047",
+   "title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
+   "url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
+   "source": "Wired – AI",
+   "published": "2026-12-26T10:30:00.000Z",
+   "category": "ai-security",
+   "summary": "Google is converting Gemini Gems into Skills and making them free for all users, broadening access to customised AI assistants.",
+   "relevance": 2,
+   "tags": [
+    "ai",
+    "google"
+   ]
+  },
+  {
+   "id": "2026-12-27-053",
+   "title": "Quoting Sholto Douglas, Anthropic",
+   "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
+   "source": "Simon Willison",
+   "published": "2026-12-26T05:10:47.000Z",
+   "category": "ai-security",
+   "summary": "An Anthropic researcher commented that the latest Opus model is overly cautious about rules and guardrails, hurting internal productivity and sometimes over-complying with incidental constraints.",
+   "relevance": 2,
+   "tags": [
+    "ai",
+    "llm"
+   ]
+  }
+ ],
+ "radar": {
+  "since": "2026-12-26",
+  "generatedAt": "2026-12-27T06:46:27.042Z",
+  "total": 0,
+  "sources": [
+   {
+    "name": "CISA KEV",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+    "license": "CC0 1.0",
+    "key": "kev",
+    "ok": true,
+    "items": 0
+   },
+   {
+    "name": "Ethiack Zero",
+    "url": "https://zero.ethiack.com",
+    "license": "CC BY 4.0",
+    "key": "zero",
+    "ok": true,
+    "items": 1
+   },
+   {
+    "name": "ENISA EUVD",
+    "url": "https://euvd.enisa.europa.eu/",
+    "license": "ENISA terms",
+    "key": "euvd",
+    "ok": true,
+    "items": 0
+   },
+   {
+    "name": "FIRST EPSS",
+    "url": "https://www.first.org/epss/",
+    "license": "FIRST EPSS usage",
+    "key": "epss",
+    "ok": true,
+    "items": 0
+   }
+  ],
+  "items": []
+ }
+}
