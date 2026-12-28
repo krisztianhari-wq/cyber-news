@@ -1,0 +1,991 @@
+{
+ "date": "2026-12-28",
+ "generatedAt": "2026-12-28T06:46:37.238Z",
+ "model": "claude-opus-5",
+ "editorial": "done",
+ "itemCount": 39,
+ "feeds": [
+  {
+   "name": "Al Jazeera",
+   "ok": true,
+   "items": 12
+  },
+  {
+   "name": "AP News (via Google News)",
+   "ok": true,
+   "items": 8
+  },
+  {
+   "name": "BBC World",
+   "ok": true,
+   "items": 12
+  },
+  {
+   "name": "BleepingComputer",
+   "ok": true,
+   "items": 2
+  },
+  {
+   "name": "BSI Germany",
+   "ok": false,
+   "error": "HTTP 403"
+  },
+  {
+   "name": "CERT-EU",
+   "ok": true,
+   "items": 3
+  },
+  {
+   "name": "CERT-FR",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "CERT.at",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "CISA Advisories",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "CyberScoop",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Dark Reading",
+   "ok": true,
+   "items": 1
+  },
+  {
+   "name": "Defense One",
+   "ok": true,
+   "items": 1
+  },
+  {
+   "name": "DW World",
+   "ok": true,
+   "items": 3
+  },
+  {
+   "name": "EDPB",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "ENISA",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "ESET WeLiveSecurity",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "EU Commission – Digital",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Euractiv (via Google News)",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Euronews – Europe",
+   "ok": false,
+   "error": "HTTP 404"
+  },
+  {
+   "name": "Europol",
+   "ok": true,
+   "items": 3
+  },
+  {
+   "name": "Google Threat Intelligence",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Help Net Security",
+   "ok": true,
+   "items": 4
+  },
+  {
+   "name": "IAPP",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Krebs on Security",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Microsoft Security Blog",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "NCSC UK",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "NKI Hungary",
+   "ok": false,
+   "error": "fetch failed"
+  },
+  {
+   "name": "NPR World",
+   "ok": true,
+   "items": 8
+  },
+  {
+   "name": "OpenAI News",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Politico Europe",
+   "ok": false,
+   "error": "HTTP 403"
+  },
+  {
+   "name": "Rapid7 Blog",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Reuters (via Google News)",
+   "ok": true,
+   "items": 12
+  },
+  {
+   "name": "Reuters World (via Google News)",
+   "ok": true,
+   "items": 12
+  },
+  {
+   "name": "SANS ISC",
+   "ok": true,
+   "items": 1
+  },
+  {
+   "name": "Schneier on Security",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "SecurityWeek",
+   "ok": true,
+   "items": 1
+  },
+  {
+   "name": "Simon Willison",
+   "ok": true,
+   "items": 3
+  },
+  {
+   "name": "Talos Intelligence",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "The Hacker News",
+   "ok": true,
+   "items": 5
+  },
+  {
+   "name": "The Record",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "The Register – Security",
+   "ok": true,
+   "items": 1
+  },
+  {
+   "name": "Unit 42",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Wired – AI",
+   "ok": true,
+   "items": 2
+  },
+  {
+   "name": "Zero Day Initiative",
+   "ok": true,
+   "items": 0
+  }
+ ],
+ "items": [
+  {
+   "id": "2026-12-28-005",
+   "title": "2026-029: Critical Vulnerability in Keycloak",
+   "originalTitle": "2026-029: Critical Vulnerability in Keycloak",
+   "url": "https://cert.europa.eu/publications/security-advisories/2026-029/",
+   "source": "CERT-EU",
+   "published": "2026-12-28T06:45:17.796Z",
+   "category": "vulns-malware-ttps",
+   "summary": "Red Hat disclosed a critical authentication bypass in Keycloak deployments using external identity brokering, allowing impersonation of local users including realm admins. CERT-EU advises immediate patching.",
+   "relevance": 5,
+   "tags": [
+    "cve",
+    "iam",
+    "patch"
+   ]
+  },
+  {
+   "id": "2026-12-28-006",
+   "title": "2026-028: Critical Vulnerability in Cisco ASA and FTD",
+   "originalTitle": "2026-028: Critical Vulnerability in Cisco ASA and FTD",
+   "url": "https://cert.europa.eu/publications/security-advisories/2026-028/",
+   "source": "CERT-EU",
+   "published": "2026-12-28T06:45:17.796Z",
+   "category": "vulns-malware-ttps",
+   "summary": "Cisco advisory covers a critical unauthenticated remote code execution flaw in ASA/FTD software; PSIRT observed active exploitation in November 2026. Fixes are in releases listed in the September 2026 hardening advisory.",
+   "relevance": 5,
+   "tags": [
+    "cve",
+    "cisco",
+    "exploited"
+   ]
+  },
+  {
+   "id": "2026-12-28-007",
+   "title": "2026-027: Critical Vulnerabilities in Citrix NetScaler Products",
+   "originalTitle": "2026-027: Critical Vulnerabilities in Citrix NetScaler Products",
+   "url": "https://cert.europa.eu/publications/security-advisories/2026-027/",
+   "source": "CERT-EU",
+   "published": "2026-12-28T06:45:17.796Z",
+   "category": "vulns-malware-ttps",
+   "summary": "Citrix patched 12 flaws in NetScaler ADC, Gateway and SVM, four critical, enabling authentication bypass, privilege escalation, data access, DoS and possible RCE. No known exploitation reported yet.",
+   "relevance": 5,
+   "tags": [
+    "cve",
+    "citrix",
+    "patch"
+   ]
+  },
+  {
+   "id": "2026-12-28-024",
+   "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
+   "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+   "source": "The Hacker News",
+   "published": "2026-12-28T04:34:56.000Z",
+   "category": "ai-security",
+   "summary": "Mistral AI told customers an unidentified intruder accessed a limited number of Vibe sandboxes in early November; affected workspaces may have held GitHub source code, uploaded files and secrets, with exposure unresolved.",
+   "relevance": 5,
+   "tags": [
+    "ai",
+    "breach",
+    "supply-chain"
+   ]
+  },
+  {
+   "id": "2026-12-28-032",
+   "title": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
+   "url": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
+   "source": "The Hacker News",
+   "published": "2026-12-28T03:49:24.000Z",
+   "category": "vulns-malware-ttps",
+   "summary": "Halo took its hosted PSA platform offline after a public pre-auth exploit chain with working PoC enabled remote code execution on HaloPSA servers, widely used by MSPs for tickets and billing.",
+   "relevance": 5,
+   "tags": [
+    "rce",
+    "msp",
+    "exploit"
+   ]
+  },
+  {
+   "id": "2026-12-28-054",
+   "title": "Vodafone says it was hit by cyberattack before Christmas",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNGJUTlAxVUtGaUJ2aEw3b0VrdU1hTGpHd0E2NmRaMkRNc1JndkVWSHljdFAteExZNmIxcTJzc3ZXa2tuZGFFUlhMMFlZOGN4dmhabGtHTlliY1gzNjNOY1VBZVQtRVU3NE54THRweFpiZXkwa0NJcXMwYU5wVHRjQkk3VDdLcm5teVdweGotSlNRWEVza3dUQ1BEU1FBcG0yaUxpMDFFa1U3ZVRrenloVlFmejJXS2NO?oc=5",
+   "source": "Reuters (via Google News)",
+   "published": "2026-12-28T01:21:55.000Z",
+   "category": "incidents-threats",
+   "summary": "Vodafone confirmed it was hit by a cyberattack shortly before Christmas; details are limited in the report.",
+   "relevance": 5,
+   "tags": [
+    "telecom",
+    "incident"
+   ]
+  },
+  {
+   "id": "2026-12-28-012",
+   "title": "Companies give AI agents human-level access, often without a key security control",
+   "url": "https://www.helpnetsecurity.com/2026/12/28/ory-report-firms-ai-agent-permissions/",
+   "source": "Help Net Security",
+   "published": "2026-12-28T06:00:46.000Z",
+   "category": "ai-security",
+   "summary": "An Ory survey finds organisations granting AI agents human-level or broader permissions are twice as likely to lack at least one control needed to trace or stop those agents; 51% missed at least one of five capabilities.",
+   "relevance": 4,
+   "tags": [
+    "ai",
+    "identity",
+    "governance"
+   ]
+  },
+  {
+   "id": "2026-12-28-013",
+   "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
+   "url": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
+   "source": "The Hacker News",
+   "published": "2026-12-28T05:46:55.000Z",
+   "category": "vulns-malware-ttps",
+   "summary": "A critical Cacti flaw (versions 1.2.0–1.2.31) lets unauthenticated attackers create permanent admin accounts on nginx/PHP-FPM setups that do not verify file existence before passing requests.",
+   "relevance": 4,
+   "tags": [
+    "cve",
+    "cacti",
+    "auth-bypass"
+   ]
+  },
+  {
+   "id": "2026-12-28-014",
+   "title": "Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026",
+   "url": "https://www.securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026/",
+   "source": "SecurityWeek",
+   "published": "2026-12-28T05:41:08.000Z",
+   "category": "incidents-threats",
+   "summary": "Canadian operator Rogers disclosed its second breach of 2026 after intruders accessed an internal system holding internet and TV customer data in three provinces.",
+   "relevance": 4,
+   "tags": [
+    "telecom",
+    "data-breach"
+   ]
+  },
+  {
+   "id": "2026-12-28-027",
+   "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
+   "url": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
+   "source": "The Hacker News",
+   "published": "2026-12-28T04:16:20.000Z",
+   "category": "vulns-malware-ttps",
+   "summary": "A critical Apache ActiveMQ Classic flaw allows unauthenticated RCE where a WebSocket connector is enabled and reachable; fixed in 5.19.13 and 6.4.1, disclosed alongside 11 Apache Airflow provider advisories.",
+   "relevance": 4,
+   "tags": [
+    "cve",
+    "rce",
+    "apache"
+   ]
+  },
+  {
+   "id": "2026-12-28-047",
+   "title": "Hackers breached Samsung Electronics' systems by infiltrating vendor, MP says",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZC10RXJ3TWtUNjg3MG5SSnh4NFBidVM0QWNhSHJGWDFhRm04QmtpQmVoVXZzcTF3MUZMQjc5WU5VcHZkdEJocUc2a2VveGF4eEdMcWNmS1ZWVzBpeW1yY0FOU3pQVUxFVmQwcDNFel9NRmE2bU85a0lSNXYtWk1hLW1ZS3NuX3lJcVczM3pXaHRKU2duc2lvcncwVWxyTTVUcWhkQnEwaDU4NlBPZjItSEFmRWpaVGNOMjVUOEptR3JINVV5NVlF?oc=5",
+   "source": "Reuters (via Google News)",
+   "published": "2026-12-28T02:10:23.000Z",
+   "category": "incidents-threats",
+   "summary": "A South Korean MP said hackers breached Samsung Electronics' systems by first compromising a vendor, underlining third-party risk.",
+   "relevance": 4,
+   "tags": [
+    "supply-chain",
+    "breach"
+   ]
+  },
+  {
+   "id": "2026-12-28-048",
+   "title": "France's Mistral says security incident hit sandboxes",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWFI0RHpqbEw2WUNwM2FlbTdGQkhsME8xaU8wekFhRU10N2RmZ2prMlozSmd3ZWVQWVM0RjU4RUJGeE1IT1lIU21MZDhtRTZlMTdlSVR4c29QYk45VmhFakxiVnZxYXl1NnNoMVg0czJWZWY1c3BxUUdNeUNlUlN2eHhxWmdGMW5YbTR6NjUySVNVRU1CX1A4N3IwSjhKNU1JZklld2NWSnY?oc=5",
+   "source": "Reuters (via Google News)",
+   "published": "2026-12-28T02:10:14.000Z",
+   "category": "ai-security",
+   "summary": "French AI vendor Mistral confirmed a security incident affecting its sandbox environments.",
+   "relevance": 4,
+   "tags": [
+    "ai",
+    "incident",
+    "eu"
+   ]
+  },
+  {
+   "id": "2026-12-28-056",
+   "title": "AI-powered hack hits over 50 Chinese payment firms, Caixin reports",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMHpHQzA2YW5HblB1Ui10N3o1OWZXMlNpc3FzMjVMcFg3eTJ2ajBQWXh0bkx6cS1uVGk0S00wdHVydF9iaDhqODdZend3QW1SUmYxcGlPNy00TWRBRFdjX1dPRkg5WnNvQlYwRlE5cXVoandzdjB3Y1NaaUtFM3laYXdOYnRpeFl4R0FLU1VHc1BObDhrR3VkdVhLSHM1QjlFeVNsWDhUZHN2WjYyeWNpaDZ4bkk1RWt2Smc?oc=5",
+   "source": "Reuters (via Google News)",
+   "published": "2026-12-28T00:35:21.000Z",
+   "category": "ai-security",
+   "summary": "Caixin reports an AI-powered attack campaign affected more than 50 Chinese payment companies.",
+   "relevance": 4,
+   "tags": [
+    "ai",
+    "fintech",
+    "campaign"
+   ]
+  },
+  {
+   "id": "2026-12-28-003",
+   "title": "Beyond money laundering: Europol exposes the financial architecture of organised crime",
+   "url": "https://www.europol.europa.eu/media-press/newsroom/news/beyond-money-laundering-europol-exposes-financial-architecture-of-organised-crime",
+   "source": "Europol",
+   "published": "2026-12-28T06:45:18.639Z",
+   "category": "eu-threat-landscape",
+   "summary": "Europol published its European Financial and Economic Crime Threat Assessment 2026, describing how criminal networks exploit complex financial structures across the EU beyond classic money laundering.",
+   "relevance": 3,
+   "tags": [
+    "europol",
+    "financial-crime",
+    "report"
+   ]
+  },
+  {
+   "id": "2026-12-28-010",
+   "title": "Free open-source scanner finds AWS roles that can make themselves admin",
+   "url": "https://www.helpnetsecurity.com/2026/12/28/pathbreak-audit-aws-privilege-escalation/",
+   "source": "Help Net Security",
+   "published": "2026-12-28T06:30:17.000Z",
+   "category": "vulns-malware-ttps",
+   "summary": "Pathbreak released pathbreak-audit, an open-source tool that audits AWS IAM policies for privilege-escalation paths and suggests least-privilege remediations.",
+   "relevance": 3,
+   "tags": [
+    "cloud",
+    "iam",
+    "tooling"
+   ]
+  },
+  {
+   "id": "2026-12-28-022",
+   "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+   "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2026-12-28T04:52:41.000Z",
+   "category": "policy-regulation",
+   "summary": "Trump said he will not sign a bill tightening AI chip export limits, arguing it would damage US-China relations, but will let it become law without his signature.",
+   "relevance": 3,
+   "tags": [
+    "ai-chips",
+    "export-control",
+    "policy"
+   ]
+  },
+  {
+   "id": "2026-12-28-031",
+   "title": "Trump will not sign China AI chip bill but will let it become law",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMlI1em1EMVhDMS1PYVhCSktsS0hUQUNaSHdIeUw5dTQyUTlHOF8tRlc3ZG1JRnFHNnBGallLSERvYnJNT1VHeWJNajBsUFhSaExGeXBYdGx0UnlIZE5fQVRRX0d1anBkbkVGdTZSbjhCejdIM2NUUjBlV3dhaDlPbGFydFRqUDd6cC1oWTl5RUQwSDd6eHNRZm9uVzNLM2VYOC1nTjlOV1lUaUpLMmh2RlJBa0tQUnZ2WXVEag?oc=5",
+   "source": "Reuters World (via Google News)",
+   "published": "2026-12-28T03:53:17.000Z",
+   "category": "policy-regulation",
+   "summary": "Reuters reports Trump will allow the China AI chip export bill to become law without signing it.",
+   "relevance": 3,
+   "tags": [
+    "export-control",
+    "ai-chips"
+   ]
+  },
+  {
+   "id": "2026-12-28-038",
+   "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
+   "url": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
+   "source": "The Hacker News",
+   "published": "2026-12-28T03:04:29.000Z",
+   "category": "vulns-malware-ttps",
+   "summary": "CVE-2026-160591 (CVSS 8.5) in terminal Vim allows OS command execution when a crafted text file is opened, even with strict modeline checks; fixed in patch 9.2.1608.",
+   "relevance": 3,
+   "tags": [
+    "cve",
+    "vim",
+    "patch"
+   ]
+  },
+  {
+   "id": "2026-12-28-040",
+   "title": "Malaysia's Maybank restricts web banking in Singapore after cyberattack",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQeHRMQ2ozenh5WG91X19OYk8wdmlGWUgyckpiWUhtU2JTMkhDOTBnOUJUOF9pM1U4cXN2UEVqcjI3YlBhSTNFUUVYTnZadnZHX25zYVpuTVdCZFcyWjlNT1VxV2FDT3FncUZBVjNFd3BYRTIzSVpzWXFidC1WWUtuSHdTLTkwWThpQlhzS1BXcjRGS09wZ1huM3F5dFlVZnJvaWk2NGNHMTFMdjVFWDl6R2plaFR5bWoyeGZqRzc2MA?oc=5",
+   "source": "Reuters (via Google News)",
+   "published": "2026-12-28T02:46:21.000Z",
+   "category": "incidents-threats",
+   "summary": "Maybank restricted web banking services in Singapore following a cyberattack.",
+   "relevance": 3,
+   "tags": [
+    "finance",
+    "incident"
+   ]
+  },
+  {
+   "id": "2026-12-28-043",
+   "title": "Singapore cyber breach led to unauthorised transfers, says Malayan Banking",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOVVRCNXF0NERKUlZJMTFxLUc1MjJvZkZXR3gzYlFYS1Y5WklPWVk5b0dEdmxfcXF6dmJjd0MyWEF5QVFaenZRLVdUaGpzXzRtOXpObDFnTG5jSFJUSlhSWFZfelBfdHBlRi1GUEpyYWVRX3VVeWtwWkFaTFIzM093RkN0cW9jV2cxaUI5dE5NRnlteFNNRF9QNkV3dDlqY0NNajhSMnJ4WVNBZWpHSkpFM01vUEpGeFpsMkpqNkF1WHpLaWFjcmZj?oc=5",
+   "source": "Reuters (via Google News)",
+   "published": "2026-12-28T02:37:31.000Z",
+   "category": "incidents-threats",
+   "summary": "Malayan Banking said the Singapore cyber breach resulted in unauthorised transfers.",
+   "relevance": 3,
+   "tags": [
+    "finance",
+    "fraud"
+   ]
+  },
+  {
+   "id": "2026-12-28-044",
+   "title": "China submits draft AI bill to top legislature for first review, Xinhua reports",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPN3M0YlZWdWhPZEV4LVc5TUUxaC12THVZY3Y1c3lYS1dIaThpeXp4X2g0MHZ5S2JwZ0lrZ0t3dzI1NW81UEl1ZVBQSkxfOEE5WDc2MFFLUml1dVU4VlFXcm9ucmNWODRHQ0JqOHJWb0g1LTNVU0RvTm1iRUJpUHJlZDJqdUw1aVdhS3VySlJyVk9DR1l4bHRFWXRfY1BoWEZpOXVwSFcwbWVvRUptQ3JoVzRpeHl1bElBOUE?oc=5",
+   "source": "Reuters (via Google News)",
+   "published": "2026-12-28T02:28:57.000Z",
+   "category": "policy-regulation",
+   "summary": "China submitted a draft AI law to its top legislature for a first review, according to Xinhua.",
+   "relevance": 3,
+   "tags": [
+    "ai",
+    "regulation",
+    "china"
+   ]
+  },
+  {
+   "id": "2026-12-28-055",
+   "title": "Axis Bank says it detected cybersecurity incident but no impact on operations",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQN29Tc2ZMN0cxSkU5VC1WYWg1MlUyeHdDOW52UGVCMGg4ZFhTclV5eTc4WVBNNmNQbDhDOWFzeE9oUk9LSjZoMktLdkJjMzF6c2FFZi1JZFdIb2xkSUxybk5QakYyLUFiLWN2aXZTUm1DLTJPcW5JbjNKdFRlQUVXSkVQemZCUktfSkpTWTVHSWRqUzFfenVCUnprOElFdjVRTlRjY2Jqbm4xYndQOFdFczZjb3poVVRiV0E?oc=5",
+   "source": "Reuters (via Google News)",
+   "published": "2026-12-28T00:56:54.000Z",
+   "category": "incidents-threats",
+   "summary": "Axis Bank said it detected a cybersecurity incident with no impact on operations, amid a cluster of Indian banking incidents.",
+   "relevance": 3,
+   "tags": [
+    "finance",
+    "incident"
+   ]
+  },
+  {
+   "id": "2026-12-28-062",
+   "title": "Wireshark 5.0.1 Released, (Sun, Dec 27th)",
+   "url": "https://isc.sans.edu/diary/rss/33656",
+   "source": "SANS ISC",
+   "published": "2026-12-27T09:37:43.000Z",
+   "category": "vulns-malware-ttps",
+   "summary": "Wireshark 5.0.1 fixes 17 vulnerabilities and 8 bugs; analyst workstations should be updated.",
+   "relevance": 3,
+   "tags": [
+    "patch",
+    "tooling"
+   ]
+  },
+  {
+   "id": "2026-12-28-002",
+   "title": "How Europe tracks down its wanted fugitives",
+   "url": "https://www.europol.europa.eu/media-press/newsroom/news/how-europe-tracks-down-its-wanted-fugitives",
+   "source": "Europol",
+   "published": "2026-12-28T06:45:18.639Z",
+   "category": "eu-threat-landscape",
+   "summary": "Europol's ENFAST network reports 30 fugitives arrested between September and November 2026 in an operation coordinated from Spain with investigators from six European countries.",
+   "relevance": 2,
+   "tags": [
+    "europol",
+    "law-enforcement"
+   ]
+  },
+  {
+   "id": "2026-12-28-008",
+   "title": "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips",
+   "url": "https://www.npr.org/2026/12/28/nx-s1-6093808/singapore-megaspeed-nvidia-chips",
+   "source": "NPR World",
+   "published": "2026-12-28T06:31:56.000Z",
+   "category": "global-security",
+   "summary": "Singapore charged Megaspeed International over alleged fraudulent purchases and transfers of servers containing Nvidia AI chips, tied to a wider US investigation.",
+   "relevance": 2,
+   "tags": [
+    "export-control",
+    "ai-chips"
+   ]
+  },
+  {
+   "id": "2026-12-28-016",
+   "title": "Singapore prosecutors charge Megaspeed in case linked to Nvidia chips",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUVczQmctcE44Z2d4OE1qdEJJX015Z1VnTGpWNklKV0R5MHJickpYRzU4YkdncERmc2dLcjNZWDFXZk04X0ttVEdvcEVMT0pKanN5QktuWlVaX0lxTEtRb2ppcmdVTGVnU0ktMXpwS296SUNldGNtVTl3d00ybkU0WEtFa0thalJzWnNqVVJDUno4OXU2MnpuSlN4RzVfRVc1Tkdwdndqdm9SQTQyQnNlUkIyMkl3MWw5VjlBWkRsdjBPTFN0MnREcnZB?oc=5",
+   "source": "Reuters World (via Google News)",
+   "published": "2026-12-28T05:32:24.000Z",
+   "category": "global-security",
+   "summary": "Singapore prosecutors filed charges against Megaspeed in the case linked to Nvidia chip transfers.",
+   "relevance": 2,
+   "tags": [
+    "export-control",
+    "ai-chips"
+   ]
+  },
+  {
+   "id": "2026-12-28-017",
+   "title": "CISOs on when to trust AI, which flaws need fixing first and where money should go",
+   "url": "https://www.helpnetsecurity.com/2026/12/28/ciso-cybersecurity-insights-interviews/",
+   "source": "Help Net Security",
+   "published": "2026-12-28T05:30:31.000Z",
+   "category": "incidents-threats",
+   "summary": "Help Net Security interview round-up with CISOs on AI governance, vulnerability prioritisation, OT security and the expanding security leadership role.",
+   "relevance": 2,
+   "tags": [
+    "ciso",
+    "ai",
+    "governance"
+   ]
+  },
+  {
+   "id": "2026-12-28-020",
+   "title": "The old data you delete today could be what AI needs tomorrow",
+   "url": "https://www.helpnetsecurity.com/2026/12/28/storage-data-retention/",
+   "source": "Help Net Security",
+   "published": "2026-12-28T05:00:31.000Z",
+   "category": "ai-security",
+   "summary": "Seagate survey of technology leaders finds organisations deleting old data to cut storage costs later regret it as AI projects need that data.",
+   "relevance": 2,
+   "tags": [
+    "ai",
+    "data-governance"
+   ]
+  },
+  {
+   "id": "2026-12-28-021",
+   "title": "Trump calls Taiwan part of China in social media post",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNYmtYd0VrRldMdk5kbUp0cUlrallhUE92N0lQdlppX0lHc1luZnN2YnBJZ3dUVG5lNzg0QWItaU50d1dkb3ZYMFRpNzlxeDJPUGlGQ1NOMVJxanVUX3pxeWJuQS0wMldYSEV6MTVYamN0TVZ0ZkFyeFdXV3FsS1VJT2FNdkdwNUJHZVpXQzYzYkFRbTREX1RWblJ6dw?oc=5",
+   "source": "Reuters World (via Google News)",
+   "published": "2026-12-28T04:54:59.000Z",
+   "category": "global-security",
+   "summary": "US President Trump described Taiwan as part of China in a social media post.",
+   "relevance": 2,
+   "tags": [
+    "geopolitics"
+   ]
+  },
+  {
+   "id": "2026-12-28-023",
+   "title": "Indian shares edge lower as banks slip on cybersecurity incidents",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdW90N1pPeWVHdHZWaTE2dWVmdE51UjdKamI0T1pHcUEzaUdQdnF3bm92Mm1KeTZiUmZSRWs5MFJjWEY3NjRrQlBtU3JVOWUxZ2hPSEJhQUVUb1VlQ2dYTlpBU3U1QUp3VnNwbHhFZ0JTVU9NR05FRHZNM3l5N2hoTVRlbk02eUVhd2tueURJLWx1UzBON0E?oc=5",
+   "source": "Reuters World (via Google News)",
+   "published": "2026-12-28T04:35:35.000Z",
+   "category": "global-security",
+   "summary": "Indian equities slipped as bank shares fell following disclosed cybersecurity incidents in the sector.",
+   "relevance": 2,
+   "tags": [
+    "finance",
+    "incident"
+   ]
+  },
+  {
+   "id": "2026-12-28-028",
+   "title": "Russia won't agree to a permanent ceasefire, Lavrov tells TASS",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNdWVJTFVQaWE3MWZDTVVjTmdhRk83MUE4ZDNYcFJWTm1LYXMtNkxPa1VjTUdoN0ZHQnR6Y3M5WGhMUVNLYnZaWUJDX2FzdktrYXNpbkJCTWN2MXNUQWo3NHI1X2JJRV85WlRkR3NxeXBFQlA2XzJxNEpIT1dXT0RDSGV5aE1nX2tiTGExYml5TkwxUUE4R2RZMW5LU2xsSzNwUF9pakZ2TQ?oc=5",
+   "source": "Reuters World (via Google News)",
+   "published": "2026-12-28T04:07:52.000Z",
+   "category": "global-security",
+   "summary": "Russian Foreign Minister Lavrov told TASS Moscow will not agree to a permanent ceasefire.",
+   "relevance": 2,
+   "tags": [
+    "russia",
+    "ukraine"
+   ]
+  },
+  {
+   "id": "2026-12-28-035",
+   "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+   "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2026-12-28T03:37:58.000Z",
+   "category": "global-security",
+   "summary": "Singapore became the first jurisdiction to charge Megaspeed in the Nvidia chip smuggling scandal.",
+   "relevance": 2,
+   "tags": [
+    "export-control",
+    "ai-chips"
+   ]
+  },
+  {
+   "id": "2026-12-28-036",
+   "title": "Singapore charges Megaspeed with illegally transferring Nvidia chips",
+   "url": "https://www.aljazeera.com/economy/2026/12/28/singapore-charges-megaspeed-with-illegally-transferring-nvidia-chips?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-28T03:36:30.000Z",
+   "category": "global-security",
+   "summary": "Singapore charged Megaspeed with illegally transferring Nvidia chips, the first such prosecution globally.",
+   "relevance": 2,
+   "tags": [
+    "export-control",
+    "ai-chips"
+   ]
+  },
+  {
+   "id": "2026-12-28-037",
+   "title": "Serbia's student-led movement declares victory in presidential election",
+   "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2026-12-28T03:10:33.000Z",
+   "category": "global-security",
+   "summary": "Serbia's student-led movement declared victory in the presidential election, with candidate Radomir Saičić at 83.7% per preliminary CRTA data.",
+   "relevance": 2,
+   "tags": [
+    "europe",
+    "politics"
+   ]
+  },
+  {
+   "id": "2026-12-28-041",
+   "title": "Singapore charges Megaspeed with two offences under law to confiscate crime proceeds",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPU2FvZDFDTVhoeV9TNzJsZV9HTUlGQzhYLTZSM3l2TVpQeEdEcHVtNG1KRDQ2V1E5eHNBREd0T3BpYTJSWlp5eWU4NVlLbzh0SE10dEtJb2RDdk5vVW9xVXpUaU1MbzF4dElmZS1YNGF2eGExUWRVWFZ2MUg3TUVWV19RQVh2ZGJ2bVVfUmJZd1h6WmtHbzI0dkJwNHV1YkNqOTFmTTBOT3ZlVmthNHRNSHE4VGZkdFY5RnQ4RHJmOTJmX2luT3c?oc=5",
+   "source": "Reuters (via Google News)",
+   "published": "2026-12-28T02:42:10.000Z",
+   "category": "global-security",
+   "summary": "Singapore charged Megaspeed with two offences under legislation on confiscating proceeds of crime.",
+   "relevance": 2,
+   "tags": [
+    "export-control",
+    "legal"
+   ]
+  },
+  {
+   "id": "2026-12-28-042",
+   "title": "US asked Iran for direct talks, says senior Iranian official",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWThzMHpGdDNFNk5uaENJbVgwem5GNGNqRlJXa3JmaGdpOUd1S0ZDM2daN2tLMmRaVEI2a0JMeHVzai16azBfLTRTQUo0Rmh6d0Q0YkxpU212dlJ4RmhMbnA5LWZzTXFjTU8xUEZ0TDFTTmZuU2FfcUZzYUxlTGJLaGItYTAyS3IyRzZkNW9WbVJuVkZHdVlsRWUxdW9GWlhEekNPMHpXUFp3TmNjakE?oc=5",
+   "source": "Reuters World (via Google News)",
+   "published": "2026-12-28T02:42:00.000Z",
+   "category": "global-security",
+   "summary": "A senior Iranian official said the US requested direct talks.",
+   "relevance": 2,
+   "tags": [
+    "geopolitics",
+    "iran"
+   ]
+  },
+  {
+   "id": "2026-12-28-050",
+   "title": "Electrolux says cyberattack on Australian online stores may impact 18,000 customers",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNSW1pYkRzYnRRTGFFckQwanlvckxNTGNkWjR5YjJBcThTazJTYU5RT3ZYanlOWmZZa1BwaDMxRzJydTlTUVkzeTFNOFVCT2UxSTZlTmFReEx0X0l0RHdZZ1M5MW1DUDBRTmJQQWw2bE5nS0N5VllvQlZZTnA2Yzdab2xWbXhFdzFQUlE0TkNETUljdnhVRWdyNXNIVlU3a3hWVk5sQzFNeVZfTTVYMjZ3c1diSk44U0ROamJEWUV6NVlRZVhJcEY3eHA0MjE?oc=5",
+   "source": "Reuters (via Google News)",
+   "published": "2026-12-28T02:02:58.000Z",
+   "category": "incidents-threats",
+   "summary": "Electrolux said a cyberattack on its Australian online stores may have affected 18,000 customers.",
+   "relevance": 2,
+   "tags": [
+    "retail",
+    "data-breach"
+   ]
+  },
+  {
+   "id": "2026-12-28-058",
+   "title": "Endings and Beginnings",
+   "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
+   "source": "Simon Willison",
+   "published": "2026-12-27T11:54:04.000Z",
+   "category": "ai-security",
+   "summary": "Armin Ronacher's year-end reflection on the state of agentic software engineering and what should come next.",
+   "relevance": 2,
+   "tags": [
+    "ai",
+    "opinion"
+   ]
+  },
+  {
+   "id": "2026-12-28-061",
+   "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
+   "url": "https://simonwillison.net/2026/Dec/27/hn-51072289/",
+   "source": "Simon Willison",
+   "published": "2026-12-27T10:05:56.000Z",
+   "category": "ai-security",
+   "summary": "Commentary on how coding agents reduce tolerance for technical debt by making refactoring cheap.",
+   "relevance": 2,
+   "tags": [
+    "ai",
+    "engineering"
+   ]
+  }
+ ],
+ "radar": {
+  "since": "2026-12-27",
+  "generatedAt": "2026-12-28T06:46:37.238Z",
+  "total": 9,
+  "sources": [
+   {
+    "name": "CISA KEV",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+    "license": "CC0 1.0",
+    "key": "kev",
+    "ok": true,
+    "items": 0
+   },
+   {
+    "name": "Ethiack Zero",
+    "url": "https://zero.ethiack.com",
+    "license": "CC BY 4.0",
+    "key": "zero",
+    "ok": true,
+    "items": 9
+   },
+   {
+    "name": "ENISA EUVD",
+    "url": "https://euvd.enisa.europa.eu/",
+    "license": "ENISA terms",
+    "key": "euvd",
+    "ok": true,
+    "items": 0
+   },
+   {
+    "name": "FIRST EPSS",
+    "url": "https://www.first.org/epss/",
+    "license": "FIRST EPSS usage",
+    "key": "epss",
+    "ok": true,
+    "items": 2
+   }
+  ],
+  "items": [
+   {
+    "cve": "CVE-2026-160155",
+    "title": "Hard-coded cryptographic key in GACWR OpenUBA",
+    "vendor": "GACWR",
+    "product": "OpenUBA",
+    "summary": "GACWR OpenUBA 0.0.2-r1 contains an embedded cryptographic key in its authentication code. A remote unauthenticated attacker who obtains that key may be able to undermine protections that depend on it, particularly where the affected authentication functionality is exposed.",
+    "zeroExploit": "2026-12-27",
+    "cvss": 7.3,
+    "mitigation": "Restrict network access to OpenUBA authentication endpoints and rotate keys, credentials, and tokens that may rely on the embedded key. No fixed version is recorded; review deployments for the affected release and repla…",
+    "epss": 0.00409,
+    "epssPct": 0.36696,
+    "signals": [
+     "zero"
+    ],
+    "links": {
+     "cve": "https://www.cve.org/CVERecord?id=CVE-2026-160155",
+     "zero": "https://zero.ethiack.com/e/CVE-2026-160155"
+    }
+   },
+   {
+    "cve": "CVE-2026-160153",
+    "title": "Hard-coded cryptographic key in spring-boot-realworld-example-app",
+    "vendor": "gothinkster",
+    "product": "spring-boot-realworld-example-app",
+    "summary": "gothinkster spring-boot-realworld-example-app contains a hard-coded cryptographic key in src/main/resources/application.properties through commit ee17e31aafe733d98c4853c8b9a74d7f2f6c924a. A remote attacker may be able to abuse the known key where the affected application is reachable.",
+    "zeroExploit": "2026-12-27",
+    "cvss": 7.3,
+    "mitigation": "Replace the hard-coded key with a unique secret supplied through protected configuration, and rotate any key previously deployed. Restrict public access to affected deployments until the configuration has been corrected.",
+    "epss": 0.00288,
+    "epssPct": 0.22232,
+    "signals": [
+     "zero"
+    ],
+    "links": {
+     "cve": "https://www.cve.org/CVERecord?id=CVE-2026-160153",
+     "zero": "https://zero.ethiack.com/e/CVE-2026-160153"
+    }
+   },
+   {
+    "cve": "CVE-2026-149118",
+    "title": "Improper transport-factory selection in ActiveMQ WebSocket",
+    "vendor": "Apache Software Foundation",
+    "product": "Apache ActiveMQ HTTP",
+    "summary": "Apache ActiveMQ HTTP, OSGi, All, and broker packages from 5.14.0 through 5.19.12, or from 6.0.0 through 6.4.0, are affected when an accessible WS or WSS connector is enabled. A remote unauthenticated attacker could make the broker process untrusted configuration and potentially run code with the broker process identit…",
+    "zeroExploit": "2026-12-27",
+    "mitigation": "Upgrade to Apache ActiveMQ 5.19.13 or 6.4.1. Until upgraded, disable WS/WSS connectors or restrict them so untrusted networks cannot reach them.",
+    "signals": [
+     "zero"
+    ],
+    "links": {
+     "cve": "https://www.cve.org/CVERecord?id=CVE-2026-149118",
+     "zero": "https://zero.ethiack.com/e/CVE-2026-149118"
+    }
+   },
+   {
+    "cve": "CVE-2026-149112",
+    "title": "LDAP authentication bypass in Apache ActiveMQ JAAS",
+    "vendor": "Apache Software Foundation",
+    "product": "Apache ActiveMQ JAAS",
+    "summary": "Apache ActiveMQ JAAS deployments using LDAPLoginModule or EncryptableLDAPLoginModule are affected when userSearchMatching is absent or empty. An unauthenticated client may be accepted as a supplied username and access functions that require only an authenticated connection. LDAP group membership and destination ACLs r…",
+    "zeroExploit": "2026-12-27",
+    "mitigation": "Upgrade ActiveMQ JAAS, ActiveMQ All, or Apache ActiveMQ to 5.19.13 or 6.4.1. Until upgraded, ensure LDAP login-module configurations define a non-empty userSearchMatching value.",
+    "signals": [
+     "zero"
+    ],
+    "links": {
+     "cve": "https://www.cve.org/CVERecord?id=CVE-2026-149112",
+     "zero": "https://zero.ethiack.com/e/CVE-2026-149112"
+    }
+   },
+   {
+    "cve": "CVE-2026-160188",
+    "title": "Missing authentication in Gorush routerEngine",
+    "vendor": "appleboy",
+    "product": "Gorush",
+    "summary": "Gorush versions through 1.23.0 contain an authentication omission in the routerEngine setup. An unauthenticated remote party may access affected service functionality without the intended authentication if they can connect to a deployed Gorush instance.",
+    "zeroExploit": "2026-12-27",
+    "cvss": 7.3,
+    "mitigation": "Apply upstream patch 61d8a5ab8bff98d82ef74206bb464d1338f8c6f7. Until patched, restrict network access to Gorush instances to trusted clients and networks.",
+    "signals": [
+     "zero"
+    ],
+    "links": {
+     "cve": "https://www.cve.org/CVERecord?id=CVE-2026-160188",
+     "zero": "https://zero.ethiack.com/e/CVE-2026-160188"
+    }
+   },
+   {
+    "cve": "CVE-2026-160567",
+    "title": "Missing authentication in OpenCOOP opencode-plugin",
+    "vendor": "Pajand",
+    "product": "opencoop",
+    "summary": "OpenCOOP opencode-plugin versions earlier than 1.15.0 fail to enforce authentication for MCP and related UI endpoints when run in host mode. An attacker able to reach the service, including through an externally reachable listener or tunnel, could invoke tool functions, access or modify workspace data, inspect configu…",
+    "zeroExploit": "2026-12-27",
+    "cvss": 9.1,
+    "mitigation": "Upgrade opencoop to version 1.15.0 or later. Until the upgrade is complete, restrict host-mode listeners and tunnels to trusted, authenticated networks and users.",
+    "signals": [
+     "zero"
+    ],
+    "links": {
+     "cve": "https://www.cve.org/CVERecord?id=CVE-2026-160567",
+     "zero": "https://zero.ethiack.com/e/CVE-2026-160567"
+    }
+   },
+   {
+    "cve": "CVE-2026-160558",
+    "title": "Unauthenticated local file read in OSHMI proxy endpoint",
+    "vendor": "riclolsen",
+    "product": "OSHMI",
+    "summary": "OSHMI through 6.32 is affected by a URL validation flaw in its proxy endpoint. An unauthenticated remote attacker may use the endpoint to obtain local files that the web-server process can read, if the endpoint is network-accessible.",
+    "zeroExploit": "2026-12-27",
+    "cvss": 8.7,
+    "mitigation": "Restrict access to the OSHMI proxy endpoint to trusted users and networks, or remove public exposure until an update is available. Run the web service with the least filesystem privilege needed.",
+    "signals": [
+     "zero"
+    ],
+    "links": {
+     "cve": "https://www.cve.org/CVERecord?id=CVE-2026-160558",
+     "zero": "https://zero.ethiack.com/e/CVE-2026-160558"
+    }
+   },
+   {
+    "cve": "CVE-2026-160168",
+    "title": "Hard-coded JWT key in nodejs-koa-blog",
+    "vendor": "lfb",
+    "product": "nodejs-koa-blog",
+    "summary": "nodejs-koa-blog through commit da843d1e6a8fbb741f559884dc19d6b293d3fc64 uses a hard-coded cryptographic key in its JWT authentication configuration. A remote attacker may be able to abuse JWT authentication where an affected deployment exposes the application.",
+    "zeroExploit": "2026-12-27",
+    "cvss": 7.3,
+    "mitigation": "Replace the configured JWT signing key with a unique secret stored outside the repository, and rotate any tokens and keys that may have used the embedded value. Restrict public access to affected deployments until the p…",
+    "signals": [
+     "zero"
+    ],
+    "links": {
+     "cve": "https://www.cve.org/CVERecord?id=CVE-2026-160168",
+     "zero": "https://zero.ethiack.com/e/CVE-2026-160168"
+    }
+   },
+   {
+    "cve": "CVE-2026-160167",
+    "title": "Hard-coded cryptographic key in CrazyCar Server",
+    "vendor": "TastSong",
+    "product": "CrazyCar",
+    "summary": "CrazyCar Server releases through 9.6.0 are affected by a hard-coded cryptographic key in its utility code. A remote attacker may be able to abuse the exposed key material; exposure requires a reachable affected Server deployment.",
+    "zeroExploit": "2026-12-27",
+    "cvss": 7.3,
+    "mitigation": "Treat CrazyCar Server versions through 9.6.0 as exposed and restrict public network access to the service. Rotate any keys or secrets that may rely on the embedded key, and obtain a vendor-verified update before relying…",
+    "signals": [
+     "zero"
+    ],
+    "links": {
+     "cve": "https://www.cve.org/CVERecord?id=CVE-2026-160167",
+     "zero": "https://zero.ethiack.com/e/CVE-2026-160167"
+    }
+   }
+  ]
+ }
+}
