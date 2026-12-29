@@ -1,0 +1,967 @@
+{
+ "date": "2026-12-29",
+ "generatedAt": "2026-12-29T06:46:38.869Z",
+ "model": "claude-opus-5",
+ "editorial": "done",
+ "itemCount": 34,
+ "feeds": [
+  {
+   "name": "Al Jazeera",
+   "ok": true,
+   "items": 12
+  },
+  {
+   "name": "AP News (via Google News)",
+   "ok": true,
+   "items": 12
+  },
+  {
+   "name": "BBC World",
+   "ok": true,
+   "items": 12
+  },
+  {
+   "name": "BleepingComputer",
+   "ok": true,
+   "items": 8
+  },
+  {
+   "name": "BSI Germany",
+   "ok": false,
+   "error": "HTTP 403"
+  },
+  {
+   "name": "CERT-EU",
+   "ok": true,
+   "items": 3
+  },
+  {
+   "name": "CERT-FR",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "CERT.at",
+   "ok": true,
+   "items": 1
+  },
+  {
+   "name": "CISA Advisories",
+   "ok": true,
+   "items": 1
+  },
+  {
+   "name": "CyberScoop",
+   "ok": true,
+   "items": 1
+  },
+  {
+   "name": "Dark Reading",
+   "ok": true,
+   "items": 3
+  },
+  {
+   "name": "Defense One",
+   "ok": true,
+   "items": 3
+  },
+  {
+   "name": "DW World",
+   "ok": true,
+   "items": 6
+  },
+  {
+   "name": "EDPB",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "ENISA",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "ESET WeLiveSecurity",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "EU Commission – Digital",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Euractiv (via Google News)",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Euronews – Europe",
+   "ok": false,
+   "error": "HTTP 404"
+  },
+  {
+   "name": "Europol",
+   "ok": true,
+   "items": 3
+  },
+  {
+   "name": "Google Threat Intelligence",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Help Net Security",
+   "ok": true,
+   "items": 8
+  },
+  {
+   "name": "IAPP",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Krebs on Security",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Microsoft Security Blog",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "NCSC UK",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "NKI Hungary",
+   "ok": false,
+   "error": "fetch failed"
+  },
+  {
+   "name": "NPR World",
+   "ok": true,
+   "items": 10
+  },
+  {
+   "name": "OpenAI News",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Politico Europe",
+   "ok": false,
+   "error": "HTTP 403"
+  },
+  {
+   "name": "Rapid7 Blog",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Reuters (via Google News)",
+   "ok": true,
+   "items": 12
+  },
+  {
+   "name": "Reuters World (via Google News)",
+   "ok": true,
+   "items": 12
+  },
+  {
+   "name": "SANS ISC",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Schneier on Security",
+   "ok": true,
+   "items": 1
+  },
+  {
+   "name": "SecurityWeek",
+   "ok": true,
+   "items": 6
+  },
+  {
+   "name": "Simon Willison",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Talos Intelligence",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "The Hacker News",
+   "ok": true,
+   "items": 12
+  },
+  {
+   "name": "The Record",
+   "ok": true,
+   "items": 5
+  },
+  {
+   "name": "The Register – Security",
+   "ok": true,
+   "items": 3
+  },
+  {
+   "name": "Unit 42",
+   "ok": true,
+   "items": 1
+  },
+  {
+   "name": "Wired – AI",
+   "ok": true,
+   "items": 2
+  },
+  {
+   "name": "Zero Day Initiative",
+   "ok": true,
+   "items": 0
+  }
+ ],
+ "items": [
+  {
+   "id": "2026-12-29-005",
+   "title": "2026-029: Critical Vulnerability in Keycloak",
+   "originalTitle": "2026-029: Critical Vulnerability in Keycloak",
+   "url": "https://cert.europa.eu/publications/security-advisories/2026-029/",
+   "source": "CERT-EU",
+   "published": "2026-12-29T06:45:16.807Z",
+   "category": "vulns-malware-ttps",
+   "summary": "Red Hat disclosed a critical authentication bypass in Keycloak deployments using external identity brokering, allowing impersonation of local users including realm admins. CERT-EU urges immediate patching.",
+   "relevance": 5,
+   "tags": [
+    "cve",
+    "keycloak",
+    "iam"
+   ]
+  },
+  {
+   "id": "2026-12-29-006",
+   "title": "2026-028: Critical Vulnerability in Cisco ASA and FTD",
+   "originalTitle": "2026-028: Critical Vulnerability in Cisco ASA and FTD",
+   "url": "https://cert.europa.eu/publications/security-advisories/2026-028/",
+   "source": "CERT-EU",
+   "published": "2026-12-29T06:45:16.807Z",
+   "category": "vulns-malware-ttps",
+   "summary": "Cisco disclosed a critical flaw in Secure Firewall ASA and FTD enabling unauthenticated remote code execution; PSIRT observed active exploitation from November 2026. Fixes shipped with earlier hardening releases.",
+   "relevance": 5,
+   "tags": [
+    "cve",
+    "cisco",
+    "exploited"
+   ]
+  },
+  {
+   "id": "2026-12-29-007",
+   "title": "2026-027: Critical Vulnerabilities in Citrix NetScaler Products",
+   "originalTitle": "2026-027: Critical Vulnerabilities in Citrix NetScaler Products",
+   "url": "https://cert.europa.eu/publications/security-advisories/2026-027/",
+   "source": "CERT-EU",
+   "published": "2026-12-29T06:45:16.807Z",
+   "category": "vulns-malware-ttps",
+   "summary": "Citrix patched 12 flaws in NetScaler ADC, Gateway and SVM, four critical, allowing authentication bypass, privilege escalation, information disclosure, DoS and possible RCE. No known exploitation yet.",
+   "relevance": 5,
+   "tags": [
+    "cve",
+    "citrix",
+    "netscaler"
+   ]
+  },
+  {
+   "id": "2026-12-29-027",
+   "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
+   "url": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
+   "source": "The Hacker News",
+   "published": "2026-12-29T04:18:04.000Z",
+   "category": "incidents-threats",
+   "summary": "Halo confirmed limited exploitation of a newly disclosed critical zero-day in self-hosted HaloPSA instances; hosted instances are patched. MSP tooling makes this a supply-chain risk.",
+   "relevance": 5,
+   "tags": [
+    "zero-day",
+    "msp",
+    "exploited"
+   ]
+  },
+  {
+   "id": "2026-12-29-032",
+   "title": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
+   "url": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html",
+   "source": "The Hacker News",
+   "published": "2026-12-29T03:48:40.000Z",
+   "category": "incidents-threats",
+   "summary": "Citrix says an attacker breached its Endpoint Management cloud service and copied customer data. All customers are urged to rotate every credential configured through the service.",
+   "relevance": 5,
+   "tags": [
+    "breach",
+    "citrix",
+    "credentials"
+   ]
+  },
+  {
+   "id": "2026-12-29-054",
+   "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
+   "url": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
+   "source": "BleepingComputer",
+   "published": "2026-12-28T19:59:35.000Z",
+   "category": "incidents-threats",
+   "summary": "HaloPSA advises self-hosted users to take instances offline as attackers exploit a critical zero-day following public release of exploit code. IT service providers are the primary user base.",
+   "relevance": 5,
+   "tags": [
+    "zero-day",
+    "msp",
+    "exploited"
+   ]
+  },
+  {
+   "id": "2026-12-29-059",
+   "title": "Backdoor in Debian Linux",
+   "url": "https://www.schneier.com/blog/archives/2026/12/backdoor-in-debian-linux.html",
+   "source": "Schneier on Security",
+   "published": "2026-12-28T12:03:41.000Z",
+   "category": "vulns-malware-ttps",
+   "summary": "Google found a backdoor in the Debian anacron package (versions 2.3-46 to 2.3-53) that lets an attacker run a 4KB payload as root; it was introduced via a bug-fix commit.",
+   "relevance": 5,
+   "tags": [
+    "supply-chain",
+    "linux",
+    "backdoor"
+   ]
+  },
+  {
+   "id": "2026-12-29-033",
+   "title": "PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution",
+   "url": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html",
+   "source": "The Hacker News",
+   "published": "2026-12-29T03:36:54.000Z",
+   "category": "vulns-malware-ttps",
+   "summary": "PaperCut released versions 26.0.8 and 25.0.15 fixing seven flaws, two critical, after attackers chained up to four bugs for RCE on internet-facing print servers in a small number of targeted attacks.",
+   "relevance": 4,
+   "tags": [
+    "cve",
+    "exploited",
+    "patch"
+   ]
+  },
+  {
+   "id": "2026-12-29-036",
+   "title": "Hackers Breached Ansible Galaxy and Planted Code Targeting Users’ GitHub OAuth Tokens",
+   "url": "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html",
+   "source": "The Hacker News",
+   "published": "2026-12-29T03:17:05.000Z",
+   "category": "incidents-threats",
+   "summary": "StepSecurity reports attackers compromised Ansible Galaxy and uploaded collections designed to run on its servers and steal users' GitHub OAuth tokens.",
+   "relevance": 4,
+   "tags": [
+    "supply-chain",
+    "devops",
+    "credentials"
+   ]
+  },
+  {
+   "id": "2026-12-29-038",
+   "title": "mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server",
+   "url": "https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html",
+   "source": "The Hacker News",
+   "published": "2026-12-29T03:01:25.000Z",
+   "category": "vulns-malware-ttps",
+   "summary": "mailcow warned of in-the-wild exploitation of a SOGo flaw allowing unauthenticated file reads inside the container, potentially exposing every mailbox on the server. Patched release available.",
+   "relevance": 4,
+   "tags": [
+    "cve",
+    "email",
+    "exploited"
+   ]
+  },
+  {
+   "id": "2026-12-29-057",
+   "title": "Daily summary - 28.12.2026 (CERT.at)",
+   "originalTitle": "Tageszusammenfassung - 28.12.2026",
+   "url": "https://www.cert.at/de/tagesberichte/2026/12/tagesberichte-28122026",
+   "source": "CERT.at",
+   "published": "2026-12-28T18:04:52.000Z",
+   "category": "eu-threat-landscape",
+   "summary": "CERT.at's end-of-day report covers the Debian/Ubuntu backdoor closed after a year via a manipulated patch, and a pyxcp supply-chain compromise linked to widespread malware distribution on GitHub.",
+   "relevance": 4,
+   "tags": [
+    "supply-chain",
+    "linux",
+    "cert"
+   ]
+  },
+  {
+   "id": "2026-12-29-058",
+   "title": "Abuse With RMMs: The Needle in a Haystack",
+   "url": "https://unit42.paloaltonetworks.com/rmm-abuse-threat-hunting/",
+   "source": "Unit 42",
+   "published": "2026-12-28T15:00:14.000Z",
+   "category": "vulns-malware-ttps",
+   "summary": "Unit 42 details how attackers abuse legitimate RMM tools such as ScreenConnect and AnyDesk to deploy malware, with hunting guidance for defenders.",
+   "relevance": 4,
+   "tags": [
+    "rmm",
+    "ttps",
+    "threat-hunting"
+   ]
+  },
+  {
+   "id": "2026-12-29-060",
+   "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+   "url": "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+   "source": "CISA Advisories",
+   "published": "2026-12-28T12:00:00.000Z",
+   "category": "vulns-malware-ttps",
+   "summary": "CISA added three actively exploited flaws to its KEV catalog: Six Apart Movable Type code injection, SonicWall SMA1000 authentication bypass, and Rocket Terminal Emulator missing authentication.",
+   "relevance": 4,
+   "tags": [
+    "kev",
+    "cve",
+    "exploited"
+   ]
+  },
+  {
+   "id": "2026-12-29-003",
+   "title": "Beyond money laundering: Europol exposes the financial architecture of organised crime",
+   "url": "https://www.europol.europa.eu/media-press/newsroom/news/beyond-money-laundering-europol-exposes-financial-architecture-of-organised-crime",
+   "source": "Europol",
+   "published": "2026-12-29T06:45:17.038Z",
+   "category": "eu-threat-landscape",
+   "summary": "Europol published its European Financial and Economic Crime Threat Assessment 2026, describing how criminal networks exploit complex financial structures across the EU.",
+   "relevance": 3,
+   "tags": [
+    "europol",
+    "financial-crime",
+    "report"
+   ]
+  },
+  {
+   "id": "2026-12-29-009",
+   "title": "AI is changing cybersecurity from the codebase to the factory floor",
+   "url": "https://www.helpnetsecurity.com/2026/12/29/ai-cybersecurity-2026-reports/",
+   "source": "Help Net Security",
+   "published": "2026-12-29T06:30:18.000Z",
+   "category": "ai-security",
+   "summary": "Help Net Security's year-in-review on AI in cybersecurity: rising AI security spend, worries over employee AI tool use, and unresolved questions about agent autonomy and governance.",
+   "relevance": 3,
+   "tags": [
+    "ai",
+    "governance",
+    "trends"
+   ]
+  },
+  {
+   "id": "2026-12-29-010",
+   "title": "Putin admits Russian missile crossed into Finland in an 'unintentional' incident",
+   "url": "https://www.npr.org/2026/12/29/g-s1-161471/russia-finland-missile",
+   "source": "NPR World",
+   "published": "2026-12-29T06:29:50.000Z",
+   "category": "global-security",
+   "summary": "Putin acknowledged that a Russian missile crossed into Finnish territory last week, attributing it to a technical malfunction.",
+   "relevance": 3,
+   "tags": [
+    "russia",
+    "nato",
+    "geopolitics"
+   ]
+  },
+  {
+   "id": "2026-12-29-014",
+   "title": "Automation overtakes humans in responding to high-impact security incidents",
+   "url": "https://www.helpnetsecurity.com/2026/12/29/anomali-report-ai-decision-authority-security/",
+   "source": "Help Net Security",
+   "published": "2026-12-29T05:30:17.000Z",
+   "category": "incidents-threats",
+   "summary": "Anomali survey of 302 US security leaders: organisations letting systems act automatically under human oversight in high-impact incidents rose from 9% to 40% in a year, with human primary decision authority dropping to 47%.",
+   "relevance": 3,
+   "tags": [
+    "automation",
+    "soc",
+    "survey"
+   ]
+  },
+  {
+   "id": "2026-12-29-030",
+   "title": "Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One",
+   "url": "https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html",
+   "source": "The Hacker News",
+   "published": "2026-12-29T04:07:44.000Z",
+   "category": "incidents-threats",
+   "summary": "Lantern VPN's December breach exposed Android and Linux signing keys, yet direct APK downloads are still signed with an exposed key. No evidence of malicious updates so far.",
+   "relevance": 3,
+   "tags": [
+    "supply-chain",
+    "vpn",
+    "mobile"
+   ]
+  },
+  {
+   "id": "2026-12-29-031",
+   "title": "UK watchdog warns consumers against sharing bank logins with AI agents",
+   "url": "https://www.aljazeera.com/news/2026/12/29/uk-watchdog-warns-consumers-against-sharing-bank-logins-with-ai-agents?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-29T03:57:13.000Z",
+   "category": "policy-regulation",
+   "summary": "The UK FCA warned consumers not to share bank login credentials with AI agents and said tech firms could face enforcement if AI agents deliver financial services.",
+   "relevance": 3,
+   "tags": [
+    "ai",
+    "regulation",
+    "fintech"
+   ]
+  },
+  {
+   "id": "2026-12-29-035",
+   "title": "What Happens When Security Teams Give AI a Goal Instead of a Task",
+   "url": "https://thehackernews.com/2026/12/what-happens-when-security-teams-give.html",
+   "source": "The Hacker News",
+   "published": "2026-12-29T03:18:00.000Z",
+   "category": "ai-security",
+   "summary": "Analysis of agentic AI in offence and defence: autonomous attack campaigns that rewrite failed exploits versus defenders' mostly single-task AI agents.",
+   "relevance": 3,
+   "tags": [
+    "ai",
+    "agentic",
+    "ttps"
+   ]
+  },
+  {
+   "id": "2026-12-29-047",
+   "title": "Putin admits Russian missile crossed into Finland last week, says it was an ‘unintentional’ incident",
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOdEhnQnVkQXdubmxsR21ZZWFaN00wUHBiRlIzaERHcFRXZFZEMy1OZ2JnMHBDcFoteHRxX2lsQUh3WWZldzNnZ21zU2xGWDgyNVZMaTJBN1FaeUJqcVVyS0dzNlA5eXdwdkZBS1Fsazd3UXpGQUY2Nm1zX09MN3Z1dEN0YzROd0l5MDRubU9XX3FMU2JSdVdTX0pneFo3MzRIMkxjVzRaVXMwZG9zSDgyWU9NSzFjdTZSVEllTmlGR0loWjk1bkhPWXlhdm00RmtWamNPTDIzQ3JSdG9rQWRZWmxPMHhMNl9jQU9R?oc=5",
+   "source": "AP News (via Google News)",
+   "published": "2026-12-29T00:04:00.000Z",
+   "category": "global-security",
+   "summary": "Putin admitted a Russian missile crossed into Finland last week, calling the incident unintentional.",
+   "relevance": 3,
+   "tags": [
+    "russia",
+    "nato",
+    "geopolitics"
+   ]
+  },
+  {
+   "id": "2026-12-29-049",
+   "title": "Japan suspends some online services after My Number Portal breach",
+   "url": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
+   "source": "BleepingComputer",
+   "published": "2026-12-28T22:51:08.000Z",
+   "category": "incidents-threats",
+   "summary": "Japan's Digital Agency suspended some online services after unauthorised access to government application systems potentially exposed data on 300,000 people via the My Number Portal.",
+   "relevance": 3,
+   "tags": [
+    "breach",
+    "government",
+    "identity"
+   ]
+  },
+  {
+   "id": "2026-12-29-050",
+   "title": "Anthropic under fire for hoovering up metadata on Claude users",
+   "url": "https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502",
+   "source": "The Register – Security",
+   "published": "2026-12-28T22:03:09.000Z",
+   "category": "ai-security",
+   "summary": "Anthropic is facing criticism over the scope of metadata it collects on Claude users, raising privacy questions for enterprise AI adoption.",
+   "relevance": 3,
+   "tags": [
+    "ai",
+    "privacy"
+   ]
+  },
+  {
+   "id": "2026-12-29-051",
+   "title": "Blackboard confirms security breach behind global LMS outage",
+   "url": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
+   "source": "BleepingComputer",
+   "published": "2026-12-28T21:37:41.000Z",
+   "category": "incidents-threats",
+   "summary": "Blackboard confirmed it took its Learning Management System offline following a security breach that affected some customer environments.",
+   "relevance": 3,
+   "tags": [
+    "breach",
+    "saas",
+    "education"
+   ]
+  },
+  {
+   "id": "2026-12-29-053",
+   "title": "Starlink praised for quick patch of RCE vuln in Dishy terminal",
+   "url": "https://www.theregister.com/security/2026/12/28/starlink-praised-for-quick-patch-of-rce-vuln-in-dishy-terminal/5318495",
+   "source": "The Register – Security",
+   "published": "2026-12-28T20:40:38.000Z",
+   "category": "vulns-malware-ttps",
+   "summary": "Researchers achieved full remote control of a Starlink user terminal via an RCE vulnerability without physical access; Starlink was credited for a fast patch.",
+   "relevance": 3,
+   "tags": [
+    "cve",
+    "satellite",
+    "iot"
+   ]
+  },
+  {
+   "id": "2026-12-29-002",
+   "title": "How Europe tracks down its wanted fugitives",
+   "url": "https://www.europol.europa.eu/media-press/newsroom/news/how-europe-tracks-down-its-wanted-fugitives",
+   "source": "Europol",
+   "published": "2026-12-29T06:45:17.038Z",
+   "category": "eu-threat-landscape",
+   "summary": "Europol's ENFAST network arrested 30 fugitives between September and November 2026 in an operation coordinated from Spain with investigators from six European countries.",
+   "relevance": 2,
+   "tags": [
+    "europol",
+    "law-enforcement"
+   ]
+  },
+  {
+   "id": "2026-12-29-008",
+   "title": "China’s Wang slams US attack on Cuba but hails ‘historic’ year in US ties",
+   "url": "https://www.aljazeera.com/news/2026/12/29/chinas-wang-slams-us-attack-on-cuba-but-hails-historic-year-in-us-ties?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-29T06:31:25.000Z",
+   "category": "global-security",
+   "summary": "China's foreign minister criticised the US strike on Cuba as 'arbitrary' while describing the past year in US-China relations as historic.",
+   "relevance": 2,
+   "tags": [
+    "geopolitics",
+    "china"
+   ]
+  },
+  {
+   "id": "2026-12-29-013",
+   "title": "Iran war live: Araghchi calls US a threat to global peace; Hormuz ships hit",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/29/iran-war-live-araghchi-calls-us-a-threat-to-peace-ships-hit-in-hormuz?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-29T05:45:00.000Z",
+   "category": "global-security",
+   "summary": "Iran's foreign minister called the US a significant threat to global peace as ships were reported hit in the Strait of Hormuz.",
+   "relevance": 2,
+   "tags": [
+    "iran",
+    "geopolitics"
+   ]
+  },
+  {
+   "id": "2026-12-29-016",
+   "title": "Is the US attack on Cuba legal?",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE04czV2eDNlSk9JRURDdGdtSVhFQ1YtQ1Zsd2tDVzRjQm01N3pYM3IyNTV5eTBRUTg4bzRZaHdoN0RRUmU4S3ozVUppbUg3Wk5DY0VlMTYyelN4bGliY2VuMTZwN19SSmJWQzZQRXlNN0lzenI4bUQ2aFpsckNUbE0?oc=5",
+   "source": "Reuters World (via Google News)",
+   "published": "2026-12-29T05:21:28.000Z",
+   "category": "global-security",
+   "summary": "Reuters analysis questioning the legal basis of the US military attack on Cuba.",
+   "relevance": 2,
+   "tags": [
+    "geopolitics",
+    "cuba"
+   ]
+  },
+  {
+   "id": "2026-12-29-023",
+   "title": "Most public safety workers worry about colleagues snooping in sensitive records",
+   "url": "https://www.helpnetsecurity.com/2026/12/29/public-safety-cybersecurity-report/",
+   "source": "Help Net Security",
+   "published": "2026-12-29T05:00:33.000Z",
+   "category": "incidents-threats",
+   "summary": "A Mark43 survey of 472 US public safety workers found insider misuse of sensitive records is seen as a bigger risk than ransomware, cited by about one in five respondents versus one in ten.",
+   "relevance": 2,
+   "tags": [
+    "insider-threat",
+    "survey"
+   ]
+  },
+  {
+   "id": "2026-12-29-024",
+   "title": "Standard Chartered restores online, mobile banking after month's second outage",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPVmtwc0RYeXh2dk8tU2NjMExhNUZzaTI2UXo0OTJFTllyVmpGNE5hczYtVEpZQ3dUSlNwMFNDcm4yMEZlTWpvdUFYaHZIS1NuVEVsMklOdkxDbGFINUtmMFpoa1VhU2VkOUtEVmpxU3pieHg2UmREaVcxeVZmU0tkellEVTFEYXhub3VmekE5Y1hzVEUxdUstc1daYUMzbkw0aTExMnJ4a3prUFJHZjdFOVRQV2pqSWtnb19sSXNRb2phSUhaZG5jM0g4Unk?oc=5",
+   "source": "Reuters (via Google News)",
+   "published": "2026-12-29T04:47:27.000Z",
+   "category": "incidents-threats",
+   "summary": "Standard Chartered restored online and mobile banking after its second outage this month; cause not stated in the item.",
+   "relevance": 2,
+   "tags": [
+    "outage",
+    "banking"
+   ]
+  },
+  {
+   "id": "2026-12-29-029",
+   "title": "Trump's Taiwan remarks raise concerns over US policy shift",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMUxEVF90S245NHNYeU15YXNiR1pNMXJRcWZGbVR0aDJ5OFRFQ2dLeFBYVWt4QXBrUEYxOEJsYW1DRF9VYVB1dXo4aDZxRlJiUnhWVWx2bGxiYXZiM3VKTWFVRFk4alZhQnFKMDNVem1pVDhIeFdTZlM5cVotWktCRXhnTVlabmUxdkQ1VDFYMGxWSDNMLWltOTZwRWFncWMweDlnZllpSk8?oc=5",
+   "source": "Reuters World (via Google News)",
+   "published": "2026-12-29T04:09:29.000Z",
+   "category": "global-security",
+   "summary": "Remarks by President Trump on Taiwan raised concerns about a possible shift in US policy.",
+   "relevance": 2,
+   "tags": [
+    "geopolitics",
+    "taiwan"
+   ]
+  },
+  {
+   "id": "2026-12-29-044",
+   "title": "Democrats push war powers measure after Trump's strikes on Cuba",
+   "url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2026-12-29T01:41:10.000Z",
+   "category": "global-security",
+   "summary": "US Democrats are pushing a war powers measure and threatening military funding curbs after the strikes on Cuba.",
+   "relevance": 2,
+   "tags": [
+    "politics",
+    "us"
+   ]
+  },
+  {
+   "id": "2026-12-29-062",
+   "title": "The Most Dangerous People on the Internet in 2026",
+   "url": "https://www.wired.com/story/the-most-dangerous-people-on-the-internet-in-2026/",
+   "source": "Wired – AI",
+   "published": "2026-12-28T10:00:00.000Z",
+   "category": "ai-security",
+   "summary": "Wired's annual list of the most dangerous people on the internet in 2026, spanning AI leaders and state-linked hackers.",
+   "relevance": 2,
+   "tags": [
+    "ai",
+    "threat-actors"
+   ]
+  }
+ ],
+ "radar": {
+  "since": "2026-12-28",
+  "generatedAt": "2026-12-29T06:46:38.869Z",
+  "total": 10,
+  "sources": [
+   {
+    "name": "CISA KEV",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+    "license": "CC0 1.0",
+    "key": "kev",
+    "ok": true,
+    "items": 3
+   },
+   {
+    "name": "Ethiack Zero",
+    "url": "https://zero.ethiack.com",
+    "license": "CC BY 4.0",
+    "key": "zero",
+    "ok": true,
+    "items": 7
+   },
+   {
+    "name": "ENISA EUVD",
+    "url": "https://euvd.enisa.europa.eu/",
+    "license": "ENISA terms",
+    "key": "euvd",
+    "ok": true,
+    "items": 3
+   },
+   {
+    "name": "FIRST EPSS",
+    "url": "https://www.first.org/epss/",
+    "license": "FIRST EPSS usage",
+    "key": "epss",
+    "ok": true,
+    "items": 6
+   }
+  ],
+  "items": [
+   {
+    "cve": "CVE-2026-139968",
+    "title": "Six Apart Movable Type Code Injection Vulnerability",
+    "vendor": "Six Apart",
+    "product": "Movable Type",
+    "summary": "Six Apart Movable Type contains a code injection vulnerability that may allow a remote unauthenticated attacker to execute arbitrary Perl code.",
+    "kevAdded": "2026-12-28",
+    "ransomware": false,
+    "euvdId": "EUVD-2026-165390",
+    "euvdExploited": "2026-12-28",
+    "cvss": 9.3,
+    "epss": 0.02231,
+    "epssPct": 0.83826,
+    "signals": [
+     "kev",
+     "euvd"
+    ],
+    "links": {
+     "cve": "https://www.cve.org/CVERecord?id=CVE-2026-139968",
+     "euvd": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-165390"
+    }
+   },
+   {
+    "cve": "CVE-2026-152654",
+    "title": "SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+    "vendor": "SonicWall",
+    "product": "SMA1000 Appliances",
+    "summary": "SonicWall SMA1000 Appliances contain an authentication bypass using an alternate path or channel in the management console REST API vulnerability. A remote unauthenticated attacker with access to the management interface can read appliance configuration and modify security-relevant settings; when SSH is reachable, exp…",
+    "kevAdded": "2026-12-28",
+    "ransomware": false,
+    "euvdId": "EUVD-2026-160273",
+    "euvdExploited": "2026-12-28",
+    "cvss": 9.8,
+    "epss": 0.01991,
+    "epssPct": 0.81857,
+    "signals": [
+     "kev",
+     "euvd"
+    ],
+    "links": {
+     "cve": "https://www.cve.org/CVERecord?id=CVE-2026-152654",
+     "euvd": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-160273"
+    }
+   },
+   {
+    "cve": "CVE-2026-155261",
+    "title": "Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability",
+    "vendor": "Rocket Software",
+    "product": "Rocket Terminal Emulator",
+    "summary": "Rocket Software Rocket Terminal Emulator Web Edition (RTE Web) contains a missing authentication for critical function vulnerability that could allow a remote, unauthenticated attacker to use the vulnerable application as a proxy to establish TCP connections via WebSocket to any address accessible by the application,…",
+    "kevAdded": "2026-12-28",
+    "ransomware": false,
+    "euvdId": "EUVD-2026-161232",
+    "euvdExploited": "2026-12-28",
+    "cvss": 6.9,
+    "epss": 0.00584,
+    "epssPct": 0.49252,
+    "signals": [
+     "kev",
+     "euvd"
+    ],
+    "links": {
+     "cve": "https://www.cve.org/CVERecord?id=CVE-2026-155261",
+     "euvd": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-161232"
+    }
+   },
+   {
+    "cve": "CVE-2026-156050",
+    "title": "Missing authorization in WWBN AVideo program API",
+    "vendor": "wwbn",
+    "product": "AVideo",
+    "summary": "WWBN AVideo versions before 29.11.0 do not enforce authorization when the program API retrieves playlist data. An unauthenticated attacker who can supply a valid series container identifier can view private playlist contents and associated media URLs.",
+    "zeroExploit": "2026-12-28",
+    "knownExploited": "2026-12-27",
+    "cvss": 6.9,
+    "mitigation": "Upgrade WWBN AVideo to version 29.11.0 or later. Restrict public access to the affected API endpoint until the upgrade is complete.",
+    "epss": 0.00298,
+    "epssPct": 0.23494,
+    "signals": [
+     "itw",
+     "zero"
+    ],
+    "links": {
+     "cve": "https://www.cve.org/CVERecord?id=CVE-2026-156050",
+     "zero": "https://zero.ethiack.com/e/CVE-2026-156050"
+    }
+   },
+   {
+    "cve": "CVE-2026-160600",
+    "title": "Code injection in OpenBMB ChatDev local tool installation",
+    "vendor": "OpenBMB",
+    "product": "ChatDev",
+    "summary": "OpenBMB ChatDev 0.1.0 is affected by code injection in the Local Tool Installation endpoint. A remote unauthenticated attacker may inject and execute code through the affected functionality. Exposure requires the vulnerable endpoint to be reachable by the attacker.",
+    "zeroExploit": "2026-12-28",
+    "cvss": 7.3,
+    "mitigation": "Restrict network access to the Local Tool Installation endpoint or disable it until a vendor fix is available. No fixed version is recorded in the advisory.",
+    "epss": 0.00304,
+    "epssPct": 0.24315,
+    "signals": [
+     "zero"
+    ],
+    "links": {
+     "cve": "https://www.cve.org/CVERecord?id=CVE-2026-160600",
+     "zero": "https://zero.ethiack.com/e/CVE-2026-160600"
+    }
+   },
+   {
+    "cve": "CVE-2026-94237",
+    "title": "Unauthenticated payment-token disclosure in Square Gateway for GiveWP",
+    "product": "Square Gateway for GiveWP by WPExperts",
+    "summary": "Square Gateway for GiveWP versions before 1.3.3 expose a payment gateway access token through an insufficiently protected AJAX action. An unauthenticated attacker can obtain the token and potentially impersonate the merchant with the payment provider's API; sites running an affected plugin version are exposed.",
+    "zeroExploit": "2026-12-28",
+    "mitigation": "Update Square Gateway for GiveWP to version 1.3.3 or later. Replace the payment-provider access token if exposure is suspected.",
+    "epss": 0.0028,
+    "epssPct": 0.21311,
+    "signals": [
+     "zero"
+    ],
+    "links": {
+     "cve": "https://www.cve.org/CVERecord?id=CVE-2026-94237",
+     "zero": "https://zero.ethiack.com/e/CVE-2026-94237"
+    }
+   },
+   {
+    "cve": "CVE-2026-161355",
+    "title": "Unauthenticated credential exposure in Tunarr media sources",
+    "vendor": "chrisbenincasa",
+    "product": "tunarr",
+    "summary": "Tunarr versions before 2026.12.1 mishandle authentication when updating configured media sources. An unauthenticated attacker who can reach the media-source API can redirect a source to a server they control and obtain its stored access token.",
+    "zeroExploit": "2026-12-29",
+    "cvss": 9.2,
+    "mitigation": "Upgrade Tunarr to version 2026.12.1 or later. Until upgrades are complete, restrict unauthenticated network access to the Tunarr API, particularly media-source update endpoints.",
+    "signals": [
+     "zero"
+    ],
+    "links": {
+     "cve": "https://www.cve.org/CVERecord?id=CVE-2026-161355",
+     "zero": "https://zero.ethiack.com/e/CVE-2026-161355"
+    }
+   },
+   {
+    "cve": "CVE-2026-160860",
+    "title": "Authorization bypass in Universal Media Server player API",
+    "vendor": "UniversalMediaServer",
+    "product": "UniversalMediaServer",
+    "summary": "Universal Media Server versions before 15.11.1 are affected by an authorization bypass in the player API. An unauthenticated attacker may access another web-player session and view or download media restricted to that user's group when the service is reachable.",
+    "zeroExploit": "2026-12-28",
+    "cvss": 8.3,
+    "mitigation": "Upgrade Universal Media Server to version 15.11.1 or later. Restrict network access to the web and player API until the upgrade is complete.",
+    "signals": [
+     "zero"
+    ],
+    "links": {
+     "cve": "https://www.cve.org/CVERecord?id=CVE-2026-160860",
+     "zero": "https://zero.ethiack.com/e/CVE-2026-160860"
+    }
+   },
+   {
+    "cve": "CVE-2026-160839",
+    "title": "Missing authorization in madong-admin configuration access",
+    "vendor": "madong-code",
+    "product": "madong-admin",
+    "summary": "madong-admin through 5.1.6 does not enforce authorization for a configuration retrieval function. An unauthenticated remote attacker can read stored configuration entries, potentially exposing third-party login, payment, and storage credentials, if the administrative API is reachable.",
+    "zeroExploit": "2026-12-28",
+    "cvss": 8.7,
+    "mitigation": "Restrict network access to the madong-admin administrative API and block unauthenticated access to its configuration endpoints. Rotate credentials stored in system configuration, especially if the endpoint may have been…",
+    "signals": [
+     "zero"
+    ],
+    "links": {
+     "cve": "https://www.cve.org/CVERecord?id=CVE-2026-160839",
+     "zero": "https://zero.ethiack.com/e/CVE-2026-160839"
+    }
+   },
+   {
+    "cve": "CVE-2026-160912",
+    "title": "Unauthenticated static file exposure in XWiki XJetty",
+    "vendor": "xwiki",
+    "product": "xwiki-platform",
+    "summary": "XWiki Platform deployments on Windows using the bundled XJetty package and the affected batch startup scripts can expose files from the webapps directory as static content. An unauthenticated attacker may read configuration files stored there, potentially including credentials. The issue requires XJetty to be started…",
+    "zeroExploit": "2026-12-28",
+    "cvss": 8.7,
+    "mitigation": "Upgrade org.xwiki.platform:xwiki-platform-tool-jetty-resources to 16.10.18 or 17.8.0-rc-1 or later. Until upgraded, change the affected startup scripts to set JETTY_BASE to an absolute path.",
+    "signals": [
+     "zero"
+    ],
+    "links": {
+     "cve": "https://www.cve.org/CVERecord?id=CVE-2026-160912",
+     "zero": "https://zero.ethiack.com/e/CVE-2026-160912"
+    }
+   }
+  ]
+ }
+}
