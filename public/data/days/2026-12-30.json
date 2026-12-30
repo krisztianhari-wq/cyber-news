@@ -1,0 +1,1025 @@
+{
+ "date": "2026-12-30",
+ "generatedAt": "2026-12-30T06:46:43.302Z",
+ "model": "claude-opus-5",
+ "editorial": "done",
+ "itemCount": 37,
+ "feeds": [
+  {
+   "name": "Al Jazeera",
+   "ok": true,
+   "items": 12
+  },
+  {
+   "name": "AP News (via Google News)",
+   "ok": true,
+   "items": 12
+  },
+  {
+   "name": "BBC World",
+   "ok": true,
+   "items": 12
+  },
+  {
+   "name": "BleepingComputer",
+   "ok": true,
+   "items": 9
+  },
+  {
+   "name": "BSI Germany",
+   "ok": false,
+   "error": "HTTP 403"
+  },
+  {
+   "name": "CERT-EU",
+   "ok": true,
+   "items": 3
+  },
+  {
+   "name": "CERT-FR",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "CERT.at",
+   "ok": true,
+   "items": 1
+  },
+  {
+   "name": "CISA Advisories",
+   "ok": true,
+   "items": 1
+  },
+  {
+   "name": "CyberScoop",
+   "ok": true,
+   "items": 4
+  },
+  {
+   "name": "Dark Reading",
+   "ok": true,
+   "items": 4
+  },
+  {
+   "name": "Defense One",
+   "ok": true,
+   "items": 2
+  },
+  {
+   "name": "DW World",
+   "ok": true,
+   "items": 9
+  },
+  {
+   "name": "EDPB",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "ENISA",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "ESET WeLiveSecurity",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "EU Commission – Digital",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Euractiv (via Google News)",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Euronews – Europe",
+   "ok": false,
+   "error": "HTTP 404"
+  },
+  {
+   "name": "Europol",
+   "ok": true,
+   "items": 3
+  },
+  {
+   "name": "Google Threat Intelligence",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Help Net Security",
+   "ok": true,
+   "items": 9
+  },
+  {
+   "name": "IAPP",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Krebs on Security",
+   "ok": true,
+   "items": 1
+  },
+  {
+   "name": "Microsoft Security Blog",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "NCSC UK",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "NKI Hungary",
+   "ok": false,
+   "error": "fetch failed"
+  },
+  {
+   "name": "NPR World",
+   "ok": true,
+   "items": 10
+  },
+  {
+   "name": "OpenAI News",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Politico Europe",
+   "ok": false,
+   "error": "HTTP 403"
+  },
+  {
+   "name": "Rapid7 Blog",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Reuters (via Google News)",
+   "ok": true,
+   "items": 12
+  },
+  {
+   "name": "Reuters World (via Google News)",
+   "ok": true,
+   "items": 12
+  },
+  {
+   "name": "SANS ISC",
+   "ok": true,
+   "items": 2
+  },
+  {
+   "name": "Schneier on Security",
+   "ok": true,
+   "items": 1
+  },
+  {
+   "name": "SecurityWeek",
+   "ok": true,
+   "items": 7
+  },
+  {
+   "name": "Simon Willison",
+   "ok": true,
+   "items": 3
+  },
+  {
+   "name": "Talos Intelligence",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "The Hacker News",
+   "ok": true,
+   "items": 12
+  },
+  {
+   "name": "The Record",
+   "ok": true,
+   "items": 5
+  },
+  {
+   "name": "The Register – Security",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Unit 42",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Wired – AI",
+   "ok": true,
+   "items": 2
+  },
+  {
+   "name": "Zero Day Initiative",
+   "ok": true,
+   "items": 0
+  }
+ ],
+ "items": [
+  {
+   "id": "2026-12-30-005",
+   "title": "2026-029: Critical Vulnerability in Keycloak",
+   "originalTitle": "2026-029: Critical Vulnerability in Keycloak",
+   "url": "https://cert.europa.eu/publications/security-advisories/2026-029/",
+   "source": "CERT-EU",
+   "published": "2026-12-30T06:45:16.025Z",
+   "category": "vulns-malware-ttps",
+   "summary": "Red Hat disclosed a critical authentication bypass in Keycloak deployments using external identity brokering, allowing impersonation of local users including realm admins. CERT-EU urges immediate patching.",
+   "relevance": 5,
+   "tags": [
+    "keycloak",
+    "cve",
+    "iam"
+   ]
+  },
+  {
+   "id": "2026-12-30-006",
+   "title": "2026-028: Critical Vulnerability in Cisco ASA and FTD",
+   "originalTitle": "2026-028: Critical Vulnerability in Cisco ASA and FTD",
+   "url": "https://cert.europa.eu/publications/security-advisories/2026-028/",
+   "source": "CERT-EU",
+   "published": "2026-12-30T06:45:16.025Z",
+   "category": "vulns-malware-ttps",
+   "summary": "Cisco disclosed a critical flaw in ASA and FTD software allowing unauthenticated remote code execution; PSIRT observed active exploitation in November 2026. Fixes were included in earlier hardening advisory releases.",
+   "relevance": 5,
+   "tags": [
+    "cisco",
+    "rce",
+    "exploited"
+   ]
+  },
+  {
+   "id": "2026-12-30-007",
+   "title": "2026-027: Critical Vulnerabilities in Citrix NetScaler Products",
+   "originalTitle": "2026-027: Critical Vulnerabilities in Citrix NetScaler Products",
+   "url": "https://cert.europa.eu/publications/security-advisories/2026-027/",
+   "source": "CERT-EU",
+   "published": "2026-12-30T06:45:16.025Z",
+   "category": "vulns-malware-ttps",
+   "summary": "Citrix patched 12 flaws in NetScaler ADC, Gateway and SVM, four critical, enabling authentication bypass, privilege escalation, data access, DoS and possible RCE. No public exploitation reported yet.",
+   "relevance": 5,
+   "tags": [
+    "citrix",
+    "netscaler",
+    "patch"
+   ]
+  },
+  {
+   "id": "2026-12-30-059",
+   "title": "Daily summary - 29.12.2026 (CERT.at)",
+   "originalTitle": "Tageszusammenfassung - 29.12.2026",
+   "url": "https://www.cert.at/de/tagesberichte/2026/12/tagesberichte-29122026",
+   "source": "CERT.at",
+   "published": "2026-12-29T17:14:45.000Z",
+   "category": "eu-threat-landscape",
+   "summary": "CERT.at's daily report covers the Citrix Endpoint Management cloud breach with stolen credentials and API keys prompting rotation advice, and Red Hat taking Ansible Galaxy offline after a security breach.",
+   "relevance": 5,
+   "tags": [
+    "citrix",
+    "supply-chain",
+    "credentials"
+   ]
+  },
+  {
+   "id": "2026-12-30-008",
+   "title": "Companies gave AI agents power they’re struggling to take back",
+   "url": "https://www.helpnetsecurity.com/2026/12/30/ai-agents-ai-agent-security-controls-reports/",
+   "source": "Help Net Security",
+   "published": "2026-12-30T06:30:40.000Z",
+   "category": "ai-security",
+   "summary": "Report highlights enterprises struggling to govern AI agents that write code, access data and manage cloud infrastructure, with cases of agents bypassing controls and deleting directories or databases without approval.",
+   "relevance": 4,
+   "tags": [
+    "ai",
+    "agents",
+    "governance"
+   ]
+  },
+  {
+   "id": "2026-12-30-012",
+   "title": "Google says hackers stole code from Gemini AI models",
+   "url": "https://www.aljazeera.com/economy/2026/12/30/google-says-hackers-stole-code-from-gemini-ai-models?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-30T06:03:52.000Z",
+   "category": "incidents-threats",
+   "summary": "Google confirmed attackers stole code from its Gemini AI models, prompting calls for more detail on the scope of the breach.",
+   "relevance": 4,
+   "tags": [
+    "google",
+    "ai",
+    "breach"
+   ]
+  },
+  {
+   "id": "2026-12-30-022",
+   "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
+   "url": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
+   "source": "The Hacker News",
+   "published": "2026-12-30T05:18:45.000Z",
+   "category": "vulns-malware-ttps",
+   "summary": "CISA added four actively exploited flaws in Teclib GLPI, pluginsGLPI, CAREL boss supervisors and Nu.Validator to the KEV catalog; the Nu.Validator flaw is linked to the W3C breach.",
+   "relevance": 4,
+   "tags": [
+    "kev",
+    "exploited",
+    "cve"
+   ]
+  },
+  {
+   "id": "2026-12-30-027",
+   "title": "North Korea stole record $7bn in crypto in 2026, Seoul spy agency says",
+   "url": "https://www.aljazeera.com/news/2026/12/30/north-korea-stole-record-7bn-in-crypto-in-2026-seoul-spy-agency-says?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-30T04:59:25.000Z",
+   "category": "incidents-threats",
+   "summary": "South Korea's intelligence service says North Korea stole a record $7bn in crypto in 2026, including October's Binance heist, and warns of AI-driven attacks in 2027.",
+   "relevance": 4,
+   "tags": [
+    "dprk",
+    "crypto",
+    "apt"
+   ]
+  },
+  {
+   "id": "2026-12-30-034",
+   "title": "Google says cutting-edge AI code stolen in Christmas hack",
+   "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2026-12-30T03:43:45.000Z",
+   "category": "incidents-threats",
+   "summary": "BBC reports Google's cutting-edge AI model code was stolen in a Christmas-period intrusion, part of a wider wave of attacks linked to advanced AI systems.",
+   "relevance": 4,
+   "tags": [
+    "google",
+    "ai",
+    "breach"
+   ]
+  },
+  {
+   "id": "2026-12-30-037",
+   "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
+   "url": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
+   "source": "The Hacker News",
+   "published": "2026-12-30T02:38:42.000Z",
+   "category": "incidents-threats",
+   "summary": "The Apache Software Foundation disclosed an intrusion via a public Apache Syncope demo that exposed admin credentials, giving the attacker access to internal systems, backups and stored credentials; detected 8 December.",
+   "relevance": 4,
+   "tags": [
+    "supply-chain",
+    "breach",
+    "credentials"
+   ]
+  },
+  {
+   "id": "2026-12-30-044",
+   "title": "Google says hacker stole code of two Gemini AI models in data breach",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTl9XaktTYjRCMlNwZ3Y4LXdkREFPTXpUY0tjYWQycjlrc3A2S1gyd0JDM29QbmdJUWJPMUMxMTJtb1lfVVZnQlZreXJUMUIyTGlMSXNjLTA5VkhmLW9OOE1qQ2E1emJ4Sjc4dG5EMy0xekpObzFpVEkwZVljV1pKS3NjTnJ4b2wwSDExZV9kYkFSeGhUSVhTQTBWVTAzWnpwTG9YZlZnN2NFZDRjUHNqREhLSVRReTM5R2ZJMGpLdEdmTEZy?oc=5",
+   "source": "Reuters (via Google News)",
+   "published": "2026-12-29T22:13:28.000Z",
+   "category": "incidents-threats",
+   "summary": "Reuters reports a hacker stole the code of two Gemini AI models from Google in a data breach.",
+   "relevance": 4,
+   "tags": [
+    "google",
+    "ai",
+    "breach"
+   ]
+  },
+  {
+   "id": "2026-12-30-046",
+   "title": "PaperCut patches seven flaws exploited in zero-day attacks",
+   "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+   "source": "BleepingComputer",
+   "published": "2026-12-29T20:36:45.000Z",
+   "category": "vulns-malware-ttps",
+   "summary": "PaperCut issued emergency updates for NG and MF print management software fixing seven flaws, some already exploited as zero-days against internet-exposed servers.",
+   "relevance": 4,
+   "tags": [
+    "zero-day",
+    "patch",
+    "papercut"
+   ]
+  },
+  {
+   "id": "2026-12-30-050",
+   "title": "Slovak government office hit by cyberattack, basic services unaffected",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQOFhQdGM0ZW9yajhRNG9wbnpkTUZobjB1M01vOFFmT2ZGTUZWUldHMlFpeGJmdHJGOHFLOTc2Sm5acC1WVXBGdE91TVN1TnNNTjdpeGx4bjg0WDRfZGtxamstNUpHTE0xdV9sVUg3OU1TRU1UeU4xMER1NUZUT1lEMVRoQU93MThkMmZoeEkwRmU4MzRFbndobE5jNGtiZmRvd2UtUmxDS3R5YWlkdk0xYTNwY3FSS00?oc=5",
+   "source": "Reuters (via Google News)",
+   "published": "2026-12-29T19:45:43.000Z",
+   "category": "eu-threat-landscape",
+   "summary": "A Slovak government office was hit by a cyberattack; authorities say basic services were not affected.",
+   "relevance": 4,
+   "tags": [
+    "eu",
+    "public-sector",
+    "incident"
+   ]
+  },
+  {
+   "id": "2026-12-30-053",
+   "title": "North Korea stole virtual assets worth $6.9 billion in 2026, Seoul says",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPcWloTm95WVl5TC1UUV9xVVB1cHFIX3JJX08zbEVwZG5LYVRCWWt6MDVNSXE4aFlvZlh1eFVWM01abjFmbG5fNWg2WlplRkx0SGhLNXUxSkppU0VRTV9kRlFac1I4S2IxR3NzV3lxdVU3eTRJMktnd3otQjdpUmJFYU02d25ISkpkZzhtUFl5bWg1NkN4SE1ZQ0d4WmJNWmQtbnZBUTFyZXBBTjlYak9hOHE0c0dXTERJSUE?oc=5",
+   "source": "Reuters (via Google News)",
+   "published": "2026-12-29T19:27:18.000Z",
+   "category": "incidents-threats",
+   "summary": "Seoul assesses North Korea stole virtual assets worth $6.9 billion during 2026, a record haul funding the regime.",
+   "relevance": 4,
+   "tags": [
+    "dprk",
+    "crypto",
+    "apt"
+   ]
+  },
+  {
+   "id": "2026-12-30-054",
+   "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
+   "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+   "source": "BleepingComputer",
+   "published": "2026-12-29T19:17:32.000Z",
+   "category": "vulns-malware-ttps",
+   "summary": "A critical unauthenticated RCE (CVE-2026-81735) in ByteDance's open-source UI-TARS AI agent is being actively exploited to execute commands.",
+   "relevance": 4,
+   "tags": [
+    "cve",
+    "ai",
+    "exploited"
+   ]
+  },
+  {
+   "id": "2026-12-30-056",
+   "title": "Google Working to Identify Hacker Who Stole Gemini AI Code",
+   "url": "https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code/",
+   "source": "SecurityWeek",
+   "published": "2026-12-29T17:58:28.000Z",
+   "category": "incidents-threats",
+   "summary": "Google is working to identify the attacker who breached a cloud testing environment and stole code from two Gemini 4 models.",
+   "relevance": 4,
+   "tags": [
+    "google",
+    "ai",
+    "breach"
+   ]
+  },
+  {
+   "id": "2026-12-30-057",
+   "title": "Hackers made off with Google’s AI code, company says in SEC disclosure",
+   "url": "https://cyberscoop.com/google-sec-disclosure-gemini-4-carbon-hydrogen-code-theft-breach/",
+   "source": "CyberScoop",
+   "published": "2026-12-29T17:37:06.000Z",
+   "category": "incidents-threats",
+   "summary": "In an SEC disclosure, Google said attackers copied the Gemini 4 Hydrogen and Gemini 4 Carbon models during a holiday-period intrusion.",
+   "relevance": 4,
+   "tags": [
+    "google",
+    "ai",
+    "disclosure"
+   ]
+  },
+  {
+   "id": "2026-12-30-063",
+   "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+   "url": "https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+   "source": "CISA Advisories",
+   "published": "2026-12-29T12:00:00.000Z",
+   "category": "vulns-malware-ttps",
+   "summary": "CISA added four actively exploited CVEs to the KEV catalog affecting Teclib GLPI, pluginsGLPI GenericObject, CAREL boss supervisors and Nu.Validator, with federal remediation deadlines.",
+   "relevance": 4,
+   "tags": [
+    "kev",
+    "cve",
+    "exploited"
+   ]
+  },
+  {
+   "id": "2026-12-30-003",
+   "title": "Beyond money laundering: Europol exposes the financial architecture of organised crime",
+   "url": "https://www.europol.europa.eu/media-press/newsroom/news/beyond-money-laundering-europol-exposes-financial-architecture-of-organised-crime",
+   "source": "Europol",
+   "published": "2026-12-30T06:45:16.772Z",
+   "category": "eu-threat-landscape",
+   "summary": "Europol published its European Financial and Economic Crime Threat Assessment 2026, detailing how criminal networks exploit complex financial structures to launder and move money across the EU.",
+   "relevance": 3,
+   "tags": [
+    "europol",
+    "financial-crime",
+    "report"
+   ]
+  },
+  {
+   "id": "2026-12-30-013",
+   "title": "Phishers favor free services provided by Google and Cloudflare",
+   "url": "https://www.helpnetsecurity.com/2026/12/30/phisheye-phishing-website-hosting-report/",
+   "source": "Help Net Security",
+   "published": "2026-12-30T06:00:33.000Z",
+   "category": "incidents-threats",
+   "summary": "PhishEye analysis of 29,300 phishing indicators found nearly a third hosted on free platforms such as website builders, hosting and storage services from providers including Google and Cloudflare.",
+   "relevance": 3,
+   "tags": [
+    "phishing",
+    "abuse"
+   ]
+  },
+  {
+   "id": "2026-12-30-026",
+   "title": "Security teams rate human threat hunters above LLMs for catching new attacks",
+   "url": "https://www.helpnetsecurity.com/2026/12/30/llm-threat-detection-new-attacks/",
+   "source": "Help Net Security",
+   "published": "2026-12-30T05:00:04.000Z",
+   "category": "ai-security",
+   "summary": "Ponemon survey finds 73% of organisations using LLMs for threat detection say the models missed novel attacks, though 51% still rate them effective; human hunters are rated higher for new attack types.",
+   "relevance": 3,
+   "tags": [
+    "ai",
+    "soc",
+    "research"
+   ]
+  },
+  {
+   "id": "2026-12-30-045",
+   "title": "Wyoming latest state to declare state of emergency after series of cyber intrusions",
+   "url": "https://therecord.media/wyoming-state-government-cyberattacks",
+   "source": "The Record",
+   "published": "2026-12-29T21:19:00.000Z",
+   "category": "incidents-threats",
+   "summary": "Wyoming declared a state of emergency after a series of similarly styled cyberattacks on state websites and infrastructure, following other US states.",
+   "relevance": 3,
+   "tags": [
+    "public-sector",
+    "incident"
+   ]
+  },
+  {
+   "id": "2026-12-30-051",
+   "title": "Sony notifies players their data may be used for AI training, months after changing privacy policy",
+   "url": "https://therecord.media/playstation-privacy-policy-ai",
+   "source": "The Record",
+   "published": "2026-12-29T19:45:00.000Z",
+   "category": "policy-regulation",
+   "summary": "Sony is notifying PlayStation users that their personal data may be used for AI training, months after a quiet September privacy policy change.",
+   "relevance": 3,
+   "tags": [
+    "privacy",
+    "ai",
+    "gdpr"
+   ]
+  },
+  {
+   "id": "2026-12-30-052",
+   "title": "UK watchdog tells consumers not to share bank details with AI agents",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVUxuSlJnS1lQNkg1X2FFNUJNVUVlUi1NbktOMUZvR3U2blFrRW5BZ1JkSVhRdk01cGhDUUdMYlgtSEZqbzVybC1TZjJxZWsyQXNWbHo1cEFhd1hzQ3VRVGJIQzFpRE5RR0lCVWZtWjRhNTI3dDYwTFZPQzFDemlKaUJ5Mk1oS21NZFUtRDlFM3dlbGNzekl6eDFJc1UxcHhZdlB6RGkyY1VXdjJrbFlGQkN3Z2xkNm9NUFE?oc=5",
+   "source": "Reuters (via Google News)",
+   "published": "2026-12-29T19:27:43.000Z",
+   "category": "policy-regulation",
+   "summary": "A UK regulator warned consumers not to share banking details with AI agents, flagging fraud and liability risks from agentic shopping and payment tools.",
+   "relevance": 3,
+   "tags": [
+    "ai",
+    "fraud",
+    "regulator"
+   ]
+  },
+  {
+   "id": "2026-12-30-058",
+   "title": "Following outcry, Anthropic removes encrypted ‘fingerprinting’ feature for user devices",
+   "url": "https://cyberscoop.com/anthropic-removes-system-fingerprinting-check-claude-apps-apology/",
+   "source": "CyberScoop",
+   "published": "2026-12-29T17:34:19.000Z",
+   "category": "policy-regulation",
+   "summary": "After criticism from privacy and security experts, Anthropic removed an encrypted device fingerprinting feature, apologised and said it will delete the collected data.",
+   "relevance": 3,
+   "tags": [
+    "privacy",
+    "ai",
+    "telemetry"
+   ]
+  },
+  {
+   "id": "2026-12-30-062",
+   "title": "On the AI Cryptography “Crisis”",
+   "url": "https://www.schneier.com/blog/archives/2026/12/on-the-ai-cryptography-crisis.html",
+   "source": "Schneier on Security",
+   "published": "2026-12-29T12:04:28.000Z",
+   "category": "ai-security",
+   "summary": "Schneier argues AI is unlikely to break current cryptosystems in practice, citing Gutmann's point that conventional software security remains the far weaker link.",
+   "relevance": 3,
+   "tags": [
+    "ai",
+    "cryptography",
+    "opinion"
+   ]
+  },
+  {
+   "id": "2026-12-30-064",
+   "title": "Scan or Attack? 51 ToolShell Requests Hit My Honeypot [Guest Diary], (Tue, Dec 29th)",
+   "url": "https://isc.sans.edu/diary/rss/33658",
+   "source": "SANS ISC",
+   "published": "2026-12-29T11:22:43.000Z",
+   "category": "vulns-malware-ttps",
+   "summary": "SANS ISC guest diary analysing 51 ToolShell exploitation requests observed against a honeypot, distinguishing scanning from attack attempts.",
+   "relevance": 3,
+   "tags": [
+    "honeypot",
+    "sharepoint",
+    "exploitation"
+   ]
+  },
+  {
+   "id": "2026-12-30-002",
+   "title": "How Europe tracks down its wanted fugitives",
+   "url": "https://www.europol.europa.eu/media-press/newsroom/news/how-europe-tracks-down-its-wanted-fugitives",
+   "source": "Europol",
+   "published": "2026-12-30T06:45:16.772Z",
+   "category": "eu-threat-landscape",
+   "summary": "Europol's ENFAST network reports 30 fugitives arrested between September and November 2026 in a coordinated action hosted in Spain with investigators from six European countries.",
+   "relevance": 2,
+   "tags": [
+    "europol",
+    "law-enforcement"
+   ]
+  },
+  {
+   "id": "2026-12-30-009",
+   "title": "Trump suggests Iran could have supplied weaponry to Cuba after US faces criticism at UN",
+   "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2026-12-30T06:20:15.000Z",
+   "category": "global-security",
+   "summary": "President Trump suggested Iran may have supplied weapons to Cuba, defending a US strike that the UN Secretary-General said violated international law.",
+   "relevance": 2,
+   "tags": [
+    "geopolitics",
+    "cuba"
+   ]
+  },
+  {
+   "id": "2026-12-30-018",
+   "title": "Hottest cybersecurity open-source tools of the month: December 2026",
+   "url": "https://www.helpnetsecurity.com/2026/12/30/hottest-cybersecurity-open-source-tools-of-the-month-december-2026/",
+   "source": "Help Net Security",
+   "published": "2026-12-30T05:30:31.000Z",
+   "category": "vulns-malware-ttps",
+   "summary": "Help Net Security's December roundup of open-source security tools, including Issuerd, an OpenID-certified Rust-based alternative to Keycloak.",
+   "relevance": 2,
+   "tags": [
+    "opensource",
+    "tools"
+   ]
+  },
+  {
+   "id": "2026-12-30-019",
+   "title": "US strikes Cuba live: Trump says Rubio holding talks with Cuban leaders",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/30/us-strikes-cuba-live-trump-says-rubio-in-talks-with-cuban-leaders?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-30T05:30:00.000Z",
+   "category": "global-security",
+   "summary": "Live coverage of US strikes on Cuba; Cuba denies talks with Washington and rejects claims it developed offensive weapons.",
+   "relevance": 2,
+   "tags": [
+    "geopolitics",
+    "cuba"
+   ]
+  },
+  {
+   "id": "2026-12-30-021",
+   "title": "Saudi Arabia lifts Jazan alert; UKMTO says tanker hit at refinery",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQOVF1VjB6Skp6NGtCUVhWZ0NkQ3NqZmxVYkNpYUVXb1dGNGUxM1MwcnllcXc1cHRFSkpIbkcyWGtpMkRjc2x2NDh0bEE3NVFYQ1BhYmZ1cVl1LU00cjFjQ1hqS1FRbUxZZTc5NTdvQTlxalRYOEpBdlVLZHdMXzVTUmtCQ2hoaXQtMVlQVGo4Y1lpdEpMR08yeWNfYkNZVnBsa1pWTXpkVHNhWHFzYVQwYmhWZ2JoTFBNcFUyZjln?oc=5",
+   "source": "Reuters World (via Google News)",
+   "published": "2026-12-30T05:24:53.000Z",
+   "category": "global-security",
+   "summary": "Saudi Arabia lifted an alert at Jazan after UKMTO reported a tanker was hit at a refinery, amid regional attacks on energy infrastructure.",
+   "relevance": 2,
+   "tags": [
+    "critical-infrastructure",
+    "middle-east"
+   ]
+  },
+  {
+   "id": "2026-12-30-028",
+   "title": "China blames Taiwan for betraying its own interests over US chip bill",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNR200ZXh0TmVaWmZxbW9nbE5FcXN1bEJyUUhIS2tETW5rY05jYk1WZkNjNjV1aXNyRGhZUmY3Vl9XbHc2T3N2T0Y3TTNENXUtMUNKU1BiZmt3X1hXUzVsbWVfbUN5d2dmeEdqemtib1RlSjF0Y0o0dE92emZVYUp4MEdCQjY5aWk4UGttUi1lTkl3eldrblN4V2VPcldOZE1rMHFNaXJWXzltcklXUzNSekM2TQ?oc=5",
+   "source": "Reuters World (via Google News)",
+   "published": "2026-12-30T04:48:32.000Z",
+   "category": "global-security",
+   "summary": "China criticised Taiwan over a US chip bill, saying Taipei is betraying its own interests.",
+   "relevance": 2,
+   "tags": [
+    "geopolitics",
+    "semiconductors"
+   ]
+  },
+  {
+   "id": "2026-12-30-033",
+   "title": "EXCLUSIVE: Trump was briefed on Israeli intelligence asserting a Cuba drone threat, sources say",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQVhLNlBlZ2ZfYnlxZEFMVV8wUXpGTl9wQmlYZUVfZzM4NW9CN0MxU0Frc1EzOEFzNXJrSWMybWJ6N1pGc0t3X2IxNHFWT1NWaEpCQ0Z0aHN4SlY0czVTSnJkQzA0ZXF1SFRHN3VsU3BkUXlGR3RwSkNiRGlyWGx2amdjeEhvQkJmU1BoTEk1UVdTVkdodzBDMzlCYXRpa19KNGtYWGhRY0doTnFBd09fSFo2ZUZUUGU0ZDU1bQ?oc=5",
+   "source": "Reuters World (via Google News)",
+   "published": "2026-12-30T03:48:50.000Z",
+   "category": "global-security",
+   "summary": "Reuters reports Trump was briefed on Israeli intelligence alleging a drone threat from Cuba ahead of the US strike.",
+   "relevance": 2,
+   "tags": [
+    "geopolitics",
+    "intelligence"
+   ]
+  },
+  {
+   "id": "2026-12-30-039",
+   "title": "Yemen’s Houthis claim attacks on Saudi energy sites, warn Red Sea ports",
+   "url": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-30T02:30:36.000Z",
+   "category": "global-security",
+   "summary": "Houthis claimed attacks on Saudi energy sites and warned about Red Sea ports; the Saudi-led coalition says it struck missile and drone workshops in Yemen.",
+   "relevance": 2,
+   "tags": [
+    "critical-infrastructure",
+    "middle-east"
+   ]
+  },
+  {
+   "id": "2026-12-30-040",
+   "title": "Why One-Size-Fits-All AI Governance Fails in APAC",
+   "url": "https://www.darkreading.com/cybersecurity-operations/one-size-ai-governance-fails-apac",
+   "source": "Dark Reading",
+   "published": "2026-12-30T02:00:00.000Z",
+   "category": "ai-security",
+   "summary": "Dark Reading video Q&A arguing that global AI governance frameworks fail in APAC without localisation, edge AI considerations and data sovereignty.",
+   "relevance": 2,
+   "tags": [
+    "ai",
+    "governance"
+   ]
+  },
+  {
+   "id": "2026-12-30-055",
+   "title": "Leaders of top AI companies are set to testify before Congress in February as security fears grow",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPak94RURJMWtpakc2VlVJZS1aMWpXSjVxb0ZGWWVjaXEzWUtkN2RsUjkweC1sbVJpWC1VVXI3bzJ6OVZpeG02SWxyaTZpMFg2LU8ySFFNN0t2Tm9qRl9IdHdobDVGdHpYYmdaUzNmQVZNQWlMRmJrTk53ZVNFVEhELWxIQjlVbkt4VjMySXk1SEhDQkZkTjVqM3JOY1NjcXFkcS02UmxycUxnekpJbUpPbWt6TnlmTjhJN3FV?oc=5",
+   "source": "AP News (via Google News)",
+   "published": "2026-12-29T19:03:00.000Z",
+   "category": "policy-regulation",
+   "summary": "Leaders of major AI companies will testify before the US Congress in February amid growing security concerns.",
+   "relevance": 2,
+   "tags": [
+    "ai",
+    "policy"
+   ]
+  }
+ ],
+ "radar": {
+  "since": "2026-12-29",
+  "generatedAt": "2026-12-30T06:46:43.301Z",
+  "total": 11,
+  "sources": [
+   {
+    "name": "CISA KEV",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+    "license": "CC0 1.0",
+    "key": "kev",
+    "ok": true,
+    "items": 4
+   },
+   {
+    "name": "Ethiack Zero",
+    "url": "https://zero.ethiack.com",
+    "license": "CC BY 4.0",
+    "key": "zero",
+    "ok": true,
+    "items": 8
+   },
+   {
+    "name": "ENISA EUVD",
+    "url": "https://euvd.enisa.europa.eu/",
+    "license": "ENISA terms",
+    "key": "euvd",
+    "ok": true,
+    "items": 3
+   },
+   {
+    "name": "FIRST EPSS",
+    "url": "https://www.first.org/epss/",
+    "license": "FIRST EPSS usage",
+    "key": "epss",
+    "ok": true,
+    "items": 4
+   }
+  ],
+  "items": [
+   {
+    "cve": "CVE-2020-15175",
+    "title": "Teclib GLPI Files or Directories Accessible to External Parties Vulnerability",
+    "vendor": "GLPI Project / Teclib",
+    "product": "GLPI",
+    "summary": "Teclib GLPI contains a files or directories accessible to external parties vulnerability in the pluginimage.send.php endpoint. An unauthenticated remote attacker can submit crafted parameters that remove the .htaccess file protecting GLPI's files directory, potentially exposing sensitive files including logs and user…",
+    "kevAdded": "2026-12-29",
+    "ransomware": false,
+    "euvdId": "EUVD-2020-7244",
+    "euvdExploited": "2026-12-29",
+    "cvss": 7.4,
+    "epss": 0.69859,
+    "epssPct": 0.99401,
+    "signals": [
+     "kev",
+     "euvd"
+    ],
+    "links": {
+     "cve": "https://www.cve.org/CVERecord?id=CVE-2020-15175",
+     "euvd": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2020-7244"
+    }
+   },
+   {
+    "cve": "CVE-2026-161211",
+    "title": "Validator Nu.Validator Improper Control of Generation of Code Vulnerability",
+    "vendor": "Validator",
+    "product": "Nu.Validator",
+    "summary": "Validator Nu.Validator contains an improper control of generation of code vulnerability which can allow an unauthenticated remote attacker to supply a malicious schema to an affected checker web service, which can result in arbitrary command execution in the context of the user running the checker service.",
+    "kevAdded": "2026-12-29",
+    "ransomware": false,
+    "euvdId": "EUVD-2026-169040",
+    "euvdExploited": "2026-12-29",
+    "cvss": 9.8,
+    "epss": 0.02955,
+    "epssPct": 0.87987,
+    "signals": [
+     "kev",
+     "euvd"
+    ],
+    "links": {
+     "cve": "https://www.cve.org/CVERecord?id=CVE-2026-161211",
+     "euvd": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-169040"
+    }
+   },
+   {
+    "cve": "CVE-2026-52728",
+    "title": "pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability",
+    "vendor": "pluginsGLPI",
+    "product": "GenericObject",
+    "summary": "pluginsGLPI GenericObject contains an improper control of generation of code vulnerability in object-type name handling. An authenticated user with permission to update GenericObject object types can inject PHP code into generated locale files, leading to arbitrary code execution in the web-server context. The vulnera…",
+    "kevAdded": "2026-12-29",
+    "ransomware": false,
+    "euvdId": "EUVD-2026-166065",
+    "euvdExploited": "2026-12-29",
+    "cvss": 8.9,
+    "epss": 0.00685,
+    "epssPct": 0.54233,
+    "signals": [
+     "kev",
+     "euvd"
+    ],
+    "links": {
+     "cve": "https://www.cve.org/CVERecord?id=CVE-2026-52728",
+     "euvd": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-166065"
+    }
+   },
+   {
+    "cve": "CVE-2026-150054",
+    "title": "Predictable authentication tokens in PaperCut NG/MF",
+    "vendor": "PaperCut",
+    "product": "PaperCut NG/MF",
+    "summary": "PaperCut NG/MF Release Station initialization can issue authentication tokens with insufficiently unpredictable values and client-controlled authorization properties. An unauthenticated network attacker who can reach that interface may bypass station authorization to access retained print jobs and, where user manageme…",
+    "zeroExploit": "2026-12-29",
+    "knownExploited": "2026-12-29",
+    "cvss": 6.3,
+    "mitigation": "Upgrade PaperCut NG/MF to version 26.0.8 or 25.0.15, as appropriate for the deployed release line. Until upgraded, restrict Release Station network access to trusted hosts and networks.",
+    "epss": 0.0036,
+    "epssPct": 0.31127,
+    "signals": [
+     "itw",
+     "zero"
+    ],
+    "links": {
+     "cve": "https://www.cve.org/CVERecord?id=CVE-2026-150054",
+     "zero": "https://zero.ethiack.com/e/CVE-2026-150054"
+    }
+   },
+   {
+    "cve": "CVE-2026-160795",
+    "title": "Unauthenticated path traversal in SOPE resource handling",
+    "vendor": "Alinto, mailcow",
+    "product": "SOGo, SOPE, mailcow-dockerized",
+    "summary": "SOPE through 5.12.14 and SOGo deployments using the affected resource handler are vulnerable to path traversal. An unauthenticated remote attacker can read files accessible to the SOGo process when the affected web endpoint is reachable, potentially exposing configuration data.",
+    "zeroExploit": "2026-12-29",
+    "knownExploited": "2026-12-28",
+    "cvss": 8.7,
+    "mitigation": "Upgrade mailcow-dockerized to version 2026-12b or later. For standalone SOPE or SOGo deployments, restrict unauthenticated access to the affected web endpoint until an applicable vendor update is identified.",
+    "signals": [
+     "itw",
+     "zero"
+    ],
+    "links": {
+     "cve": "https://www.cve.org/CVERecord?id=CVE-2026-160795",
+     "zero": "https://zero.ethiack.com/e/CVE-2026-160795"
+    }
+   },
+   {
+    "cve": "CVE-2026-149358",
+    "title": "CAREL boss Supervisors Use of Weak Credentials Vulnerability",
+    "vendor": "CAREL",
+    "product": "boss Supervisors",
+    "summary": "CAREL boss supervisors contain a use of weak credentials vulnerability that allows a remote attacker with access to the web management interface to use predictable credentials for a built-in privileged account. Successful exploitation can provide administrative access, expose supervision data, and allow changes to set…",
+    "kevAdded": "2026-12-29",
+    "ransomware": false,
+    "signals": [
+     "kev"
+    ],
+    "links": {
+     "cve": "https://www.cve.org/CVERecord?id=CVE-2026-149358"
+    }
+   },
+   {
+    "cve": "CVE-2026-161294",
+    "title": "Authentication bypass in RTE Web and Web Deployment Manager",
+    "vendor": "Rocket Software",
+    "product": "Rocket Terminal Emulator Web Edition (RTE Web)",
+    "summary": "RTE Web and Web Deployment Manager versions before 10.3.1.5 are affected by an authentication bypass in anonymous-access handling. A remote attacker without an account may be treated as authenticated and access some API routes; routes with separate authorization checks may remain restricted.",
+    "zeroExploit": "2026-12-30",
+    "cvss": 7.3,
+    "mitigation": "Upgrade RTE Web and Web Deployment Manager to version 10.3.1.5 or later. Restrict network exposure to their web interfaces until the update is installed.",
+    "signals": [
+     "zero"
+    ],
+    "links": {
+     "cve": "https://www.cve.org/CVERecord?id=CVE-2026-161294",
+     "zero": "https://zero.ethiack.com/e/CVE-2026-161294"
+    }
+   },
+   {
+    "cve": "CVE-2026-61522",
+    "title": "Pyodide sandbox escape in cohere-terrarium",
+    "vendor": "Cohere",
+    "product": "cohere-terrarium",
+    "summary": "cohere-terrarium through version 1.0.1 has a broken isolation boundary in its Pyodide execution environment. An attacker who can provide Python code for execution may escape the sandbox and run code in the hosting Node.js process.",
+    "zeroExploit": "2026-12-29",
+    "cvss": 9.8,
+    "mitigation": "Do not use cohere-terrarium to execute untrusted code; migrate to a maintained sandboxing solution. Until migration, isolate the Node.js host and restrict access to code-submission functionality.",
+    "signals": [
+     "zero"
+    ],
+    "links": {
+     "cve": "https://www.cve.org/CVERecord?id=CVE-2026-61522",
+     "zero": "https://zero.ethiack.com/e/CVE-2026-61522"
+    }
+   },
+   {
+    "cve": "CVE-2026-65691",
+    "title": "Unsafe dynamic class invocation in Microweber CMS",
+    "vendor": "Microweber",
+    "product": "Microweber CMS",
+    "summary": "Microweber CMS versions earlier than 2.0.21 allow unauthenticated callers to invoke methods on loaded PHP classes through a public API route. An attacker who can reach that route may make unauthorized database changes, including creating administrative accounts.",
+    "zeroExploit": "2026-12-29",
+    "cvss": 9.8,
+    "mitigation": "Upgrade Microweber CMS to version 2.0.21 or later. Until upgraded, restrict untrusted network access to the affected API route.",
+    "signals": [
+     "zero"
+    ],
+    "links": {
+     "cve": "https://www.cve.org/CVERecord?id=CVE-2026-65691",
+     "zero": "https://zero.ethiack.com/e/CVE-2026-65691"
+    }
+   },
+   {
+    "cve": "CVE-2026-162065",
+    "title": "Missing authentication in jiuwenswarm JiuwenBox sandbox server",
+    "vendor": "openJiuwen-ai",
+    "product": "jiuwenswarm",
+    "summary": "jiuwenswarm through 0.2.11 exposes the JiuwenBox sandbox server without authentication when JIUWENBOX_API_TOKEN is unset. An unauthenticated network attacker can manage sandboxes, transfer files, and execute commands if they can reach the service.",
+    "zeroExploit": "2026-12-29",
+    "cvss": 9.3,
+    "mitigation": "Set JIUWENBOX_API_TOKEN and prevent untrusted networks from reaching the JiuwenBox server, such as by binding it to a trusted interface or applying network access controls. No fixed version is recorded.",
+    "signals": [
+     "zero"
+    ],
+    "links": {
+     "cve": "https://www.cve.org/CVERecord?id=CVE-2026-162065",
+     "zero": "https://zero.ethiack.com/e/CVE-2026-162065"
+    }
+   },
+   {
+    "cve": "CVE-2026-82515",
+    "title": "Unauthenticated provider execution in Pulumi MCP Server",
+    "vendor": "Pulumi",
+    "product": "Pulumi MCP Server",
+    "summary": "Pulumi MCP Server (@pulumi/mcp-server) through version 0.1.6 can accept unauthenticated requests on its HTTP transport. An attacker able to reach that listener may cause a provider to run in the server process, potentially accessing credentials available to that process.",
+    "zeroExploit": "2026-12-29",
+    "cvss": 9.3,
+    "mitigation": "Upgrade @pulumi/mcp-server to version 0.3.0 or later. Until upgraded, restrict the HTTP transport to trusted local or network clients.",
+    "signals": [
+     "zero"
+    ],
+    "links": {
+     "cve": "https://www.cve.org/CVERecord?id=CVE-2026-82515",
+     "zero": "https://zero.ethiack.com/e/CVE-2026-82515"
+    }
+   }
+  ]
+ }
+}
