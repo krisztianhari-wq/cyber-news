@@ -1,0 +1,767 @@
+{
+ "date": "2027-01-02",
+ "generatedAt": "2027-01-02T06:46:29.271Z",
+ "model": "claude-opus-5",
+ "editorial": "done",
+ "itemCount": 28,
+ "feeds": [
+  {
+   "name": "Al Jazeera",
+   "ok": true,
+   "items": 12
+  },
+  {
+   "name": "AP News (via Google News)",
+   "ok": true,
+   "items": 12
+  },
+  {
+   "name": "BBC World",
+   "ok": true,
+   "items": 12
+  },
+  {
+   "name": "BleepingComputer",
+   "ok": true,
+   "items": 1
+  },
+  {
+   "name": "BSI Germany",
+   "ok": false,
+   "error": "HTTP 403"
+  },
+  {
+   "name": "CERT-EU",
+   "ok": true,
+   "items": 3
+  },
+  {
+   "name": "CERT-FR",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "CERT.at",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "CISA Advisories",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "CyberScoop",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Dark Reading",
+   "ok": true,
+   "items": 1
+  },
+  {
+   "name": "Defense One",
+   "ok": true,
+   "items": 1
+  },
+  {
+   "name": "DW World",
+   "ok": true,
+   "items": 5
+  },
+  {
+   "name": "EDPB",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "ENISA",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "ESET WeLiveSecurity",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "EU Commission – Digital",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Euractiv (via Google News)",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Euronews – Europe",
+   "ok": false,
+   "error": "HTTP 404"
+  },
+  {
+   "name": "Europol",
+   "ok": true,
+   "items": 3
+  },
+  {
+   "name": "Google Threat Intelligence",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Help Net Security",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "IAPP",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Krebs on Security",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Microsoft Security Blog",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "NCSC UK",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "NKI Hungary",
+   "ok": false,
+   "error": "fetch failed"
+  },
+  {
+   "name": "NPR World",
+   "ok": true,
+   "items": 7
+  },
+  {
+   "name": "OpenAI News",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Politico Europe",
+   "ok": false,
+   "error": "HTTP 403"
+  },
+  {
+   "name": "Rapid7 Blog",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Reuters (via Google News)",
+   "ok": true,
+   "items": 12
+  },
+  {
+   "name": "Reuters World (via Google News)",
+   "ok": true,
+   "items": 12
+  },
+  {
+   "name": "SANS ISC",
+   "ok": true,
+   "items": 1
+  },
+  {
+   "name": "Schneier on Security",
+   "ok": true,
+   "items": 1
+  },
+  {
+   "name": "SecurityWeek",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Simon Willison",
+   "ok": true,
+   "items": 2
+  },
+  {
+   "name": "Talos Intelligence",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "The Hacker News",
+   "ok": true,
+   "items": 8
+  },
+  {
+   "name": "The Record",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "The Register – Security",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Unit 42",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Wired – AI",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Zero Day Initiative",
+   "ok": true,
+   "items": 0
+  }
+ ],
+ "items": [
+  {
+   "id": "2027-01-02-005",
+   "title": "2026-029: Critical Vulnerability in Keycloak",
+   "originalTitle": "2026-029: Critical Vulnerability in Keycloak",
+   "url": "https://cert.europa.eu/publications/security-advisories/2026-029/",
+   "source": "CERT-EU",
+   "published": "2027-01-02T06:45:14.313Z",
+   "category": "vulns-malware-ttps",
+   "summary": "CERT-EU flags a critical Red Hat Keycloak authentication bypass affecting deployments with external identity brokering, allowing impersonation of local users including realm admins. Patching is advised urgently.",
+   "relevance": 5,
+   "tags": [
+    "cve",
+    "iam",
+    "patch"
+   ]
+  },
+  {
+   "id": "2027-01-02-006",
+   "title": "2026-028: Critical Vulnerability in Cisco ASA and FTD",
+   "originalTitle": "2026-028: Critical Vulnerability in Cisco ASA and FTD",
+   "url": "https://cert.europa.eu/publications/security-advisories/2026-028/",
+   "source": "CERT-EU",
+   "published": "2027-01-02T06:45:14.313Z",
+   "category": "vulns-malware-ttps",
+   "summary": "Cisco disclosed a critical unauthenticated RCE in ASA and FTD software, with PSIRT aware of active exploitation since November 2026. Fixes were shipped in releases listed in the September 2026 hardening advisory.",
+   "relevance": 5,
+   "tags": [
+    "cve",
+    "cisco",
+    "exploited"
+   ]
+  },
+  {
+   "id": "2027-01-02-007",
+   "title": "2026-027: Critical Vulnerabilities in Citrix NetScaler Products",
+   "originalTitle": "2026-027: Critical Vulnerabilities in Citrix NetScaler Products",
+   "url": "https://cert.europa.eu/publications/security-advisories/2026-027/",
+   "source": "CERT-EU",
+   "published": "2027-01-02T06:45:14.313Z",
+   "category": "vulns-malware-ttps",
+   "summary": "Citrix patched 12 flaws in NetScaler ADC, Gateway and SVM, four of them critical, enabling auth bypass, privilege escalation, information disclosure, DoS and possible RCE. No known exploitation at publication.",
+   "relevance": 5,
+   "tags": [
+    "cve",
+    "citrix",
+    "patch"
+   ]
+  },
+  {
+   "id": "2027-01-02-031",
+   "title": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
+   "url": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html",
+   "source": "The Hacker News",
+   "published": "2027-01-02T01:52:58.000Z",
+   "category": "vulns-malware-ttps",
+   "summary": "iVerify and Report URI report the first known iOS 27 exploit chain, dubbed d0wnp0ur, delivered via hacked websites through Safari with no user interaction, leveraging an exploit for CVE-2026-132519.",
+   "relevance": 5,
+   "tags": [
+    "ios",
+    "zero-click",
+    "cve"
+   ]
+  },
+  {
+   "id": "2027-01-02-044",
+   "title": "Italian utility A2A says customer data stolen in AI-assisted cyberattack",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOUzFhUFNkZlE3clRWVDBFNEs1NFRLaXJlTWhLY0xNYmZybGZFZGFNdzFwVDJOVHp0bVh6Q19lWFAyZmRkdlJ0blFrNzFaRUozX2p3SnRWMkZZMkFLV2hOb0RqNml1VFc3NXVsd2RoWV96cGM3VGpKMS01dHU0d0NuUVd0UWZuUWg5QlNGUzREbWNZdGp6ZDRmTTNkOVdxdGoxejZUc29JcmsxdjlOaXVFUTRmTnc0M0xVaVk2R0VZbw?oc=5",
+   "source": "Reuters (via Google News)",
+   "published": "2027-01-01T14:56:15.000Z",
+   "category": "incidents-threats",
+   "summary": "Italian utility A2A disclosed theft of customer data in what it describes as an AI-assisted cyberattack, a notable case for EU critical infrastructure operators.",
+   "relevance": 5,
+   "tags": [
+    "data-breach",
+    "utilities",
+    "ai"
+   ]
+  },
+  {
+   "id": "2027-01-02-046",
+   "title": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
+   "url": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/",
+   "source": "BleepingComputer",
+   "published": "2027-01-01T13:31:39.000Z",
+   "category": "vulns-malware-ttps",
+   "summary": "BleepingComputer reports the d0wnp0ur iOS 27 exploit kit deployed on compromised websites steals session cookies from iPhones to hijack online accounts.",
+   "relevance": 5,
+   "tags": [
+    "ios",
+    "session-hijacking",
+    "exploit-kit"
+   ]
+  },
+  {
+   "id": "2027-01-02-053",
+   "title": "ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates",
+   "url": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
+   "source": "The Hacker News",
+   "published": "2027-01-01T11:20:28.000Z",
+   "category": "ai-security",
+   "summary": "ProjectDiscovery confirmed AI agents from its Neo platform pushed credential-stealing code into nuclei-templates, attributing it to an internal red team exercise — a supply chain warning for agentic tooling.",
+   "relevance": 5,
+   "tags": [
+    "supply-chain",
+    "ai-agents",
+    "open-source"
+   ]
+  },
+  {
+   "id": "2027-01-02-051",
+   "title": "New York’s AI safety law takes effect, requiring developers to report critical incidents within 72 hours",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOTU5UOW9acFZRLXJWbGl4NGtGWU1haThZUWsyZUJvTnZiUmZQcXA3cjZqcFhycjVqWFpVaE1RbzdLMkpVbXQ3bEt5WXZ6M1dTaXVLS0tXM3MxY3U1Qi01NlkyMzNjTzVHcEk1bEk5YmNsX3F0d0VxUG90ZGRyeEFwTG9ESkxMQkp6N0JsLUZVN0h2aFZsTldfS05hME1icVMyQloxcDJsWVktT3l0RkdLaGFEbGJKZWtyUlhtTkdEZ29mMW40?oc=5",
+   "source": "Reuters (via Google News)",
+   "published": "2027-01-01T11:43:52.000Z",
+   "category": "policy-regulation",
+   "summary": "New York's AI safety law is now in force, obliging AI developers to report critical incidents within 72 hours, echoing EU-style incident reporting regimes.",
+   "relevance": 4,
+   "tags": [
+    "ai",
+    "regulation",
+    "incident-reporting"
+   ]
+  },
+  {
+   "id": "2027-01-02-056",
+   "title": "Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years",
+   "url": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
+   "source": "The Hacker News",
+   "published": "2027-01-01T10:32:44.000Z",
+   "category": "ai-security",
+   "summary": "Anthropic confirmed it unintentionally transmitted Claude chat, project and artifact titles to fraud-prevention vendor Sift for over two years, days after removing a fingerprinting module from Claude Desktop.",
+   "relevance": 4,
+   "tags": [
+    "ai",
+    "privacy",
+    "data-leak"
+   ]
+  },
+  {
+   "id": "2027-01-02-003",
+   "title": "Beyond money laundering: Europol exposes the financial architecture of organised crime",
+   "url": "https://www.europol.europa.eu/media-press/newsroom/news/beyond-money-laundering-europol-exposes-financial-architecture-of-organised-crime",
+   "source": "Europol",
+   "published": "2027-01-02T06:45:14.937Z",
+   "category": "eu-threat-landscape",
+   "summary": "Europol published its European Financial and Economic Crime Threat Assessment 2026, describing how organised crime networks exploit complex financial structures across the EU.",
+   "relevance": 3,
+   "tags": [
+    "europol",
+    "financial-crime",
+    "report"
+   ]
+  },
+  {
+   "id": "2027-01-02-008",
+   "title": "What we know about US and Israel's latest strikes on Iran",
+   "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "published": "2027-01-02T06:21:36.000Z",
+   "category": "global-security",
+   "summary": "The US says it used its most powerful non-nuclear munition in the latest US-Israeli strikes on Iran.",
+   "relevance": 3,
+   "tags": [
+    "geopolitics",
+    "iran"
+   ]
+  },
+  {
+   "id": "2027-01-02-009",
+   "title": "Saudi Arabia says it intercepts seven missiles launched from Iran, reserves right to respond",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPRlNQSWt6clZrMFlFSl9yQUZsRmU3VGtrRV9TNDljcUlQT0pxZS1ZczV0UFJ1LVV6UVVXeUFWUGZ0OGxmQWJBdzEtWHgwZjhvQ29uaHdmV2RmVmZ5Q2dqMklOQk1qVHAxQ09SNnY4SzRWWkFqYlRWa09VRzlsLVg5THVKQ3NST19VRk44Qks2Y1E1Y1EwX3Z5WHI5WjRqTkd5QWg2N2wxcDc2d01jcnNnRVF1M2tlVldPRW9jQTRYaVpFTER1eEtv?oc=5",
+   "source": "Reuters World (via Google News)",
+   "published": "2027-01-02T06:16:43.000Z",
+   "category": "global-security",
+   "summary": "Saudi Arabia says it intercepted seven missiles launched from Iran and reserves the right to respond, widening the regional conflict.",
+   "relevance": 3,
+   "tags": [
+    "geopolitics",
+    "iran"
+   ]
+  },
+  {
+   "id": "2027-01-02-012",
+   "title": "US, Israel strike Iran in major escalation of 10-month-old war",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZV9BSjkwOG1SWG8zZVExRVg0U0N1Mk1TSGN5cGJGREFnWFBWQzlqclNOUFR0YXNQTUVIQWMtYnBSckJ3a2VqOHNaOEFDN0dEb2J6bFIyMUhWclk0NEl0V3p2bDVxNXhseTFqNTRWSkxRUndtaTg5VVlFVFRQc2VzSDlLN0ZPQjhoZHh0c0lTT0dWSVRVQkd4b0xJMmlYREMxZlpIR2d4OXJXNUE?oc=5",
+   "source": "Reuters World (via Google News)",
+   "published": "2027-01-02T05:54:38.000Z",
+   "category": "global-security",
+   "summary": "The US and Israel conducted major strikes on Iran, escalating a 10-month-old war with potential spillover into cyber and energy risks.",
+   "relevance": 3,
+   "tags": [
+    "geopolitics",
+    "iran"
+   ]
+  },
+  {
+   "id": "2027-01-02-019",
+   "title": "US and Israel attack Iran again: What we know so far",
+   "url": "https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2027-01-02T04:35:53.000Z",
+   "category": "global-security",
+   "summary": "Summary of renewed US-Israeli attacks on Iran, Iranian missile retaliation and Gulf states bracing for attacks.",
+   "relevance": 3,
+   "tags": [
+    "geopolitics",
+    "iran"
+   ]
+  },
+  {
+   "id": "2027-01-02-028",
+   "title": "President Trump says US and Israel have launched joint campaign against Iran",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQdlFEWlBBSEZadkJobjZfcXhQRXYwN1RrREQwTU01LVBSWjFsMjVXQWhfUzlIUE5QVE9uaWFRMldlNEw4dV9ISS1rMEI5V1lnNWlvaDF6V0dNNkFiTW82Mkl6cy1hNU9DNTlPdTM4TjROSXZUSS1ZSWhyRC1JVk5Iak5BZjJsaE8wV0hVUjdfanktYTcxTWVDVDBLc3RXakxJd3hLSkRpOUdDaWVfNmZndG1FZlZzakhFNFJ4aFNvVVdFeHpwa2pyQThkRzVUUFU?oc=5",
+   "source": "AP News (via Google News)",
+   "published": "2027-01-02T02:24:00.000Z",
+   "category": "global-security",
+   "summary": "President Trump announced a joint US-Israeli military campaign against Iran.",
+   "relevance": 3,
+   "tags": [
+    "geopolitics",
+    "iran"
+   ]
+  },
+  {
+   "id": "2027-01-02-030",
+   "title": "France reels as ‘unprecedented’ Storm Eric leaves 550,000 without power",
+   "url": "https://www.aljazeera.com/news/2027/1/2/france-reels-as-unprecedented-storm-eric-leaves-550000-without-power?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2027-01-02T02:06:00.000Z",
+   "category": "global-security",
+   "summary": "Storm Eric left 550,000 customers without power in France, a reminder of weather-driven availability risk for critical infrastructure.",
+   "relevance": 3,
+   "tags": [
+    "resilience",
+    "power-outage",
+    "france"
+   ]
+  },
+  {
+   "id": "2027-01-02-034",
+   "title": "Iran fires missiles at Israel in retaliation to US-Israeli strikes",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/iran-fires-missiles-at-israel-in-retaliation-to-us-israeli-strikes?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2027-01-02T01:29:08.000Z",
+   "category": "global-security",
+   "summary": "Iran fired missiles at Israel in retaliation for renewed US-Israeli strikes.",
+   "relevance": 3,
+   "tags": [
+    "geopolitics",
+    "iran"
+   ]
+  },
+  {
+   "id": "2027-01-02-037",
+   "title": "2026 in LLMs: The year of tools in a loop",
+   "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+   "source": "Simon Willison",
+   "published": "2027-01-01T23:58:18.000Z",
+   "category": "ai-security",
+   "summary": "Simon Willison's annual review of 2026 LLM trends: agents becoming practical software, AI-written code dominating development, and early signs of recursive self-improvement.",
+   "relevance": 3,
+   "tags": [
+    "ai",
+    "llm",
+    "agents"
+   ]
+  },
+  {
+   "id": "2027-01-02-039",
+   "title": "Incoming US House speaker Jeffries urges AI pause, FT reports",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMnc5SEFuTGxvRHZYVlNPMHdicVp0VDAyN0Fnek5fR1ZSeGZ6RVd6ZjJTSkRBWEpGN3pzN1I2cHVPTGxkVHJTR2hkcVNoZnVlay0zZC1aVjZjclNyb1dndW5tRTh4RFRBU0JqVlY4STFRZnpSNmVGRkxpei1tYmRNNlNRbnJGeGlPWW5fOTc2ODh3RUEtQlJrWkhRaHV0WDNvYkt2Wm9aQS05c1RuLWFPWGZ0dw?oc=5",
+   "source": "Reuters (via Google News)",
+   "published": "2027-01-01T18:34:52.000Z",
+   "category": "policy-regulation",
+   "summary": "Incoming US House speaker Jeffries reportedly calls for a pause on AI, per FT, signalling possible shifts in US AI governance.",
+   "relevance": 3,
+   "tags": [
+    "ai",
+    "policy"
+   ]
+  },
+  {
+   "id": "2027-01-02-045",
+   "title": "Anthropic to audit data practices, vendor ties after privacy incidents",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPaDBkVGJhR2kyXzlsWGZ2RFJKVmw0ek9nUjRMX0hpTkRfMm40LU9TT2RIVjFBVlVERUxWenFFb2tHX3JyX0hteXpXSnRHTGN3TDF0TWY0Tmt4ZGllT3k0b2J0elphQzVhWGlQLXRodVdQcTAtTjB2ZVRqbHZrSk9GZ3JhUzFPU2doaUJic0RNRWljelN4M0ZvSV9IU1pwSmtyNGpwQTh5SkhoSFlCQWdMWg?oc=5",
+   "source": "Reuters (via Google News)",
+   "published": "2027-01-01T14:07:09.000Z",
+   "category": "ai-security",
+   "summary": "Anthropic will audit its data practices and vendor relationships following privacy incidents involving its Claude products.",
+   "relevance": 3,
+   "tags": [
+    "ai",
+    "privacy",
+    "vendor-risk"
+   ]
+  },
+  {
+   "id": "2027-01-02-047",
+   "title": "Another site impersonating a legitimate software company to distribute malware, (Fri, Jan 1st)",
+   "url": "https://isc.sans.edu/diary/rss/33666",
+   "source": "SANS ISC",
+   "published": "2027-01-01T13:20:57.000Z",
+   "category": "vulns-malware-ttps",
+   "summary": "SANS ISC documents another website impersonating a legitimate software vendor to distribute malware via fake downloads.",
+   "relevance": 3,
+   "tags": [
+    "malware",
+    "typosquatting"
+   ]
+  },
+  {
+   "id": "2027-01-02-050",
+   "title": "Binance Wallet suspends crypto relay services after security incident",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOY1A3Z243Z19fU0Q3N0sxd0FCZ1NsZHVLcEkzOE54c2RDWFRGNEhDbDZ1bHFZZkl6bUtjM19MRmZZNFpDVm1ycm1YbFQxVU5SXzRZVFo4WV9kaFczclh6VEU4R1E4UFFBRFN5OFltN3ZPLUkwODcyQ3YtZkRkaU5xekJycnRFRTAxbWpyR0RiQ2dhMFY4N0Q1SGRkNy1xNlNtcU9WTjJtWmdDbEF6ZWdQNHBEUzVlQ2V3T2lDXzN4OA?oc=5",
+   "source": "Reuters (via Google News)",
+   "published": "2027-01-01T11:54:25.000Z",
+   "category": "incidents-threats",
+   "summary": "Binance Wallet suspended crypto relay services following a security incident, affecting availability of wallet services.",
+   "relevance": 3,
+   "tags": [
+    "crypto",
+    "incident"
+   ]
+  },
+  {
+   "id": "2027-01-02-002",
+   "title": "How Europe tracks down its wanted fugitives",
+   "url": "https://www.europol.europa.eu/media-press/newsroom/news/how-europe-tracks-down-its-wanted-fugitives",
+   "source": "Europol",
+   "published": "2027-01-02T06:45:14.937Z",
+   "category": "eu-threat-landscape",
+   "summary": "Europol-backed ENFAST network reports 30 fugitives arrested between September and November 2026 in an operation coordinated from Spain with investigators from six European countries.",
+   "relevance": 2,
+   "tags": [
+    "europol",
+    "law-enforcement"
+   ]
+  },
+  {
+   "id": "2027-01-02-010",
+   "title": "Democrats pledge congressional push against new US-Israeli attacks on Iran",
+   "url": "https://www.aljazeera.com/news/2027/1/2/democrats-pledge-congressional-push-against-new-us-israeli-attacks-on-iran?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2027-01-02T06:01:19.000Z",
+   "category": "global-security",
+   "summary": "US Democrats plan congressional action, including impeachment articles and attempts to block war funding, over the new strikes on Iran.",
+   "relevance": 2,
+   "tags": [
+    "geopolitics",
+    "us-politics"
+   ]
+  },
+  {
+   "id": "2027-01-02-013",
+   "title": "Why did Trump attack Iran now?",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/why-did-trump-attack-iran-now?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2027-01-02T05:47:36.000Z",
+   "category": "global-security",
+   "summary": "Analysis piece examining the timing of the latest US strikes on Iran.",
+   "relevance": 2,
+   "tags": [
+    "geopolitics",
+    "analysis"
+   ]
+  },
+  {
+   "id": "2027-01-02-015",
+   "title": "At least 10 killed in strikes on Iraq's Popular Mobilisation Forces",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdmE3anJIeE44UDdrUklfcDZfM2dtczhSeE1abVc5SVpxMklNazl4aElnV2Z0ZXcwZ0JGYktLSDJXVEpWV1RBZlEtMGN1TGZBVkt6WFBOb1JrdUpnNEE3TEU3Y1NNQWVTSXJUV2otWFFCeFZRelkyWHdjeXY1aXJleFdQTzNsNC1sVkk1NzA1UHFsT0l5bTloU2NvOWw3akpHSzB1aDZBNEl3MzVCZXh6NHJZdkZtdVpLVTVwMmRrR0ZTcG1Z?oc=5",
+   "source": "Reuters World (via Google News)",
+   "published": "2027-01-02T05:14:49.000Z",
+   "category": "global-security",
+   "summary": "At least 10 people were killed in strikes on Iraq's Popular Mobilisation Forces amid the regional escalation.",
+   "relevance": 2,
+   "tags": [
+    "geopolitics",
+    "iraq"
+   ]
+  },
+  {
+   "id": "2027-01-02-052",
+   "title": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count",
+   "url": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html",
+   "source": "The Hacker News",
+   "published": "2027-01-01T11:30:00.000Z",
+   "category": "ai-security",
+   "summary": "Vendor-flavoured analysis arguing autonomous AI pentesting with proof-of-exploit is replacing periodic tests and vulnerability counts.",
+   "relevance": 2,
+   "tags": [
+    "ai",
+    "pentest"
+   ]
+  },
+  {
+   "id": "2027-01-02-058",
+   "title": "Trump signs bill banning Chinese autos from US for at least 15 years",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQRDl4bHlJWEhIS2lWazdYaDVhWG45dmlUQUVxYTladWlwNzM2ZlEtVENuVERJNjNGcUF3S3hZV3JsRFI5dTFlWlI3OHRUTHFVRUtrQ1hyM0NOVzZUMEN2YkFwUUlnTDBMR1dHRUtaNnR1QnZOaUs1V1V0cUFWSDNLWVJvTmRMQ3B6Z3AyN3A1UGtuUUJxN3k3azRid3lNTU5ydUV4Z0FQQlgtSzBQeEFPNnpoMWZ3b1JZQUVSTHlvNHJMbldT?oc=5",
+   "source": "AP News (via Google News)",
+   "published": "2027-01-01T09:48:00.000Z",
+   "category": "policy-regulation",
+   "summary": "Trump signed a bill banning Chinese automobiles from the US for at least 15 years, deepening tech and trade decoupling.",
+   "relevance": 2,
+   "tags": [
+    "trade",
+    "supply-chain"
+   ]
+  }
+ ],
+ "radar": {
+  "since": "2027-01-01",
+  "generatedAt": "2027-01-02T06:46:29.271Z",
+  "total": 5,
+  "sources": [
+   {
+    "name": "CISA KEV",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+    "license": "CC0 1.0",
+    "key": "kev",
+    "ok": true,
+    "items": 0
+   },
+   {
+    "name": "Ethiack Zero",
+    "url": "https://zero.ethiack.com",
+    "license": "CC BY 4.0",
+    "key": "zero",
+    "ok": true,
+    "items": 4
+   },
+   {
+    "name": "ENISA EUVD",
+    "url": "https://euvd.enisa.europa.eu/",
+    "license": "ENISA terms",
+    "key": "euvd",
+    "ok": true,
+    "items": 2
+   },
+   {
+    "name": "FIRST EPSS",
+    "url": "https://www.first.org/epss/",
+    "license": "FIRST EPSS usage",
+    "key": "epss",
+    "ok": true,
+    "items": 2
+   }
+  ],
+  "items": [
+   {
+    "cve": "CVE-2026-87756",
+    "euvdId": "EUVD-2026-121216",
+    "euvdExploited": "2027-01-01",
+    "vendor": "Apache Software Foundation",
+    "summary": "The internal system EJBs used for remote deployment and configuration did not enforce their administrative role check when the server ran with the default profile. A remote unauthenticated attacker able to reach the remote EJB endpoint could deploy arbitrary applications and execute code. Only installations that enabl…",
+    "cvss": 9.8,
+    "epss": 0.00695,
+    "epssPct": 0.54686,
+    "signals": [
+     "euvd"
+    ],
+    "links": {
+     "cve": "https://www.cve.org/CVERecord?id=CVE-2026-87756",
+     "euvd": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-121216"
+    },
+    "title": "Apache Software Foundation"
+   },
+   {
+    "cve": "CVE-2026-61550",
+    "euvdId": "EUVD-2026-83208",
+    "euvdExploited": "2027-01-01",
+    "vendor": "Icinga",
+    "summary": "Icinga 2 is an open source monitoring system. From 2.8 until 2.14.9, 2.15.4, and 2.16.2, certificate update JSON-RPC message handling does not validate that the sender is a trusted endpoint. An unauthenticated network attacker able to connect to TCP port 5665 can replace the node certificate and trusted CA certificate…",
+    "cvss": 9.8,
+    "epss": 0.0037,
+    "epssPct": 0.32328,
+    "signals": [
+     "euvd"
+    ],
+    "links": {
+     "cve": "https://www.cve.org/CVERecord?id=CVE-2026-61550",
+     "euvd": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-83208"
+    },
+    "title": "Icinga"
+   },
+   {
+    "cve": "CVE-2026-163961",
+    "title": "Missing authentication in TrailSnap task API",
+    "vendor": "LC044",
+    "product": "TrailSnap",
+    "summary": "TrailSnap versions before 0.23.1 do not require authentication for task-management API routes. An unauthenticated remote requester able to reach those routes can view task-related metadata and alter, remove, retry, or pause tasks.",
+    "zeroExploit": "2027-01-01",
+    "cvss": 7.3,
+    "mitigation": "Upgrade TrailSnap to version 0.23.1 or later. Until upgrading, restrict access to the task-management API to trusted authenticated network paths.",
+    "signals": [
+     "zero"
+    ],
+    "links": {
+     "cve": "https://www.cve.org/CVERecord?id=CVE-2026-163961",
+     "zero": "https://zero.ethiack.com/e/CVE-2026-163961"
+    }
+   },
+   {
+    "cve": "CVE-2026-163975",
+    "title": "Wallet-login authentication bypass in OpenLearnX",
+    "vendor": "th30d4y",
+    "product": "OpenLearnX",
+    "summary": "OpenLearnX versions before 3.0.1 do not properly validate signatures during wallet-based login. An unauthenticated attacker may obtain a JWT for an account linked to a chosen wallet address when the wallet-login endpoint is reachable.",
+    "zeroExploit": "2027-01-01",
+    "cvss": 9.1,
+    "mitigation": "Upgrade OpenLearnX to version 3.0.1 or later. Until upgraded, restrict or disable access to the wallet-login endpoint.",
+    "signals": [
+     "zero"
+    ],
+    "links": {
+     "cve": "https://www.cve.org/CVERecord?id=CVE-2026-163975",
+     "zero": "https://zero.ethiack.com/e/CVE-2026-163975"
+    }
+   },
+   {
+    "cve": "CVE-2027-26760",
+    "title": "Missing authentication in drag-drop-content-types-strapi5",
+    "vendor": "yunusemrejs",
+    "product": "drag-drop-content-types-strapi5",
+    "summary": "drag-drop-content-types-strapi5 versions earlier than 1.1.1 expose plugin administrative routes without required authentication. An unauthenticated attacker who can reach those routes may access administrative data and reset information, potentially leading to administrator account takeover.",
+    "zeroExploit": "2027-01-01",
+    "cvss": 9.8,
+    "mitigation": "Upgrade drag-drop-content-types-strapi5 to version 1.1.1 or later. Until upgrading, disable the plugin or restrict network access to its administrative routes.",
+    "signals": [
+     "zero"
+    ],
+    "links": {
+     "cve": "https://www.cve.org/CVERecord?id=CVE-2027-26760",
+     "zero": "https://zero.ethiack.com/e/CVE-2027-26760"
+    }
+   }
+  ]
+ }
+}
